@@ -2,6 +2,18 @@
 
 Open [winter-siege.html](winter-siege.html) in a browser. It runs locally without a server or runtime network dependencies. Keep it beside the `data` and `docs` folders so card crops and source documents remain available.
 
+## Getting Started (No Installation Needed)
+
+You only need a web browser. You do not need Python, coding tools, or any extra software.
+
+1. **Download:** On this project's GitHub page, click the green **Code** button, then choose **Download ZIP**.
+2. **Unzip:** Find the downloaded ZIP file, usually in your Downloads folder. On Windows, right-click it and choose **Extract All**, then **Extract**. On a Mac, double-click the ZIP file to unzip it.
+3. **Open the extracted folder:** Open the new folder and look for [winter-siege.html](winter-siege.html). You may need to open one more folder inside it. Windows may show the name as **winter-siege** if file extensions are hidden.
+4. **Launch the app:** Double-click [winter-siege.html](winter-siege.html) to open it in your browser. If it opens in another program, right-click it, choose **Open with**, and select your browser, such as Chrome or Edge.
+5. **Wait for the calculations:** The app starts calculating automatically. Once it finishes, you can explore the plans, plots, and settings.
+
+**Important:** Extract the whole ZIP before opening the page. Do not open it from inside the ZIP or move the HTML out of its folder; keep the other files and folders with it so the squad images and guides work. After downloading, the app works offline.
+
 ## Planning model
 
 The current source is [the updated optimizer handover](docs/winter_siege_optimizer_spec_updated.md), together with the DOV guide and user-confirmed heart resets:
