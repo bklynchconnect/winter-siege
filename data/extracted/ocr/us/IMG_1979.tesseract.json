@@ -1,0 +1,208 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1979.PNG",
+  "text": "120/208 # x42\n\n7 |Ludwigj23's Squad 2\n\npammo siSquad/2\n\nils\n\n[Rewards]\n\nS11371997571,014\n\nLILY\n\nLILY\n\nfAlliancell*abell\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 159,
+      "y": 761,
+      "width": 186,
+      "height": 47,
+      "confidence": 0,
+      "text": "120/208"
+    },
+    {
+      "level": 5,
+      "x": 385,
+      "y": 757,
+      "width": 15,
+      "height": 48,
+      "confidence": 76.534927,
+      "text": "#"
+    },
+    {
+      "level": 5,
+      "x": 427,
+      "y": 764,
+      "width": 78,
+      "height": 36,
+      "confidence": 38.064594,
+      "text": "x42"
+    },
+    {
+      "level": 5,
+      "x": 102,
+      "y": 880,
+      "width": 28,
+      "height": 39,
+      "confidence": 92.892204,
+      "text": "7"
+    },
+    {
+      "level": 5,
+      "x": 144,
+      "y": 872,
+      "width": 254,
+      "height": 80,
+      "confidence": 0,
+      "text": "|Ludwigj23's"
+    },
+    {
+      "level": 5,
+      "x": 418,
+      "y": 880,
+      "width": 104,
+      "height": 48,
+      "confidence": 96.376244,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 544,
+      "y": 880,
+      "width": 19,
+      "height": 37,
+      "confidence": 96.376244,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 190,
+      "y": 1832,
+      "width": 131,
+      "height": 41,
+      "confidence": 13.869255,
+      "text": "pammo"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1828,
+      "width": 186,
+      "height": 60,
+      "confidence": 13.864281,
+      "text": "siSquad/2"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1974,
+      "width": 74,
+      "height": 71,
+      "confidence": 33.016121,
+      "text": "ils"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2061,
+      "width": 126,
+      "height": 26,
+      "confidence": 82.932968,
+      "text": "[Rewards]"
+    },
+    {
+      "level": 5,
+      "x": 732,
+      "y": 764,
+      "width": 339,
+      "height": 41,
+      "confidence": 0,
+      "text": "S11371997571,014"
+    },
+    {
+      "level": 5,
+      "x": 967,
+      "y": 872,
+      "width": 105,
+      "height": 49,
+      "confidence": 30.029915,
+      "text": "LILY"
+    },
+    {
+      "level": 5,
+      "x": 967,
+      "y": 1827,
+      "width": 105,
+      "height": 48,
+      "confidence": 33.843506,
+      "text": "LILY"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 158,
+      "height": 21,
+      "confidence": 11.856697,
+      "text": "fAlliancell*abell"
+    }
+  ],
+  "power_text": "2352\n\n677,249,972\n\n1\n\n675,011,246\n\n2\n\n662,481,374\n\n2\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 876,
+      "width": 236,
+      "height": 54,
+      "confidence": 0,
+      "text": "2352"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 994,
+      "width": 302,
+      "height": 43,
+      "confidence": 0,
+      "text": "677,249,972"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1198,
+      "width": 98,
+      "height": 49,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1313,
+      "width": 300,
+      "height": 42,
+      "confidence": 0,
+      "text": "675,011,246"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1513,
+      "width": 233,
+      "height": 54,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1631,
+      "width": 302,
+      "height": 42,
+      "confidence": 0,
+      "text": "662,481,374"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1831,
+      "width": 196,
+      "height": 54,
+      "confidence": 0,
+      "text": "2"
+    }
+  ]
+}

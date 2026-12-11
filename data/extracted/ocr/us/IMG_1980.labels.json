@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1980.PNG",
+  "stronghold_header": ", Stronghold 2 (Advanced)",
+  "total_text": "¢’ 13.199,571.014",
+  "labels": [
+    {
+      "power_text": "651,647,751",
+      "power_y": 1019,
+      "text": "10 Spammo's Squad 2",
+      "confidence": 86
+    },
+    {
+      "power_text": "614,909,886",
+      "power_y": 1337,
+      "text": "11 Furking's Squad 1",
+      "confidence": 89
+    },
+    {
+      "power_text": "613,053,865",
+      "power_y": 1654,
+      "text": "12 Shade's Squad 1",
+      "confidence": 91
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1942.PNG",
+  "stronghold_header": "| Stronghold 3 (Advanced)",
+  "total_text": "+ 17,278,575,567",
+  "labels": [
+    {
+      "power_text": "2,467,532,481",
+      "power_y": 973,
+      "text": "1 Tp [SUN] GS (3DEMONKING'g Squad 2 +4-",
+      "confidence": 61
+    },
+    {
+      "power_text": "1,904,536,145",
+      "power_y": 1322,
+      "text": "2 [SUN] Dh &¢3star's Squad 2",
+      "confidence": 76
+    },
+    {
+      "power_text": "1,474,837,159",
+      "power_y": 1640,
+      "text": "3 [SUN] Luminous Apple's Squad 1",
+      "confidence": 95
+    }
+  ]
+}

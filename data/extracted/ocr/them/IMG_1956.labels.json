@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1956.PNG",
+  "stronghold_header": "Stronghold 5 (Primitive)",
+  "total_text": "15,406,452,036",
+  "labels": [
+    {
+      "power_text": "2,256,872,035",
+      "power_y": 992,
+      "text": "1 [SUN] YULG3MOON's Squad 2",
+      "confidence": 71
+    },
+    {
+      "power_text": "1,726,715,898",
+      "power_y": 1322,
+      "text": "2 [SUN] サク シーco3s Squad 1",
+      "confidence": 78
+    },
+    {
+      "power_text": "1,128,866,816",
+      "power_y": 1640,
+      "text": "3 [SUN] 50 23's Squad 1",
+      "confidence": 69
+    }
+  ]
+}

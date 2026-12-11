@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1999.PNG",
+  "stronghold_header": "Stronghold 5 (Primitive)",
+  "total_text": "に 9 716.904.677",
+  "labels": [
+    {
+      "power_text": "530,217,747",
+      "power_y": 1021,
+      "text": "4 Jinx's Squad 2",
+      "confidence": 90
+    },
+    {
+      "power_text": "527,938,968",
+      "power_y": 1340,
+      "text": "5 BringEzeHorizon's Squad 1",
+      "confidence": 91
+    },
+    {
+      "power_text": "524,977,223",
+      "power_y": 1658,
+      "text": "6 Damouz's Squad 1",
+      "confidence": 88
+    }
+  ]
+}

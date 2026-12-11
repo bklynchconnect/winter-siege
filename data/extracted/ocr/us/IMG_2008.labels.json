@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_2008.PNG",
+  "stronghold_header": "Stronghold 6 (Primitive)",
+  "total_text": "+ 9,236,865,255",
+  "labels": [
+    {
+      "power_text": "475,104,291",
+      "power_y": 1036,
+      "text": "7 Panda Claus's Squad 1",
+      "confidence": 91
+    },
+    {
+      "power_text": "469,057,861",
+      "power_y": 1354,
+      "text": "8 TeenAngst Piggy's Squad 1",
+      "confidence": 88
+    },
+    {
+      "power_text": "462,098,808",
+      "power_y": 1672,
+      "text": "9 Camaro's Squad 2",
+      "confidence": 92
+    }
+  ]
+}

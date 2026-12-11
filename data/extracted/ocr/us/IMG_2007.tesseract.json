@@ -1,0 +1,370 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_2007.PNG",
+  "text": "Troops\n\n! '% 120/20 x2]\n\nJR (508,341,411\nal YOVYVYe\n\n5 Stinky's Squad 1\n\n¥ (¥ 501,332,957\n\nYOY\n\n6 |Roblotiizards Squad 1\n\n® 485,151,077\nAAA A AJ\n\n7 Panda Claus's'Sauad!l\n\nils\n\n[Rewards\n\n$/97236/865/255\n\nfAlliancellfabell\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 256,
+      "y": 622,
+      "width": 133,
+      "height": 41,
+      "confidence": 96.090302,
+      "text": "Troops"
+    },
+    {
+      "level": 5,
+      "x": 112,
+      "y": 765,
+      "width": 16,
+      "height": 35,
+      "confidence": 89.615608,
+      "text": "!"
+    },
+    {
+      "level": 5,
+      "x": 154,
+      "y": 756,
+      "width": 44,
+      "height": 58,
+      "confidence": 0,
+      "text": "'%"
+    },
+    {
+      "level": 5,
+      "x": 212,
+      "y": 756,
+      "width": 134,
+      "height": 58,
+      "confidence": 25.122635,
+      "text": "120/20"
+    },
+    {
+      "level": 5,
+      "x": 388,
+      "y": 764,
+      "width": 102,
+      "height": 39,
+      "confidence": 44.214363,
+      "text": "x2]"
+    },
+    {
+      "level": 5,
+      "x": 194,
+      "y": 1094,
+      "width": 2,
+      "height": 4,
+      "confidence": 27.942162,
+      "text": "JR"
+    },
+    {
+      "level": 5,
+      "x": 285,
+      "y": 1047,
+      "width": 287,
+      "height": 47,
+      "confidence": 20.978699,
+      "text": "(508,341,411"
+    },
+    {
+      "level": 5,
+      "x": 143,
+      "y": 1110,
+      "width": 94,
+      "height": 31,
+      "confidence": 49.653999,
+      "text": "al"
+    },
+    {
+      "level": 5,
+      "x": 342,
+      "y": 1117,
+      "width": 207,
+      "height": 39,
+      "confidence": 1.275108,
+      "text": "YOVYVYe"
+    },
+    {
+      "level": 5,
+      "x": 100,
+      "y": 1255,
+      "width": 31,
+      "height": 41,
+      "confidence": 91.324356,
+      "text": "5"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1244,
+      "width": 161,
+      "height": 84,
+      "confidence": 26.54702,
+      "text": "Stinky's"
+    },
+    {
+      "level": 5,
+      "x": 334,
+      "y": 1244,
+      "width": 98,
+      "height": 84,
+      "confidence": 31.448883,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 447,
+      "y": 1257,
+      "width": 18,
+      "height": 37,
+      "confidence": 31.448883,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 108,
+      "y": 1352,
+      "width": 36,
+      "height": 21,
+      "confidence": 0,
+      "text": "¥"
+    },
+    {
+      "level": 5,
+      "x": 285,
+      "y": 1369,
+      "width": 36,
+      "height": 38,
+      "confidence": 33.671463,
+      "text": "(¥"
+    },
+    {
+      "level": 5,
+      "x": 338,
+      "y": 1372,
+      "width": 245,
+      "height": 39,
+      "confidence": 96.72477,
+      "text": "501,332,957"
+    },
+    {
+      "level": 5,
+      "x": 271,
+      "y": 1436,
+      "width": 278,
+      "height": 51,
+      "confidence": 0,
+      "text": "YOY"
+    },
+    {
+      "level": 5,
+      "x": 98,
+      "y": 1573,
+      "width": 34,
+      "height": 41,
+      "confidence": 92.139999,
+      "text": "6"
+    },
+    {
+      "level": 5,
+      "x": 161,
+      "y": 1572,
+      "width": 419,
+      "height": 52,
+      "confidence": 25.947754,
+      "text": "|Roblotiizards"
+    },
+    {
+      "level": 5,
+      "x": 446,
+      "y": 1550,
+      "width": 103,
+      "height": 88,
+      "confidence": 80.4562,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 563,
+      "y": 1550,
+      "width": 15,
+      "height": 88,
+      "confidence": 80.4562,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 285,
+      "y": 1687,
+      "width": 36,
+      "height": 43,
+      "confidence": 31.101974,
+      "text": "®"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1690,
+      "width": 238,
+      "height": 40,
+      "confidence": 96.060707,
+      "text": "485,151,077"
+    },
+    {
+      "level": 5,
+      "x": 261,
+      "y": 1754,
+      "width": 124,
+      "height": 50,
+      "confidence": 25.36689,
+      "text": "AAA"
+    },
+    {
+      "level": 5,
+      "x": 431,
+      "y": 1754,
+      "width": 8,
+      "height": 39,
+      "confidence": 25.36689,
+      "text": "A"
+    },
+    {
+      "level": 5,
+      "x": 506,
+      "y": 1754,
+      "width": 43,
+      "height": 39,
+      "confidence": 61.101147,
+      "text": "AJ"
+    },
+    {
+      "level": 5,
+      "x": 101,
+      "y": 1891,
+      "width": 31,
+      "height": 34,
+      "confidence": 90.167023,
+      "text": "7"
+    },
+    {
+      "level": 5,
+      "x": 161,
+      "y": 1884,
+      "width": 121,
+      "height": 47,
+      "confidence": 41.254765,
+      "text": "Panda"
+    },
+    {
+      "level": 5,
+      "x": 300,
+      "y": 1884,
+      "width": 282,
+      "height": 47,
+      "confidence": 0,
+      "text": "Claus's'Sauad!l"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1974,
+      "width": 74,
+      "height": 71,
+      "confidence": 33.016121,
+      "text": "ils"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2065,
+      "width": 125,
+      "height": 22,
+      "confidence": 38.361298,
+      "text": "[Rewards"
+    },
+    {
+      "level": 5,
+      "x": 713,
+      "y": 760,
+      "width": 357,
+      "height": 46,
+      "confidence": 10.323746,
+      "text": "$/97236/865/255"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 158,
+      "height": 21,
+      "confidence": 10.078217,
+      "text": "fAlliancellfabell"
+    }
+  ],
+  "power_text": "2\n\n508,34141\n\n1\n\n501,332,957\n\n1\n\n485,151,077\n\n19\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 934,
+      "width": 298,
+      "height": 55,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1052,
+      "width": 294,
+      "height": 43,
+      "confidence": 0,
+      "text": "508,34141"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1255,
+      "width": 137,
+      "height": 51,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1371,
+      "width": 301,
+      "height": 41,
+      "confidence": 0,
+      "text": "501,332,957"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1570,
+      "width": 253,
+      "height": 55,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1688,
+      "width": 298,
+      "height": 43,
+      "confidence": 0,
+      "text": "485,151,077"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1888,
+      "width": 254,
+      "height": 37,
+      "confidence": 0,
+      "text": "19"
+    }
+  ]
+}

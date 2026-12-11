@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1941.PNG",
+  "stronghold_header": ", Stronghold 2 (Advanced)",
+  "total_text": "- 17,241,276,985",
+  "labels": [
+    {
+      "power_text": "462,044,477",
+      "power_y": 1129,
+      "text": "18 [SUN]9 は や て い ぃ 9 Squad 1",
+      "confidence": 85
+    },
+    {
+      "power_text": "447,772,709",
+      "power_y": 1445,
+      "text": "19 【SUN] た ま に 現 れる 八 下 Squad 1",
+      "confidence": 81
+    },
+    {
+      "power_text": "442,850,144",
+      "power_y": 1764,
+      "text": "20 [SUN] まみ み '$ Squad 1",
+      "confidence": 85
+    }
+  ]
+}

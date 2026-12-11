@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1949.PNG",
+  "stronghold_header": "Stronghold 4 (Primitive)",
+  "total_text": "© 12.331,.894,106",
+  "labels": [
+    {
+      "power_text": "2,021,264,603",
+      "power_y": 992,
+      "text": "1 [SUN] Dh &¢3star's Squad 1",
+      "confidence": 81
+    },
+    {
+      "power_text": "923,699,783",
+      "power_y": 1320,
+      "text": "2 [SUN] £ も っ さり co3MOHILAND's Squad 1",
+      "confidence": 83
+    },
+    {
+      "power_text": "742,469,552",
+      "power_y": 1640,
+      "text": "3 [SUN] hiragi's Squad 1",
+      "confidence": 86
+    }
+  ]
+}

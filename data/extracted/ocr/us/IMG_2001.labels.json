@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_2001.PNG",
+  "stronghold_header": "Stronghold 5 (Primitive)",
+  "total_text": "に 9 716.904.677",
+  "labels": [
+    {
+      "power_text": "521,946,438",
+      "power_y": 1043,
+      "text": "7 TOTALIZATOR's Squad 2",
+      "confidence": 94
+    },
+    {
+      "power_text": "506,671,987",
+      "power_y": 1361,
+      "text": "8 Possibly Nix's Squad 1",
+      "confidence": 94
+    },
+    {
+      "power_text": "495,842,220",
+      "power_y": 1680,
+      "text": "9 MadaraSama's Squad 2",
+      "confidence": 90
+    }
+  ]
+}

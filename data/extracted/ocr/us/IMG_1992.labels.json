@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1992.PNG",
+  "stronghold_header": "Stronghold 4 (Primitive)",
+  "total_text": "¢ 9,213.276,740",
+  "labels": [
+    {
+      "power_text": "519,545,530",
+      "power_y": 979,
+      "text": "4 Sleighmo's Squad 2",
+      "confidence": 93
+    },
+    {
+      "power_text": "503,454,294",
+      "power_y": 1298,
+      "text": "5 Artémis=——'s Squad 2",
+      "confidence": 81
+    },
+    {
+      "power_text": "490,914,079",
+      "power_y": 1615,
+      "text": "6 Spam farm's Squad 1",
+      "confidence": 89
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1981.PNG",
+  "text": "120/200 # a2 ©h131199/571/014\n\n13 |ImJustJace!s'Squad'2 ak;\n\n© —-\nA Ts @ 100%\n\n14 |MadaraSama's Squad 1\n\nR3 115,\nSN rr\n\nSOE CTT @ 100%\n\n15 |Stuffed|Ferret'sSquad|1\n\nR3\na YVVVY  @ 00%\n\n16 | Nikara's Squad'1 LILY\n\nils\n\n[Rewards] fAlliancellfabel\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 159,
+      "y": 761,
+      "width": 186,
+      "height": 47,
+      "confidence": 46.170166,
+      "text": "120/200"
+    },
+    {
+      "level": 5,
+      "x": 383,
+      "y": 743,
+      "width": 12,
+      "height": 72,
+      "confidence": 4.749458,
+      "text": "#"
+    },
+    {
+      "level": 5,
+      "x": 370,
+      "y": 757,
+      "width": 135,
+      "height": 48,
+      "confidence": 54.988247,
+      "text": "a2"
+    },
+    {
+      "level": 5,
+      "x": 732,
+      "y": 764,
+      "width": 339,
+      "height": 41,
+      "confidence": 0,
+      "text": "©h131199/571/014"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 899,
+      "width": 45,
+      "height": 40,
+      "confidence": 92.044365,
+      "text": "13"
+    },
+    {
+      "level": 5,
+      "x": 162,
+      "y": 897,
+      "width": 411,
+      "height": 41,
+      "confidence": 18.240204,
+      "text": "|ImJustJace!s'Squad'2"
+    },
+    {
+      "level": 5,
+      "x": 967,
+      "y": 888,
+      "width": 108,
+      "height": 61,
+      "confidence": 28.745483,
+      "text": "ak;"
+    },
+    {
+      "level": 5,
+      "x": 107,
+      "y": 965,
+      "width": 72,
+      "height": 76,
+      "confidence": 0,
+      "text": "©"
+    },
+    {
+      "level": 5,
+      "x": 212,
+      "y": 987,
+      "width": 46,
+      "height": 16,
+      "confidence": 24.325264,
+      "text": "—-"
+    },
+    {
+      "level": 5,
+      "x": 118,
+      "y": 989,
+      "width": 136,
+      "height": 160,
+      "confidence": 45.369293,
+      "text": "A"
+    },
+    {
+      "level": 5,
+      "x": 324,
+      "y": 1079,
+      "width": 224,
+      "height": 39,
+      "confidence": 15.556374,
+      "text": "Ts"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1074,
+      "width": 38,
+      "height": 51,
+      "confidence": 73.323235,
+      "text": "@"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 1082,
+      "width": 94,
+      "height": 26,
+      "confidence": 96.924835,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 90,
+      "y": 1217,
+      "width": 50,
+      "height": 39,
+      "confidence": 78.249702,
+      "text": "14"
+    },
+    {
+      "level": 5,
+      "x": 162,
+      "y": 1216,
+      "width": 441,
+      "height": 51,
+      "confidence": 53.833237,
+      "text": "|MadaraSama's"
+    },
+    {
+      "level": 5,
+      "x": 467,
+      "y": 1193,
+      "width": 100,
+      "height": 79,
+      "confidence": 89.044952,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 586,
+      "y": 1193,
+      "width": 21,
+      "height": 79,
+      "confidence": 87.440216,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 109,
+      "y": 1314,
+      "width": 33,
+      "height": 21,
+      "confidence": 92.629814,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 156,
+      "y": 1320,
+      "width": 34,
+      "height": 18,
+      "confidence": 24.188187,
+      "text": "115,"
+    },
+    {
+      "level": 5,
+      "x": 134,
+      "y": 1340,
+      "width": 39,
+      "height": 16,
+      "confidence": 42.92902,
+      "text": "SN"
+    },
+    {
+      "level": 5,
+      "x": 200,
+      "y": 1336,
+      "width": 33,
+      "height": 30,
+      "confidence": 39.294964,
+      "text": "rr"
+    },
+    {
+      "level": 5,
+      "x": 118,
+      "y": 1353,
+      "width": 137,
+      "height": 82,
+      "confidence": 8.164932,
+      "text": "SOE"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1397,
+      "width": 263,
+      "height": 40,
+      "confidence": 19.834175,
+      "text": "CTT"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1392,
+      "width": 36,
+      "height": 52,
+      "confidence": 63.196434,
+      "text": "@"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 1401,
+      "width": 94,
+      "height": 25,
+      "confidence": 95.786613,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1535,
+      "width": 45,
+      "height": 40,
+      "confidence": 93.230202,
+      "text": "15"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1534,
+      "width": 455,
+      "height": 51,
+      "confidence": 22.550804,
+      "text": "|Stuffed|Ferret'sSquad|1"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1632,
+      "width": 27,
+      "height": 20,
+      "confidence": 45.488811,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1722,
+      "width": 46,
+      "height": 9,
+      "confidence": 27.434204,
+      "text": "a"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1715,
+      "width": 263,
+      "height": 40,
+      "confidence": 16.917328,
+      "text": "YVVVY"
+    },
+    {
+      "level": 5,
+      "x": 595,
+      "y": 1691,
+      "width": 74,
+      "height": 88,
+      "confidence": 32.816055,
+      "text": " @"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 1719,
+      "width": 94,
+      "height": 26,
+      "confidence": 52.628937,
+      "text": "00%"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1853,
+      "width": 48,
+      "height": 39,
+      "confidence": 96.817482,
+      "text": "16"
+    },
+    {
+      "level": 5,
+      "x": 148,
+      "y": 1841,
+      "width": 12,
+      "height": 66,
+      "confidence": 63.262894,
+      "text": "|"
+    },
+    {
+      "level": 5,
+      "x": 171,
+      "y": 1841,
+      "width": 148,
+      "height": 66,
+      "confidence": 63.262894,
+      "text": "Nikara's"
+    },
+    {
+      "level": 5,
+      "x": 341,
+      "y": 1854,
+      "width": 134,
+      "height": 49,
+      "confidence": 36.073727,
+      "text": "Squad'1"
+    },
+    {
+      "level": 5,
+      "x": 967,
+      "y": 1847,
+      "width": 105,
+      "height": 47,
+      "confidence": 31.088173,
+      "text": "LILY"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1974,
+      "width": 74,
+      "height": 71,
+      "confidence": 33.016121,
+      "text": "ils"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2057,
+      "width": 128,
+      "height": 36,
+      "confidence": 33.109505,
+      "text": "[Rewards]"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 158,
+      "height": 21,
+      "confidence": 0,
+      "text": "fAlliancellfabel"
+    }
+  ],
+  "power_text": "12\n\n606,025,628\n\n1\n\n602,756,375\n\n1\n\n590,402,910\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 896,
+      "width": 246,
+      "height": 54,
+      "confidence": 0,
+      "text": "12"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1014,
+      "width": 302,
+      "height": 42,
+      "confidence": 0,
+      "text": "606,025,628"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1214,
+      "width": 276,
+      "height": 54,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1332,
+      "width": 302,
+      "height": 42,
+      "confidence": 0,
+      "text": "602,756,375"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1532,
+      "width": 288,
+      "height": 54,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1649,
+      "width": 301,
+      "height": 43,
+      "confidence": 0,
+      "text": "590,402,910"
+    }
+  ]
+}

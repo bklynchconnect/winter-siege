@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1993.PNG",
+  "stronghold_header": "Stronghold 4 (Primitive)",
+  "total_text": "¢ 9,213.276,740",
+  "labels": [
+    {
+      "power_text": "476,090,801",
+      "power_y": 1009,
+      "text": "7 Matty D's Squad 1",
+      "confidence": 95
+    },
+    {
+      "power_text": "472,260,065",
+      "power_y": 1328,
+      "text": "8 Skar's Squad 2",
+      "confidence": 93
+    },
+    {
+      "power_text": "463,607,945",
+      "power_y": 1646,
+      "text": "9 TOTALIZATOR's Squad 1",
+      "confidence": 92
+    }
+  ]
+}

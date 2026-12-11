@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1977.PNG",
+  "stronghold_header": ", Stronghold 2 (Advanced)",
+  "total_text": "¢’ 13.199,571.014",
+  "labels": [
+    {
+      "power_text": "842,492,408",
+      "power_y": 992,
+      "text": "1 Tr. Slystallone's Squad 1 #",
+      "confidence": 74
+    },
+    {
+      "power_text": "808,068,696",
+      "power_y": 1322,
+      "text": "2 Spammo's Squad 1",
+      "confidence": 86
+    },
+    {
+      "power_text": "788,126,373",
+      "power_y": 1639,
+      "text": "3 SparkyEIlf Barbie's Squad 1",
+      "confidence": 82
+    }
+  ]
+}

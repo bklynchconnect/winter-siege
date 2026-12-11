@@ -1,0 +1,122 @@
+[
+  {
+    "team": "us",
+    "stronghold": 1,
+    "squads": 20,
+    "total_power": 24576457958,
+    "displayed_total_power": 24576457958,
+    "difference": 0,
+    "power_order_issues": [],
+    "icon_issues": []
+  },
+  {
+    "team": "us",
+    "stronghold": 2,
+    "squads": 20,
+    "total_power": 13199571014,
+    "displayed_total_power": 13199571014,
+    "difference": 0,
+    "power_order_issues": [],
+    "icon_issues": []
+  },
+  {
+    "team": "us",
+    "stronghold": 3,
+    "squads": 20,
+    "total_power": 13118699537,
+    "displayed_total_power": 13118699537,
+    "difference": 0,
+    "power_order_issues": [],
+    "icon_issues": []
+  },
+  {
+    "team": "us",
+    "stronghold": 4,
+    "squads": 20,
+    "total_power": 9213276740,
+    "displayed_total_power": 9213276740,
+    "difference": 0,
+    "power_order_issues": [],
+    "icon_issues": []
+  },
+  {
+    "team": "us",
+    "stronghold": 5,
+    "squads": 20,
+    "total_power": 9716904677,
+    "displayed_total_power": 9716904677,
+    "difference": 0,
+    "power_order_issues": [],
+    "icon_issues": []
+  },
+  {
+    "team": "us",
+    "stronghold": 6,
+    "squads": 20,
+    "total_power": 9236865255,
+    "displayed_total_power": 9236865255,
+    "difference": 0,
+    "power_order_issues": [],
+    "icon_issues": []
+  },
+  {
+    "team": "them",
+    "stronghold": 1,
+    "squads": 20,
+    "total_power": 19354796741,
+    "displayed_total_power": 19354796741,
+    "difference": 0,
+    "power_order_issues": [],
+    "icon_issues": []
+  },
+  {
+    "team": "them",
+    "stronghold": 2,
+    "squads": 20,
+    "total_power": 17241276985,
+    "displayed_total_power": 17241276985,
+    "difference": 0,
+    "power_order_issues": [],
+    "icon_issues": []
+  },
+  {
+    "team": "them",
+    "stronghold": 3,
+    "squads": 20,
+    "total_power": 17278575567,
+    "displayed_total_power": 17278575567,
+    "difference": 0,
+    "power_order_issues": [],
+    "icon_issues": []
+  },
+  {
+    "team": "them",
+    "stronghold": 4,
+    "squads": 20,
+    "total_power": 12331894106,
+    "displayed_total_power": 12331894106,
+    "difference": 0,
+    "power_order_issues": [],
+    "icon_issues": []
+  },
+  {
+    "team": "them",
+    "stronghold": 5,
+    "squads": 20,
+    "total_power": 15406452036,
+    "displayed_total_power": 15406452036,
+    "difference": 0,
+    "power_order_issues": [],
+    "icon_issues": []
+  },
+  {
+    "team": "them",
+    "stronghold": 6,
+    "squads": 20,
+    "total_power": 12489270919,
+    "displayed_total_power": 12489270919,
+    "difference": 0,
+    "power_order_issues": [],
+    "icon_issues": []
+  }
+]

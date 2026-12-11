@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1978.PNG",
+  "stronghold_header": ", Stronghold 2 (Advanced)",
+  "total_text": "¢’ 13.199,571.014",
+  "labels": [
+    {
+      "power_text": "769,987,370",
+      "power_y": 1084,
+      "text": "4 snowflake's Squad 1",
+      "confidence": 89
+    },
+    {
+      "power_text": "744,380,462",
+      "power_y": 1404,
+      "text": "5 Toni B's Squad 2",
+      "confidence": 67
+    },
+    {
+      "power_text": "736,870,777",
+      "power_y": 1721,
+      "text": "6 Christmas Tree's Squad 1",
+      "confidence": 94
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_2004.PNG",
+  "text": "120/200 # x21\n\n16 |eagle/s Squad'2\nEIR\n\nR3 Wl\n\n‘Rid AAA 4\n\nJ\n\n17. MarshMilo's'Squad 1\nCm\n\n19 |VJ3010's Squadi2\na —\n\nils\n\n[Rewards]\n\n©19)716,904 6717\nvy\n\nfAlliancell*abell\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 159,
+      "y": 761,
+      "width": 186,
+      "height": 47,
+      "confidence": 5.546104,
+      "text": "120/200"
+    },
+    {
+      "level": 5,
+      "x": 378,
+      "y": 757,
+      "width": 21,
+      "height": 48,
+      "confidence": 56.543011,
+      "text": "#"
+    },
+    {
+      "level": 5,
+      "x": 427,
+      "y": 764,
+      "width": 63,
+      "height": 36,
+      "confidence": 47.819283,
+      "text": "x21"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 868,
+      "width": 48,
+      "height": 39,
+      "confidence": 93.00177,
+      "text": "16"
+    },
+    {
+      "level": 5,
+      "x": 147,
+      "y": 863,
+      "width": 143,
+      "height": 59,
+      "confidence": 54.233624,
+      "text": "|eagle/s"
+    },
+    {
+      "level": 5,
+      "x": 309,
+      "y": 863,
+      "width": 146,
+      "height": 59,
+      "confidence": 54.233624,
+      "text": "Squad'2"
+    },
+    {
+      "level": 5,
+      "x": 179,
+      "y": 927,
+      "width": 74,
+      "height": 28,
+      "confidence": 18.783562,
+      "text": "EIR"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 965,
+      "width": 32,
+      "height": 20,
+      "confidence": 90.035362,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 189,
+      "y": 950,
+      "width": 76,
+      "height": 56,
+      "confidence": 0,
+      "text": "Wl"
+    },
+    {
+      "level": 5,
+      "x": 246,
+      "y": 1082,
+      "width": 8,
+      "height": 14,
+      "confidence": 31.864288,
+      "text": "‘Rid"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1048,
+      "width": 263,
+      "height": 40,
+      "confidence": 44.821835,
+      "text": "AAA"
+    },
+    {
+      "level": 5,
+      "x": 531,
+      "y": 1044,
+      "width": 19,
+      "height": 56,
+      "confidence": 73.141724,
+      "text": "4"
+    },
+    {
+      "level": 5,
+      "x": 451,
+      "y": 1219,
+      "width": 70,
+      "height": 16,
+      "confidence": 46.684219,
+      "text": "J"
+    },
+    {
+      "level": 5,
+      "x": 94,
+      "y": 1186,
+      "width": 43,
+      "height": 39,
+      "confidence": 52.221062,
+      "text": "17."
+    },
+    {
+      "level": 5,
+      "x": 162,
+      "y": 1185,
+      "width": 390,
+      "height": 50,
+      "confidence": 45.240486,
+      "text": "MarshMilo's'Squad"
+    },
+    {
+      "level": 5,
+      "x": 534,
+      "y": 1166,
+      "width": 19,
+      "height": 74,
+      "confidence": 95.959579,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 119,
+      "y": 1246,
+      "width": 151,
+      "height": 32,
+      "confidence": 31.063721,
+      "text": "Cm"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1822,
+      "width": 48,
+      "height": 40,
+      "confidence": 91.84713,
+      "text": "19"
+    },
+    {
+      "level": 5,
+      "x": 159,
+      "y": 1821,
+      "width": 244,
+      "height": 41,
+      "confidence": 32.601715,
+      "text": "|VJ3010's"
+    },
+    {
+      "level": 5,
+      "x": 403,
+      "y": 1823,
+      "width": 99,
+      "height": 38,
+      "confidence": 0,
+      "text": "Squadi2"
+    },
+    {
+      "level": 5,
+      "x": 93,
+      "y": 1881,
+      "width": 42,
+      "height": 55,
+      "confidence": 19.711647,
+      "text": "a"
+    },
+    {
+      "level": 5,
+      "x": 97,
+      "y": 1885,
+      "width": 175,
+      "height": 40,
+      "confidence": 0,
+      "text": "—"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1974,
+      "width": 74,
+      "height": 71,
+      "confidence": 33.016121,
+      "text": "ils"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2061,
+      "width": 126,
+      "height": 26,
+      "confidence": 82.932968,
+      "text": "[Rewards]"
+    },
+    {
+      "level": 5,
+      "x": 727,
+      "y": 764,
+      "width": 344,
+      "height": 41,
+      "confidence": 0,
+      "text": "©19)716,904"
+    },
+    {
+      "level": 5,
+      "x": 1002,
+      "y": 749,
+      "width": 74,
+      "height": 73,
+      "confidence": 38.937286,
+      "text": "6717"
+    },
+    {
+      "level": 5,
+      "x": 1022,
+      "y": 862,
+      "width": 50,
+      "height": 47,
+      "confidence": 30.036346,
+      "text": "vy"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 158,
+      "height": 21,
+      "confidence": 11.856697,
+      "text": "fAlliancell*abell"
+    }
+  ],
+  "power_text": "2\n\n450,100,839\n\n01\n\n439,272,704\n\n2\n\n434,639,832\n\n9\n\n2\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 868,
+      "width": 128,
+      "height": 51,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 983,
+      "width": 303,
+      "height": 42,
+      "confidence": 0,
+      "text": "450,100,839"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1183,
+      "width": 224,
+      "height": 54,
+      "confidence": 0,
+      "text": "01"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1301,
+      "width": 303,
+      "height": 42,
+      "confidence": 0,
+      "text": "439,272,704"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1501,
+      "width": 245,
+      "height": 54,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1620,
+      "width": 303,
+      "height": 41,
+      "confidence": 0,
+      "text": "434,639,832"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1683,
+      "width": 223,
+      "height": 42,
+      "confidence": 0,
+      "text": "9"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1822,
+      "width": 175,
+      "height": 51,
+      "confidence": 0,
+      "text": "2"
+    }
+  ]
+}

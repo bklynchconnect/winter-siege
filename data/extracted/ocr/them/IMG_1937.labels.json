@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1937.PNG",
+  "stronghold_header": ", Stronghold 2 (Advanced)",
+  "total_text": "- 17,241,276,985",
+  "labels": [
+    {
+      "power_text": "847,287,384",
+      "power_y": 1031,
+      "text": "7 [SUN] HIROTOBASKET's Squad 2",
+      "confidence": 69
+    },
+    {
+      "power_text": "810,507,698",
+      "power_y": 1349,
+      "text": "8 [SUN] Umic3's Squad 2",
+      "confidence": 57
+    },
+    {
+      "power_text": "659,806,394",
+      "power_y": 1670,
+      "text": "9 [SUN]LOLO's Squad 2",
+      "confidence": 91
+    }
+  ]
+}

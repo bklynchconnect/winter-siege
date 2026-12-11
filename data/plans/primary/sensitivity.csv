@@ -1,0 +1,13 @@
+morale_mode,margin_percent,attempts_per_squad,hearts,stars,attacks,primary_bound_reached,method
+linear,0,3,198,61,314,false,multi-start heuristic; no MILP in sensitivity sweep
+linear,0,10,303,126,443,true,multi-start heuristic; no MILP in sensitivity sweep
+linear,5,3,197,59,313,false,multi-start heuristic; no MILP in sensitivity sweep
+linear,5,10,303,126,680,true,multi-start heuristic; no MILP in sensitivity sweep
+linear,10,3,196,59,360,false,multi-start heuristic; no MILP in sensitivity sweep
+linear,10,10,303,126,536,true,multi-start heuristic; no MILP in sensitivity sweep
+none,0,3,98,19,98,false,multi-start heuristic; no MILP in sensitivity sweep
+none,0,10,195,57,195,false,multi-start heuristic; no MILP in sensitivity sweep
+none,5,3,98,19,98,false,multi-start heuristic; no MILP in sensitivity sweep
+none,5,10,191,57,191,false,multi-start heuristic; no MILP in sensitivity sweep
+none,10,3,98,19,98,false,multi-start heuristic; no MILP in sensitivity sweep
+none,10,10,191,57,191,false,multi-start heuristic; no MILP in sensitivity sweep

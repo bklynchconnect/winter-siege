@@ -1,0 +1,370 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1929.PNG",
+  "text": "Jy Stronghold 1 (Empowered) x\n\n0 7x63) Cl19/35477967741\n4 [SUN] nicoboc3's Squad 1\nor\n\nEe =\n\n5 [SUN] £5 5's Squad\n\n5\n\nQ\n\nQ\nS\n\n7 [SUN] £2. —c3's Squad 2\n\nils\n\nRewards) fAlliance]lfabell\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 240,
+      "y": 464,
+      "width": 85,
+      "height": 64,
+      "confidence": 53.833916,
+      "text": "Jy"
+    },
+    {
+      "level": 5,
+      "x": 342,
+      "y": 477,
+      "width": 245,
+      "height": 53,
+      "confidence": 96.43763,
+      "text": "Stronghold"
+    },
+    {
+      "level": 5,
+      "x": 600,
+      "y": 479,
+      "width": 16,
+      "height": 38,
+      "confidence": 54.523682,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 630,
+      "y": 474,
+      "width": 304,
+      "height": 56,
+      "confidence": 54.523682,
+      "text": "(Empowered)"
+    },
+    {
+      "level": 5,
+      "x": 1059,
+      "y": 447,
+      "width": 46,
+      "height": 73,
+      "confidence": 83.74189,
+      "text": "x"
+    },
+    {
+      "level": 5,
+      "x": 97,
+      "y": 759,
+      "width": 54,
+      "height": 72,
+      "confidence": 43.687981,
+      "text": "0"
+    },
+    {
+      "level": 5,
+      "x": 370,
+      "y": 755,
+      "width": 138,
+      "height": 63,
+      "confidence": 58.163475,
+      "text": "7x63)"
+    },
+    {
+      "level": 5,
+      "x": 708,
+      "y": 754,
+      "width": 364,
+      "height": 70,
+      "confidence": 0,
+      "text": "Cl19/35477967741"
+    },
+    {
+      "level": 5,
+      "x": 98,
+      "y": 905,
+      "width": 35,
+      "height": 38,
+      "confidence": 91.281174,
+      "text": "4"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 901,
+      "width": 105,
+      "height": 48,
+      "confidence": 58.414658,
+      "text": "[SUN]"
+    },
+    {
+      "level": 5,
+      "x": 272,
+      "y": 901,
+      "width": 349,
+      "height": 52,
+      "confidence": 22.827209,
+      "text": "nicoboc3's"
+    },
+    {
+      "level": 5,
+      "x": 482,
+      "y": 879,
+      "width": 106,
+      "height": 79,
+      "confidence": 22.827209,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 600,
+      "y": 879,
+      "width": 21,
+      "height": 79,
+      "confidence": 63.650459,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 106,
+      "y": 989,
+      "width": 566,
+      "height": 139,
+      "confidence": 45.117744,
+      "text": "or"
+    },
+    {
+      "level": 5,
+      "x": 102,
+      "y": 1078,
+      "width": 166,
+      "height": 80,
+      "confidence": 25.742462,
+      "text": "Ee"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1079,
+      "width": 52,
+      "height": 51,
+      "confidence": 68.467285,
+      "text": "="
+    },
+    {
+      "level": 5,
+      "x": 102,
+      "y": 1223,
+      "width": 28,
+      "height": 39,
+      "confidence": 95.097267,
+      "text": "5"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1215,
+      "width": 109,
+      "height": 62,
+      "confidence": 93.63385,
+      "text": "[SUN]"
+    },
+    {
+      "level": 5,
+      "x": 289,
+      "y": 1222,
+      "width": 58,
+      "height": 40,
+      "confidence": 65.185059,
+      "text": "£5"
+    },
+    {
+      "level": 5,
+      "x": 366,
+      "y": 1221,
+      "width": 67,
+      "height": 41,
+      "confidence": 27.684349,
+      "text": "5's"
+    },
+    {
+      "level": 5,
+      "x": 444,
+      "y": 1215,
+      "width": 141,
+      "height": 62,
+      "confidence": 11.723068,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 113,
+      "y": 1285,
+      "width": 18,
+      "height": 20,
+      "confidence": 42.566414,
+      "text": "5"
+    },
+    {
+      "level": 5,
+      "x": 652,
+      "y": 1336,
+      "width": 36,
+      "height": 36,
+      "confidence": 80.606773,
+      "text": "Q"
+    },
+    {
+      "level": 5,
+      "x": 638,
+      "y": 1654,
+      "width": 37,
+      "height": 36,
+      "confidence": 78.354874,
+      "text": "Q"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1715,
+      "width": 52,
+      "height": 52,
+      "confidence": 62.026745,
+      "text": "S"
+    },
+    {
+      "level": 5,
+      "x": 102,
+      "y": 1859,
+      "width": 28,
+      "height": 38,
+      "confidence": 96.175354,
+      "text": "7"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1855,
+      "width": 105,
+      "height": 49,
+      "confidence": 25.495399,
+      "text": "[SUN]"
+    },
+    {
+      "level": 5,
+      "x": 277,
+      "y": 1859,
+      "width": 68,
+      "height": 39,
+      "confidence": 0,
+      "text": "£2."
+    },
+    {
+      "level": 5,
+      "x": 414,
+      "y": 1836,
+      "width": 100,
+      "height": 76,
+      "confidence": 0,
+      "text": "—c3's"
+    },
+    {
+      "level": 5,
+      "x": 534,
+      "y": 1836,
+      "width": 103,
+      "height": 76,
+      "confidence": 96.572998,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 655,
+      "y": 1859,
+      "width": 22,
+      "height": 38,
+      "confidence": 96.572998,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1973,
+      "width": 75,
+      "height": 73,
+      "confidence": 10.634521,
+      "text": "ils"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2049,
+      "width": 129,
+      "height": 42,
+      "confidence": 51.848454,
+      "text": "Rewards)"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2058,
+      "width": 159,
+      "height": 22,
+      "confidence": 48.652859,
+      "text": "fAlliance]lfabell"
+    }
+  ],
+  "power_text": "031\n\n1,286,773,614\n\n551\n\n1,253,654,359\n\n1,231,632,485\n\n738\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 901,
+      "width": 294,
+      "height": 54,
+      "confidence": 0,
+      "text": "031"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1020,
+      "width": 277,
+      "height": 41,
+      "confidence": 29.330948,
+      "text": "1,286,773,614"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1219,
+      "width": 257,
+      "height": 54,
+      "confidence": 0,
+      "text": "551"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1338,
+      "width": 293,
+      "height": 41,
+      "confidence": 92.171623,
+      "text": "1,253,654,359"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1656,
+      "width": 279,
+      "height": 41,
+      "confidence": 92.51432,
+      "text": "1,231,632,485"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1855,
+      "width": 310,
+      "height": 54,
+      "confidence": 0,
+      "text": "738"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1987.PNG",
+  "stronghold_header": "| Stronghold 3 (Advanced)",
+  "total_text": "と 13.118.699,537",
+  "labels": [
+    {
+      "power_text": "629,802,321",
+      "power_y": 1076,
+      "text": "10 Sleighmo's Squad 1",
+      "confidence": 92
+    },
+    {
+      "power_text": "625,242,424",
+      "power_y": 1394,
+      "text": "11 Loki's Squad 1",
+      "confidence": 85
+    },
+    {
+      "power_text": "610,823,181",
+      "power_y": 1711,
+      "text": "12 SparkyEIf Barbie's Squad 2",
+      "confidence": 93
+    }
+  ]
+}

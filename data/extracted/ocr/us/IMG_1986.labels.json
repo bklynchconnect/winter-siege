@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1986.PNG",
+  "stronghold_header": "| Stronghold 3 (Advanced)",
+  "total_text": "と 13.118.699,537",
+  "labels": [
+    {
+      "power_text": "699,399,333",
+      "power_y": 1081,
+      "text": "7 NiX's Squad 2",
+      "confidence": 93
+    },
+    {
+      "power_text": "661,903,350",
+      "power_y": 1399,
+      "text": "8 RJs Squad 2",
+      "confidence": 92
+    },
+    {
+      "power_text": "655,072,896",
+      "power_y": 1717,
+      "text": "9 Red$§nake's Squad 2",
+      "confidence": 84
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1983.PNG",
+  "stronghold_header": ", Stronghold 2 (Advanced)",
+  "total_text": "¢’ 13.199,571.014",
+  "labels": [
+    {
+      "power_text": "561,225,563",
+      "power_y": 1129,
+      "text": "18 Spudolph's Squad 1",
+      "confidence": 80
+    },
+    {
+      "power_text": "557,412,529",
+      "power_y": 1448,
+      "text": "19 Titfs Squad 1",
+      "confidence": 92
+    },
+    {
+      "power_text": "549,161,115",
+      "power_y": 1766,
+      "text": "20 Sandrine's Squad 1",
+      "confidence": 90
+    }
+  ]
+}

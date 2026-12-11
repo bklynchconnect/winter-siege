@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1969.PNG",
+  "stronghold_header": "Stronghold 6 (Primitive)",
+  "total_text": "+ 12,489,270,919",
+  "labels": [
+    {
+      "power_text": "411,638,209",
+      "power_y": 1127,
+      "text": "18 [SUN] fujiko's Squad 2",
+      "confidence": 93
+    },
+    {
+      "power_text": "403,688,878",
+      "power_y": 1448,
+      "text": "19 [SUN] yamac3's Squad 1",
+      "confidence": 71
+    },
+    {
+      "power_text": "402,788,097",
+      "power_y": 1764,
+      "text": "20 [SUN] #345 > = —'s Squad 1",
+      "confidence": 75
+    }
+  ]
+}

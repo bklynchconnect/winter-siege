@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1944.PNG",
+  "stronghold_header": "| Stronghold 3 (Advanced)",
+  "total_text": "+ 17,278,575,567",
+  "labels": [
+    {
+      "power_text": "824,330,529",
+      "power_y": 1004,
+      "text": "7 [SUN] 9 すぎもと o3's Squad 1",
+      "confidence": 65
+    },
+    {
+      "power_text": "737,443,033",
+      "power_y": 1321,
+      "text": "8 [SUN] Jacko3crcew's Squad 1",
+      "confidence": 72
+    },
+    {
+      "power_text": "697,481,878",
+      "power_y": 1640,
+      "text": "9 [SUN]LOLO's Squad 1",
+      "confidence": 76
+    }
+  ]
+}

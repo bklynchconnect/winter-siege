@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1989.PNG",
+  "stronghold_header": "| Stronghold 3 (Advanced)",
+  "total_text": "と 13.118.699,537",
+  "labels": [
+    {
+      "power_text": "574,571,620",
+      "power_y": 1030,
+      "text": "16 snowflake's Squad 2",
+      "confidence": 92
+    },
+    {
+      "power_text": "563,363,490",
+      "power_y": 1349,
+      "text": "17 Jessie's Squad 1",
+      "confidence": 93
+    },
+    {
+      "power_text": "559,789,795",
+      "power_y": 1666,
+      "text": "18 Christmas Tree's Squad 2",
+      "confidence": 95
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1940.PNG",
+  "text": "|%] Stronghold 2 (Advanced) ~~ X\n\n&117/241,276,985\n\nS\n\nANE uad 2\n\nLaat\n\n18 [SUN] B13 °C 11 @'s Squad 1\n\nQ\n)\n\n[Rewands) fAlliancellfabel\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 265,
+      "y": 467,
+      "width": 78,
+      "height": 57,
+      "confidence": 1.877563,
+      "text": "|%]"
+    },
+    {
+      "level": 5,
+      "x": 362,
+      "y": 474,
+      "width": 551,
+      "height": 56,
+      "confidence": 95.808075,
+      "text": "Stronghold"
+    },
+    {
+      "level": 5,
+      "x": 625,
+      "y": 443,
+      "width": 24,
+      "height": 93,
+      "confidence": 94.799889,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 664,
+      "y": 474,
+      "width": 249,
+      "height": 56,
+      "confidence": 89.408592,
+      "text": "(Advanced)"
+    },
+    {
+      "level": 5,
+      "x": 966,
+      "y": 443,
+      "width": 47,
+      "height": 93,
+      "confidence": 12.417061,
+      "text": "~~"
+    },
+    {
+      "level": 5,
+      "x": 1059,
+      "y": 447,
+      "width": 46,
+      "height": 73,
+      "confidence": 69.318916,
+      "text": "X"
+    },
+    {
+      "level": 5,
+      "x": 714,
+      "y": 758,
+      "width": 357,
+      "height": 50,
+      "confidence": 0,
+      "text": "&117/241,276,985"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 834,
+      "width": 52,
+      "height": 52,
+      "confidence": 58.191307,
+      "text": "S"
+    },
+    {
+      "level": 5,
+      "x": 360,
+      "y": 975,
+      "width": 227,
+      "height": 44,
+      "confidence": 34.420456,
+      "text": "ANE"
+    },
+    {
+      "level": 5,
+      "x": 588,
+      "y": 979,
+      "width": 63,
+      "height": 37,
+      "confidence": 93.119202,
+      "text": "uad"
+    },
+    {
+      "level": 5,
+      "x": 672,
+      "y": 978,
+      "width": 21,
+      "height": 38,
+      "confidence": 96.65625,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 573,
+      "y": 1010,
+      "width": 66,
+      "height": 17,
+      "confidence": 25.739128,
+      "text": "Laat"
+    },
+    {
+      "level": 5,
+      "x": 89,
+      "y": 1591,
+      "width": 45,
+      "height": 76,
+      "confidence": 96.483994,
+      "text": "18"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1611,
+      "width": 94,
+      "height": 48,
+      "confidence": 30.886177,
+      "text": "[SUN]"
+    },
+    {
+      "level": 5,
+      "x": 257,
+      "y": 1611,
+      "width": 131,
+      "height": 42,
+      "confidence": 21.854263,
+      "text": "B13"
+    },
+    {
+      "level": 5,
+      "x": 367,
+      "y": 1591,
+      "width": 58,
+      "height": 76,
+      "confidence": 61.721214,
+      "text": "°C"
+    },
+    {
+      "level": 5,
+      "x": 443,
+      "y": 1624,
+      "width": 26,
+      "height": 28,
+      "confidence": 21.692673,
+      "text": "11"
+    },
+    {
+      "level": 5,
+      "x": 476,
+      "y": 1613,
+      "width": 68,
+      "height": 40,
+      "confidence": 21.692673,
+      "text": "@'s"
+    },
+    {
+      "level": 5,
+      "x": 542,
+      "y": 1614,
+      "width": 146,
+      "height": 49,
+      "confidence": 82.501129,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 671,
+      "y": 1591,
+      "width": 20,
+      "height": 76,
+      "confidence": 82.501129,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 628,
+      "y": 1727,
+      "width": 37,
+      "height": 37,
+      "confidence": 70.443985,
+      "text": "Q"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1788,
+      "width": 52,
+      "height": 52,
+      "confidence": 0,
+      "text": ")"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2054,
+      "width": 126,
+      "height": 37,
+      "confidence": 54.253723,
+      "text": "[Rewands)"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2058,
+      "width": 159,
+      "height": 23,
+      "confidence": 0,
+      "text": "fAlliancellfabel"
+    }
+  ],
+  "power_text": "635\n\n526,111,644\n\n5\n\n494,163,459\n\n4710\n\n462,044,477\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 974,
+      "width": 310,
+      "height": 54,
+      "confidence": 0,
+      "text": "635"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1090,
+      "width": 293,
+      "height": 44,
+      "confidence": 0,
+      "text": "526,111,644"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1293,
+      "width": 310,
+      "height": 53,
+      "confidence": 0,
+      "text": "5"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1409,
+      "width": 303,
+      "height": 43,
+      "confidence": 0,
+      "text": "494,163,459"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1611,
+      "width": 310,
+      "height": 53,
+      "confidence": 0,
+      "text": "4710"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1729,
+      "width": 303,
+      "height": 42,
+      "confidence": 0,
+      "text": "462,044,477"
+    }
+  ]
+}

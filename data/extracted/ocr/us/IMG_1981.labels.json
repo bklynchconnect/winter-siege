@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1981.PNG",
+  "stronghold_header": ", Stronghold 2 (Advanced)",
+  "total_text": "¢’ 13.199,571.014",
+  "labels": [
+    {
+      "power_text": "606,025,628",
+      "power_y": 1014,
+      "text": "13 ImJustJace's Squad 2",
+      "confidence": 91
+    },
+    {
+      "power_text": "602,756,375",
+      "power_y": 1332,
+      "text": "14 MadaraSama's Squad 1",
+      "confidence": 91
+    },
+    {
+      "power_text": "590,402,910",
+      "power_y": 1649,
+      "text": "15 Stuffed Ferret's Squad 1",
+      "confidence": 95
+    }
+  ]
+}

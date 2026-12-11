@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1954.PNG",
+  "stronghold_header": "Stronghold 4 (Primitive)",
+  "total_text": "© 12.331,.894,106",
+  "labels": [
+    {
+      "power_text": "424,407,882",
+      "power_y": 1025,
+      "text": "16 [SUN] & よし お か <o3's Squad 2",
+      "confidence": 87
+    },
+    {
+      "power_text": "420,098,797",
+      "power_y": 1341,
+      "text": "17 [SUN] Akkyc3's Squad 2",
+      "confidence": 92
+    },
+    {
+      "power_text": "410,809,868",
+      "power_y": 1659,
+      "text": "18 [SUN] PINK2's Squad 2",
+      "confidence": 88
+    }
+  ]
+}

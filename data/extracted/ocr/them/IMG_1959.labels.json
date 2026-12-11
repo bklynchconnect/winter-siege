@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1959.PNG",
+  "stronghold_header": "Stronghold 5 (Primitive)",
+  "total_text": "15,406,452,036",
+  "labels": [
+    {
+      "power_text": "626,743,259",
+      "power_y": 1030,
+      "text": "10 [SUN] D &7c¢3's Squad 1",
+      "confidence": 78
+    },
+    {
+      "power_text": "533,728,637",
+      "power_y": 1350,
+      "text": "11 [SUN] 3 Z's Squad 2",
+      "confidence": 66
+    },
+    {
+      "power_text": "530,286,542",
+      "power_y": 1666,
+      "text": "12 [SUN] & さか ぼ し DENEBoOLA's Squad 2",
+      "confidence": 86
+    }
+  ]
+}

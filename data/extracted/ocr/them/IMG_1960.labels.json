@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1960.PNG",
+  "stronghold_header": "Stronghold 5 (Primitive)",
+  "total_text": "15,406,452,036",
+  "labels": [
+    {
+      "power_text": "500,303,041",
+      "power_y": 966,
+      "text": "13 [SUN] ヨセミテ 出身 古島 Squad 1",
+      "confidence": 82
+    },
+    {
+      "power_text": "495,056,290",
+      "power_y": 1287,
+      "text": "14 [SUN] fujiko's Squad 1",
+      "confidence": 92
+    },
+    {
+      "power_text": "480,804,045",
+      "power_y": 1605,
+      "text": "15 [SUN] 桜 ちゃ ん 's Squad 1",
+      "confidence": 88
+    }
+  ]
+}

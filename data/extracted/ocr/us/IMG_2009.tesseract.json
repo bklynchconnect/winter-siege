@@ -1,0 +1,307 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_2009.PNG",
+  "text": "120/208 # x21 €/91236/865/255\n\n10 |Hirogima's Squad 2 7\nR3 ET\nYOoVVOY & 100%\n\n11 Snow or EE\n\n13 [Jessie's Squad 2 ok\n\nils\n\n[Rewands) [Alliance]lfabel\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 159,
+      "y": 761,
+      "width": 186,
+      "height": 47,
+      "confidence": 51.520439,
+      "text": "120/208"
+    },
+    {
+      "level": 5,
+      "x": 380,
+      "y": 752,
+      "width": 15,
+      "height": 60,
+      "confidence": 62.490124,
+      "text": "#"
+    },
+    {
+      "level": 5,
+      "x": 370,
+      "y": 757,
+      "width": 120,
+      "height": 48,
+      "confidence": 72.478592,
+      "text": "x21"
+    },
+    {
+      "level": 5,
+      "x": 715,
+      "y": 764,
+      "width": 355,
+      "height": 41,
+      "confidence": 4.684631,
+      "text": "€/91236/865/255"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 896,
+      "width": 47,
+      "height": 39,
+      "confidence": 92.808418,
+      "text": "10"
+    },
+    {
+      "level": 5,
+      "x": 149,
+      "y": 882,
+      "width": 217,
+      "height": 67,
+      "confidence": 78.441238,
+      "text": "|Hirogima's"
+    },
+    {
+      "level": 5,
+      "x": 383,
+      "y": 882,
+      "width": 102,
+      "height": 67,
+      "confidence": 79.061371,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 501,
+      "y": 896,
+      "width": 27,
+      "height": 39,
+      "confidence": 79.061371,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 1022,
+      "y": 888,
+      "width": 50,
+      "height": 49,
+      "confidence": 21.830063,
+      "text": "7"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 968,
+      "width": 32,
+      "height": 45,
+      "confidence": 54.489204,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 147,
+      "y": 967,
+      "width": 126,
+      "height": 47,
+      "confidence": 31.506561,
+      "text": "ET"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1067,
+      "width": 263,
+      "height": 52,
+      "confidence": 0,
+      "text": "YOoVVOY"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1071,
+      "width": 52,
+      "height": 51,
+      "confidence": 66.477608,
+      "text": "&"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 1079,
+      "width": 94,
+      "height": 27,
+      "confidence": 96.698502,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 95,
+      "y": 1192,
+      "width": 32,
+      "height": 76,
+      "confidence": 57.764851,
+      "text": "11"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1192,
+      "width": 105,
+      "height": 76,
+      "confidence": 3.773727,
+      "text": "Snow"
+    },
+    {
+      "level": 5,
+      "x": 194,
+      "y": 1192,
+      "width": 69,
+      "height": 118,
+      "confidence": 21.136024,
+      "text": "or"
+    },
+    {
+      "level": 5,
+      "x": 312,
+      "y": 1212,
+      "width": 261,
+      "height": 52,
+      "confidence": 36.028465,
+      "text": "EE"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1850,
+      "width": 45,
+      "height": 40,
+      "confidence": 96.881172,
+      "text": "13"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1839,
+      "width": 143,
+      "height": 66,
+      "confidence": 80.972183,
+      "text": "[Jessie's"
+    },
+    {
+      "level": 5,
+      "x": 324,
+      "y": 1839,
+      "width": 100,
+      "height": 66,
+      "confidence": 9.916641,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 440,
+      "y": 1851,
+      "width": 28,
+      "height": 38,
+      "confidence": 9.916641,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 1022,
+      "y": 1844,
+      "width": 50,
+      "height": 47,
+      "confidence": 17.817574,
+      "text": "ok"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1974,
+      "width": 74,
+      "height": 71,
+      "confidence": 33.016121,
+      "text": "ils"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2061,
+      "width": 126,
+      "height": 26,
+      "confidence": 62.466873,
+      "text": "[Rewands)"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 158,
+      "height": 21,
+      "confidence": 32.473282,
+      "text": "[Alliance]lfabel"
+    }
+  ],
+  "power_text": "2\n\n458,923,967\n\n2\n\n454,575,499\n\n2\n\n450,389,851\n\n2\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 893,
+      "width": 201,
+      "height": 54,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1012,
+      "width": 303,
+      "height": 41,
+      "confidence": 0,
+      "text": "458,923,967"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1211,
+      "width": 246,
+      "height": 54,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1330,
+      "width": 303,
+      "height": 41,
+      "confidence": 0,
+      "text": "454,575,499"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1531,
+      "width": 158,
+      "height": 52,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1647,
+      "width": 303,
+      "height": 42,
+      "confidence": 0,
+      "text": "450,389,851"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1850,
+      "width": 141,
+      "height": 51,
+      "confidence": 0,
+      "text": "2"
+    }
+  ]
+}

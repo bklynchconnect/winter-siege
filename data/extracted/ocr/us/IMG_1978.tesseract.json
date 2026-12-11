@@ -1,0 +1,325 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1978.PNG",
+  "text": "120/208 # 1x42\n\nS11371997571,014\n\nCE LYVVVY & 100%\n\n4 snowflake 2's Squad|1\n\nR3\n\nLLY\n\nWe Yoevewve & 100%\n\n5 [Toni/Bis'Squad'2\n\nOE yovve @0ox\n\n6 |Christmas(Tree's/Squad.1\n\nR3\n\nils\n\n[Rewards]\n\nfAlliancell*abell\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 159,
+      "y": 761,
+      "width": 186,
+      "height": 47,
+      "confidence": 0,
+      "text": "120/208"
+    },
+    {
+      "level": 5,
+      "x": 385,
+      "y": 757,
+      "width": 15,
+      "height": 48,
+      "confidence": 78.508644,
+      "text": "#"
+    },
+    {
+      "level": 5,
+      "x": 420,
+      "y": 757,
+      "width": 85,
+      "height": 48,
+      "confidence": 41.560036,
+      "text": "1x42"
+    },
+    {
+      "level": 5,
+      "x": 732,
+      "y": 764,
+      "width": 339,
+      "height": 41,
+      "confidence": 0,
+      "text": "S11371997571,014"
+    },
+    {
+      "level": 5,
+      "x": 107,
+      "y": 830,
+      "width": 100,
+      "height": 67,
+      "confidence": 0,
+      "text": "CE"
+    },
+    {
+      "level": 5,
+      "x": 239,
+      "y": 830,
+      "width": 310,
+      "height": 75,
+      "confidence": 0,
+      "text": "LYVVVY"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 830,
+      "width": 30,
+      "height": 49,
+      "confidence": 79.491028,
+      "text": "&"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 836,
+      "width": 94,
+      "height": 25,
+      "confidence": 95.198288,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 98,
+      "y": 970,
+      "width": 36,
+      "height": 39,
+      "confidence": 96.28643,
+      "text": "4"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 972,
+      "width": 193,
+      "height": 37,
+      "confidence": 50.09507,
+      "text": "snowflake"
+    },
+    {
+      "level": 5,
+      "x": 357,
+      "y": 969,
+      "width": 36,
+      "height": 40,
+      "confidence": 0.744156,
+      "text": "2's"
+    },
+    {
+      "level": 5,
+      "x": 412,
+      "y": 965,
+      "width": 135,
+      "height": 59,
+      "confidence": 0,
+      "text": "Squad|1"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1067,
+      "width": 32,
+      "height": 21,
+      "confidence": 90.845871,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 967,
+      "y": 963,
+      "width": 105,
+      "height": 48,
+      "confidence": 0,
+      "text": "LLY"
+    },
+    {
+      "level": 5,
+      "x": 199,
+      "y": 1171,
+      "width": 56,
+      "height": 9,
+      "confidence": 0,
+      "text": "We"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1150,
+      "width": 263,
+      "height": 40,
+      "confidence": 0,
+      "text": "Yoevewve"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1145,
+      "width": 36,
+      "height": 52,
+      "confidence": 79.153114,
+      "text": "&"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 1154,
+      "width": 94,
+      "height": 26,
+      "confidence": 96.18042,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 101,
+      "y": 1288,
+      "width": 29,
+      "height": 40,
+      "confidence": 92.786629,
+      "text": "5"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1287,
+      "width": 322,
+      "height": 51,
+      "confidence": 12.789146,
+      "text": "[Toni/Bis'Squad'2"
+    },
+    {
+      "level": 5,
+      "x": 121,
+      "y": 1434,
+      "width": 123,
+      "height": 89,
+      "confidence": 9.344826,
+      "text": "OE"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1444,
+      "width": 263,
+      "height": 64,
+      "confidence": 8.419579,
+      "text": "yovve"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1463,
+      "width": 162,
+      "height": 52,
+      "confidence": 0,
+      "text": "@0ox"
+    },
+    {
+      "level": 5,
+      "x": 99,
+      "y": 1607,
+      "width": 33,
+      "height": 39,
+      "confidence": 89.258011,
+      "text": "6"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1605,
+      "width": 480,
+      "height": 50,
+      "confidence": 0,
+      "text": "|Christmas(Tree's/Squad.1"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1703,
+      "width": 32,
+      "height": 20,
+      "confidence": 92.862556,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1974,
+      "width": 74,
+      "height": 71,
+      "confidence": 33.016121,
+      "text": "ils"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2061,
+      "width": 126,
+      "height": 26,
+      "confidence": 82.932968,
+      "text": "[Rewards]"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 158,
+      "height": 21,
+      "confidence": 11.856697,
+      "text": "fAlliancell*abell"
+    }
+  ],
+  "power_text": "444\n\n1\n\n769,987,370\n\n2\n\n744,380,462\n\n736,870,777\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 341,
+      "y": 850,
+      "width": 208,
+      "height": 22,
+      "confidence": 16.303024,
+      "text": "444"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 967,
+      "width": 219,
+      "height": 54,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1084,
+      "width": 302,
+      "height": 43,
+      "confidence": 0,
+      "text": "769,987,370"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1288,
+      "width": 155,
+      "height": 51,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1404,
+      "width": 302,
+      "height": 42,
+      "confidence": 0,
+      "text": "744,380,462"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1721,
+      "width": 302,
+      "height": 43,
+      "confidence": 0,
+      "text": "736,870,777"
+    }
+  ]
+}

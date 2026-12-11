@@ -1,0 +1,226 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_2011.PNG",
+  "text": "i Stronghold 6 (Primitive)\n\nTroops\n\n! J 120/208 1x21\n\n16 |Damouz's/Squad|2\n\n( 415,950,215\nYOY\n\nBEVENGS JAI ian cellfabel\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 272,
+      "y": 454,
+      "width": 73,
+      "height": 65,
+      "confidence": 0,
+      "text": "i"
+    },
+    {
+      "level": 5,
+      "x": 367,
+      "y": 472,
+      "width": 540,
+      "height": 61,
+      "confidence": 85.772461,
+      "text": "Stronghold"
+    },
+    {
+      "level": 5,
+      "x": 628,
+      "y": 450,
+      "width": 16,
+      "height": 94,
+      "confidence": 90.73922,
+      "text": "6"
+    },
+    {
+      "level": 5,
+      "x": 675,
+      "y": 472,
+      "width": 232,
+      "height": 61,
+      "confidence": 96.603394,
+      "text": "(Primitive)"
+    },
+    {
+      "level": 5,
+      "x": 256,
+      "y": 622,
+      "width": 133,
+      "height": 41,
+      "confidence": 96.11795,
+      "text": "Troops"
+    },
+    {
+      "level": 5,
+      "x": 112,
+      "y": 765,
+      "width": 16,
+      "height": 33,
+      "confidence": 66.048538,
+      "text": "!"
+    },
+    {
+      "level": 5,
+      "x": 147,
+      "y": 756,
+      "width": 30,
+      "height": 59,
+      "confidence": 2.784103,
+      "text": "J"
+    },
+    {
+      "level": 5,
+      "x": 158,
+      "y": 760,
+      "width": 188,
+      "height": 48,
+      "confidence": 19.581764,
+      "text": "120/208"
+    },
+    {
+      "level": 5,
+      "x": 388,
+      "y": 764,
+      "width": 102,
+      "height": 39,
+      "confidence": 38.414772,
+      "text": "1x21"
+    },
+    {
+      "level": 5,
+      "x": 91,
+      "y": 896,
+      "width": 50,
+      "height": 41,
+      "confidence": 88.416313,
+      "text": "16"
+    },
+    {
+      "level": 5,
+      "x": 161,
+      "y": 894,
+      "width": 354,
+      "height": 52,
+      "confidence": 23.07885,
+      "text": "|Damouz's/Squad|2"
+    },
+    {
+      "level": 5,
+      "x": 285,
+      "y": 1328,
+      "width": 36,
+      "height": 38,
+      "confidence": 91.990196,
+      "text": "("
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1331,
+      "width": 240,
+      "height": 38,
+      "confidence": 96.500786,
+      "text": "415,950,215"
+    },
+    {
+      "level": 5,
+      "x": 287,
+      "y": 1394,
+      "width": 262,
+      "height": 39,
+      "confidence": 0,
+      "text": "YOY"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2065,
+      "width": 125,
+      "height": 22,
+      "confidence": 0,
+      "text": "BEVENGS"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 28,
+      "height": 21,
+      "confidence": 0,
+      "text": "JAI"
+    },
+    {
+      "level": 5,
+      "x": 938,
+      "y": 2059,
+      "width": 27,
+      "height": 21,
+      "confidence": 0,
+      "text": "ian"
+    },
+    {
+      "level": 5,
+      "x": 970,
+      "y": 2060,
+      "width": 90,
+      "height": 20,
+      "confidence": 1.107574,
+      "text": "cellfabel"
+    }
+  ],
+  "power_text": "2\n\n428,551,412\n\n2\n\n415,950,215\n\n2\n\n413,699,925\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 893,
+      "width": 188,
+      "height": 54,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1011,
+      "width": 303,
+      "height": 43,
+      "confidence": 0,
+      "text": "428,551,412"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1214,
+      "width": 148,
+      "height": 51,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1329,
+      "width": 303,
+      "height": 42,
+      "confidence": 0,
+      "text": "415,950,215"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1529,
+      "width": 255,
+      "height": 55,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1647,
+      "width": 303,
+      "height": 43,
+      "confidence": 0,
+      "text": "413,699,925"
+    }
+  ]
+}

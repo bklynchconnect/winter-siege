@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1938.PNG",
+  "stronghold_header": ", Stronghold 2 (Advanced)",
+  "total_text": "- 17,241,276,985",
+  "labels": [
+    {
+      "power_text": "633,279,226",
+      "power_y": 1068,
+      "text": "10 [SUN] Takimasa's Squad 1",
+      "confidence": 93
+    },
+    {
+      "power_text": "584,820,091",
+      "power_y": 1386,
+      "text": "11 [SUN] KKOT's Squad 1",
+      "confidence": 86
+    },
+    {
+      "power_text": "579,084,703",
+      "power_y": 1705,
+      "text": "12 [SUN] Jackc3creY's Squad 2",
+      "confidence": 74
+    }
+  ]
+}

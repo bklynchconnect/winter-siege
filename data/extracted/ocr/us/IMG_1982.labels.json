@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1982.PNG",
+  "stronghold_header": ", Stronghold 2 (Advanced)",
+  "total_text": "¢’ 13.199,571.014",
+  "labels": [
+    {
+      "power_text": "575,490,118",
+      "power_y": 999,
+      "text": "16 Nikara's Squad 1",
+      "confidence": 92
+    },
+    {
+      "power_text": "572,816,596",
+      "power_y": 1318,
+      "text": "17 DannyDenim's Squad 2",
+      "confidence": 90
+    },
+    {
+      "power_text": "561,225,563",
+      "power_y": 1636,
+      "text": "18 Spudolph's Squad 1",
+      "confidence": 86
+    }
+  ]
+}

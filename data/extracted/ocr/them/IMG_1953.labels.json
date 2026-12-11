@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1953.PNG",
+  "stronghold_header": "Stronghold 4 (Primitive)",
+  "total_text": "© 12.331,.894,106",
+  "labels": [
+    {
+      "power_text": "451,625,480",
+      "power_y": 995,
+      "text": "13 [SUN] / J / ')'s Squad 2",
+      "confidence": 74
+    },
+    {
+      "power_text": "449,692,260",
+      "power_y": 1316,
+      "text": "14 [SUN]: / 743 2 SUN's Squad 2",
+      "confidence": 72
+    },
+    {
+      "power_text": "433,474,763",
+      "power_y": 1633,
+      "text": "15 [SUN] Mike's Squad 1",
+      "confidence": 86
+    }
+  ]
+}

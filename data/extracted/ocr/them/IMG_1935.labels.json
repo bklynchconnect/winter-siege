@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1935.PNG",
+  "stronghold_header": ", Stronghold 2 (Advanced)",
+  "total_text": "- 17,241,276,985",
+  "labels": [
+    {
+      "power_text": "2,426,581,316",
+      "power_y": 992,
+      "text": "1 Tr.\" [SUN] YULG3VOON's Squad 1 #",
+      "confidence": 49
+    },
+    {
+      "power_text": "1,764,729,012",
+      "power_y": 1322,
+      "text": "2 [SUN] adog's Squad 1",
+      "confidence": 54
+    },
+    {
+      "power_text": "1,550,725,748",
+      "power_y": 1640,
+      "text": "3 [SUN] Mamic3's Squad 2",
+      "confidence": 87
+    }
+  ]
+}

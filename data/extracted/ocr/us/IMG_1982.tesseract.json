@@ -1,0 +1,307 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1982.PNG",
+  "text": "[120/208 x42 §1137199571/014:\n\n16 | Nikara's Squad'1 Ak\n\nIZ Danny yDenim's|Squad'2\n\nI\n\n18 ISpudolphis'Squadil\nR3\n% YVVYVYY 100%\n19 [Titf's Squad'1 ak,\nTB\n\n[Rewards] fAlliancellfabel\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 159,
+      "y": 761,
+      "width": 186,
+      "height": 47,
+      "confidence": 0,
+      "text": "[120/208"
+    },
+    {
+      "level": 5,
+      "x": 370,
+      "y": 757,
+      "width": 135,
+      "height": 48,
+      "confidence": 47.116589,
+      "text": "x42"
+    },
+    {
+      "level": 5,
+      "x": 732,
+      "y": 764,
+      "width": 339,
+      "height": 41,
+      "confidence": 0,
+      "text": "§1137199571/014:"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 885,
+      "width": 48,
+      "height": 39,
+      "confidence": 96.844604,
+      "text": "16"
+    },
+    {
+      "level": 5,
+      "x": 148,
+      "y": 873,
+      "width": 12,
+      "height": 66,
+      "confidence": 48.390575,
+      "text": "|"
+    },
+    {
+      "level": 5,
+      "x": 170,
+      "y": 873,
+      "width": 149,
+      "height": 66,
+      "confidence": 48.390575,
+      "text": "Nikara's"
+    },
+    {
+      "level": 5,
+      "x": 341,
+      "y": 873,
+      "width": 134,
+      "height": 66,
+      "confidence": 18.046631,
+      "text": "Squad'1"
+    },
+    {
+      "level": 5,
+      "x": 967,
+      "y": 879,
+      "width": 105,
+      "height": 47,
+      "confidence": 34.517052,
+      "text": "Ak"
+    },
+    {
+      "level": 5,
+      "x": 94,
+      "y": 1203,
+      "width": 44,
+      "height": 73,
+      "confidence": 29.164009,
+      "text": "IZ"
+    },
+    {
+      "level": 5,
+      "x": 159,
+      "y": 1203,
+      "width": 122,
+      "height": 86,
+      "confidence": 96.215576,
+      "text": "Danny"
+    },
+    {
+      "level": 5,
+      "x": 273,
+      "y": 1197,
+      "width": 335,
+      "height": 59,
+      "confidence": 41.717522,
+      "text": "yDenim's|Squad'2"
+    },
+    {
+      "level": 5,
+      "x": 109,
+      "y": 1278,
+      "width": 137,
+      "height": 133,
+      "confidence": 53.678345,
+      "text": "I"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1521,
+      "width": 47,
+      "height": 40,
+      "confidence": 90.336861,
+      "text": "18"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1520,
+      "width": 362,
+      "height": 50,
+      "confidence": 10.936432,
+      "text": "ISpudolphis'Squadil"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1618,
+      "width": 32,
+      "height": 20,
+      "confidence": 90.567581,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 119,
+      "y": 1617,
+      "width": 138,
+      "height": 138,
+      "confidence": 19.822586,
+      "text": "%"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1700,
+      "width": 263,
+      "height": 40,
+      "confidence": 9.71386,
+      "text": "YVVYVYY"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1696,
+      "width": 162,
+      "height": 51,
+      "confidence": 43.955212,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1839,
+      "width": 48,
+      "height": 40,
+      "confidence": 90.658096,
+      "text": "19"
+    },
+    {
+      "level": 5,
+      "x": 143,
+      "y": 1827,
+      "width": 113,
+      "height": 66,
+      "confidence": 33.810234,
+      "text": "[Titf's"
+    },
+    {
+      "level": 5,
+      "x": 275,
+      "y": 1827,
+      "width": 133,
+      "height": 66,
+      "confidence": 31.945168,
+      "text": "Squad'1"
+    },
+    {
+      "level": 5,
+      "x": 967,
+      "y": 1832,
+      "width": 105,
+      "height": 48,
+      "confidence": 35.791847,
+      "text": "ak,"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1974,
+      "width": 74,
+      "height": 71,
+      "confidence": 1.847183,
+      "text": "TB"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2057,
+      "width": 129,
+      "height": 42,
+      "confidence": 73.187828,
+      "text": "[Rewards]"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 158,
+      "height": 21,
+      "confidence": 0.468735,
+      "text": "fAlliancellfabel"
+    }
+  ],
+  "power_text": "1\n\n575,490,118\n\n2\n\n572,816,596\n\n51\n\n561,225,563\n\n9\n\n1\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 885,
+      "width": 148,
+      "height": 51,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 999,
+      "width": 301,
+      "height": 43,
+      "confidence": 0,
+      "text": "575,490,118"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1200,
+      "width": 281,
+      "height": 54,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1318,
+      "width": 301,
+      "height": 42,
+      "confidence": 0,
+      "text": "572,816,596"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1518,
+      "width": 194,
+      "height": 54,
+      "confidence": 0,
+      "text": "51"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1636,
+      "width": 301,
+      "height": 42,
+      "confidence": 0,
+      "text": "561,225,563"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1700,
+      "width": 223,
+      "height": 42,
+      "confidence": 0,
+      "text": "9"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1839,
+      "width": 81,
+      "height": 40,
+      "confidence": 0,
+      "text": "1"
+    }
+  ]
+}

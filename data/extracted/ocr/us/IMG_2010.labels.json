@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_2010.PNG",
+  "stronghold_header": "Stronghold 6 (Primitive)",
+  "total_text": "+ 9,236,865,255",
+  "labels": [
+    {
+      "power_text": "449,150,763",
+      "power_y": 1018,
+      "text": "13 Jessie's Squad 2",
+      "confidence": 94
+    },
+    {
+      "power_text": "438,384,176",
+      "power_y": 1336,
+      "text": "14 Titfs Squad 2",
+      "confidence": 93
+    },
+    {
+      "power_text": "434,124,668",
+      "power_y": 1655,
+      "text": "15 destroyergonow's Squad 1",
+      "confidence": 93
+    }
+  ]
+}

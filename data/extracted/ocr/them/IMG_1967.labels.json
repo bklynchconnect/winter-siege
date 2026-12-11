@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1967.PNG",
+  "stronghold_header": "Stronghold 6 (Primitive)",
+  "total_text": "+ 12,489,270,919",
+  "labels": [
+    {
+      "power_text": "462,549,529",
+      "power_y": 1028,
+      "text": "13 [SUN] KKOT's Squad 2",
+      "confidence": 89
+    },
+    {
+      "power_text": "442,310,949",
+      "power_y": 1345,
+      "text": "14 [SUN] Himawaric3's Squad 2",
+      "confidence": 84
+    },
+    {
+      "power_text": "44181,222",
+      "power_y": 1663,
+      "text": "15 [SUN] — A = 63's Squad 2",
+      "confidence": 70
+    }
+  ]
+}

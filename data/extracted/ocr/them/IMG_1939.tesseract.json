@@ -1,0 +1,352 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1939.PNG",
+  "text": "|%] Stronghold 2 (Advanced) ~~ X\n\no x42 ©117,241,276/985\n\n13 |[SUN] miraic3's/Squad'1\n\n15 [SUN] PINK2's Squad 1\n\n{ | < Q\n\n18 [SIINL ZN XY (ER's Canad dD\n\nils\n\n[Rewands) fAlliancellfabel\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 265,
+      "y": 467,
+      "width": 78,
+      "height": 57,
+      "confidence": 3.497696,
+      "text": "|%]"
+    },
+    {
+      "level": 5,
+      "x": 362,
+      "y": 474,
+      "width": 551,
+      "height": 56,
+      "confidence": 95.885117,
+      "text": "Stronghold"
+    },
+    {
+      "level": 5,
+      "x": 625,
+      "y": 443,
+      "width": 24,
+      "height": 93,
+      "confidence": 94.924011,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 664,
+      "y": 474,
+      "width": 249,
+      "height": 56,
+      "confidence": 89.359268,
+      "text": "(Advanced)"
+    },
+    {
+      "level": 5,
+      "x": 966,
+      "y": 443,
+      "width": 47,
+      "height": 93,
+      "confidence": 15.384888,
+      "text": "~~"
+    },
+    {
+      "level": 5,
+      "x": 1059,
+      "y": 447,
+      "width": 46,
+      "height": 73,
+      "confidence": 69.339218,
+      "text": "X"
+    },
+    {
+      "level": 5,
+      "x": 97,
+      "y": 759,
+      "width": 44,
+      "height": 44,
+      "confidence": 0,
+      "text": "o"
+    },
+    {
+      "level": 5,
+      "x": 370,
+      "y": 763,
+      "width": 136,
+      "height": 42,
+      "confidence": 50.589657,
+      "text": "x42"
+    },
+    {
+      "level": 5,
+      "x": 714,
+      "y": 758,
+      "width": 357,
+      "height": 50,
+      "confidence": 0,
+      "text": "©117,241,276/985"
+    },
+    {
+      "level": 5,
+      "x": 93,
+      "y": 944,
+      "width": 44,
+      "height": 39,
+      "confidence": 92.641273,
+      "text": "13"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 941,
+      "width": 105,
+      "height": 48,
+      "confidence": 77.151993,
+      "text": "|[SUN]"
+    },
+    {
+      "level": 5,
+      "x": 272,
+      "y": 943,
+      "width": 324,
+      "height": 50,
+      "confidence": 5.006607,
+      "text": "miraic3's/Squad'1"
+    },
+    {
+      "level": 5,
+      "x": 93,
+      "y": 1581,
+      "width": 44,
+      "height": 38,
+      "confidence": 86.146851,
+      "text": "15"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1577,
+      "width": 104,
+      "height": 48,
+      "confidence": 65.876755,
+      "text": "[SUN]"
+    },
+    {
+      "level": 5,
+      "x": 282,
+      "y": 1559,
+      "width": 144,
+      "height": 75,
+      "confidence": 65.876755,
+      "text": "PINK2's"
+    },
+    {
+      "level": 5,
+      "x": 445,
+      "y": 1580,
+      "width": 101,
+      "height": 50,
+      "confidence": 85.521309,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 561,
+      "y": 1582,
+      "width": 17,
+      "height": 37,
+      "confidence": 85.521309,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 95,
+      "y": 1670,
+      "width": 71,
+      "height": 142,
+      "confidence": 0,
+      "text": "{"
+    },
+    {
+      "level": 5,
+      "x": 195,
+      "y": 1675,
+      "width": 61,
+      "height": 100,
+      "confidence": 0,
+      "text": "|"
+    },
+    {
+      "level": 5,
+      "x": 285,
+      "y": 1691,
+      "width": 37,
+      "height": 46,
+      "confidence": 3.376068,
+      "text": "<"
+    },
+    {
+      "level": 5,
+      "x": 608,
+      "y": 1694,
+      "width": 37,
+      "height": 36,
+      "confidence": 85.08493,
+      "text": "Q"
+    },
+    {
+      "level": 5,
+      "x": 93,
+      "y": 1899,
+      "width": 46,
+      "height": 26,
+      "confidence": 68.271538,
+      "text": "18"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1895,
+      "width": 104,
+      "height": 30,
+      "confidence": 51.844025,
+      "text": "[SIINL"
+    },
+    {
+      "level": 5,
+      "x": 280,
+      "y": 1899,
+      "width": 35,
+      "height": 26,
+      "confidence": 0,
+      "text": "ZN"
+    },
+    {
+      "level": 5,
+      "x": 331,
+      "y": 1896,
+      "width": 35,
+      "height": 29,
+      "confidence": 0,
+      "text": "XY"
+    },
+    {
+      "level": 5,
+      "x": 394,
+      "y": 1891,
+      "width": 136,
+      "height": 47,
+      "confidence": 32.320045,
+      "text": "(ER's"
+    },
+    {
+      "level": 5,
+      "x": 547,
+      "y": 1891,
+      "width": 106,
+      "height": 47,
+      "confidence": 54.350838,
+      "text": "Canad"
+    },
+    {
+      "level": 5,
+      "x": 667,
+      "y": 1899,
+      "width": 26,
+      "height": 26,
+      "confidence": 0,
+      "text": "dD"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1973,
+      "width": 75,
+      "height": 73,
+      "confidence": 10.634521,
+      "text": "ils"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2054,
+      "width": 126,
+      "height": 37,
+      "confidence": 54.253723,
+      "text": "[Rewands)"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2058,
+      "width": 159,
+      "height": 23,
+      "confidence": 0,
+      "text": "fAlliancellfabel"
+    }
+  ],
+  "power_text": "31\n\n537,366,989\n\n501\n\n535,541,692\n\n251\n\n526,410,767\n\n2\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 941,
+      "width": 269,
+      "height": 53,
+      "confidence": 0,
+      "text": "31"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1058,
+      "width": 301,
+      "height": 42,
+      "confidence": 0,
+      "text": "537,366,989"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1259,
+      "width": 301,
+      "height": 53,
+      "confidence": 0,
+      "text": "501"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1375,
+      "width": 301,
+      "height": 44,
+      "confidence": 0,
+      "text": "535,541,692"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1577,
+      "width": 251,
+      "height": 54,
+      "confidence": 0,
+      "text": "251"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1693,
+      "width": 301,
+      "height": 44,
+      "confidence": 0,
+      "text": "526,410,767"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1895,
+      "width": 310,
+      "height": 30,
+      "confidence": 0,
+      "text": "2"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1970.PNG",
+  "stronghold_header": "Stronghold 1 (Empowered)",
+  "total_text": "24.,576,457,958",
+  "labels": [
+    {
+      "power_text": "1,953,314,409",
+      "power_y": 992,
+      "text": "1 ~~ Santa_Yeti's Squad 1 を チチ",
+      "confidence": 67
+    },
+    {
+      "power_text": "1,757,735,642",
+      "power_y": 1322,
+      "text": "2 Santa_Yeti's Squad 2",
+      "confidence": 93
+    },
+    {
+      "power_text": "1,721,290,973",
+      "power_y": 1640,
+      "text": "3 Doge McClane's Squad 1",
+      "confidence": 93
+    }
+  ]
+}

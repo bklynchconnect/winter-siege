@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1965.PNG",
+  "stronghold_header": "Stronghold 6 (Primitive)",
+  "total_text": "+ 12,489,270,919",
+  "labels": [
+    {
+      "power_text": "563,688,487",
+      "power_y": 1010,
+      "text": "7 [SUN] マロ ッシュ cC3VoA's Squad 2",
+      "confidence": 83
+    },
+    {
+      "power_text": "545,099,341",
+      "power_y": 1326,
+      "text": "8 [SUN] ひ さ 小 僧 63's Squad 1",
+      "confidence": 88
+    },
+    {
+      "power_text": "540,001,403",
+      "power_y": 1645,
+      "text": "9 [SUN] 権 之 助 23s Squad 1",
+      "confidence": 78
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1998.PNG",
+  "stronghold_header": "Stronghold 5 (Primitive)",
+  "total_text": "に 9 716.904.677",
+  "labels": [
+    {
+      "power_text": "559,782,121",
+      "power_y": 990,
+      "text": "1  eagle'sSquad 1",
+      "confidence": 50
+    },
+    {
+      "power_text": "543,821,895",
+      "power_y": 1320,
+      "text": "2 AAA222's Squad 1",
+      "confidence": 83
+    },
+    {
+      "power_text": "539,121,984",
+      "power_y": 1638,
+      "text": "3 Skar's Squad 1",
+      "confidence": 84
+    }
+  ]
+}

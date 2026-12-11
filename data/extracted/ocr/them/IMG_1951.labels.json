@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1951.PNG",
+  "stronghold_header": "Stronghold 4 (Primitive)",
+  "total_text": "© 12.331,.894,106",
+  "labels": [
+    {
+      "power_text": "578,212,073",
+      "power_y": 995,
+      "text": "7 [SUN] ZL = L¢3'sSquad",
+      "confidence": 44
+    },
+    {
+      "power_text": "570,304,547",
+      "power_y": 1315,
+      "text": "8 [SUN] Himawaric3's Squad 1",
+      "confidence": 73
+    },
+    {
+      "power_text": "559,863,121",
+      "power_y": 1631,
+      "text": "9 [SUN] り お た co3 へ sb “7%: 's Squad 1",
+      "confidence": 77
+    }
+  ]
+}

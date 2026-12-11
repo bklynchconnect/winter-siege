@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_2012.PNG",
+  "stronghold_header": "Stronghold 6 (Primitive)",
+  "total_text": "+ 9,236,865,255",
+  "labels": [
+    {
+      "power_text": "413,699,925",
+      "power_y": 1129,
+      "text": "18 Possibly Nix's Squad 2",
+      "confidence": 92
+    },
+    {
+      "power_text": "397,934,297",
+      "power_y": 1448,
+      "text": "19 BringEzeHorizon's Squad 2",
+      "confidence": 94
+    },
+    {
+      "power_text": "394,418,679",
+      "power_y": 1766,
+      "text": "20 Angela's Squad 2",
+      "confidence": 95
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+.outlook-band{background:#fff;border-top:3px solid #b48025;border-bottom:1px solid var(--line);padding:20px;margin-bottom:22px;min-width:0}
+.outlook-band.win{border-top-color:var(--green)}
+.outlook-band.loss{border-top-color:var(--red)}
+.outlook-band.outdated{border-top-color:#8b969a}
+.outlook-heading{display:flex;align-items:center;justify-content:space-between;gap:22px}
+.outlook-heading h2{font-family:var(--display);font-size:23px;font-weight:550;line-height:1.3}
+.outlook-band.loss .outlook-heading h2{color:#a34845}
+.outlook-band.win .outlook-heading h2{color:var(--green)}
+.outlook-heading p,.outlook-assumptions p{font-size:10px;line-height:1.7;color:var(--muted);margin-top:7px}
+.outlook-band.outdated .scoreboard{opacity:.5}
+.scoreboard{display:flex;align-items:center;gap:20px;font-variant-numeric:tabular-nums;flex-shrink:0}
+.scoreboard>span{text-align:center;min-width:53px}
+.scoreboard small{display:block;font-size:10px;color:var(--muted);margin-bottom:4px}
+.scoreboard strong{font-family:var(--display);font-size:35px;font-weight:550}
+.scoreboard b{font-size:20px;color:#a6afb1;font-weight:400}
+.goal-row{display:flex;align-items:center;gap:25px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:15px 0;margin-top:18px}
+.goal-row>div:first-child{min-width:145px}
+.goal-label,.loss-allowance>span{display:block;font-size:10px;color:var(--muted);margin-bottom:5px}
+.goal-row>div:first-child>strong{font-family:var(--display);font-size:25px;font-weight:550;display:block}
+.goal-row>div:first-child>strong small{font-size:15px;color:var(--muted);font-weight:400}
+.goal-status{display:flex;align-items:center;gap:8px;color:var(--amber);font-size:11px;font-weight:600;line-height:1.6}
+.goal-status svg{width:16px;height:16px}
+.goal-status.complete{color:var(--green)}
+.loss-allowance{margin-left:auto;max-width:180px}
+.loss-allowance>strong{font-size:16px;font-family:var(--display);font-weight:550}
+.outlook-controls{display:grid;grid-template-columns:1.25fr 1.15fr 1fr;gap:16px;margin-top:17px}
+.outlook-controls .field{font-size:10px;margin-bottom:0}
+.outlook-controls select{font-size:11px}
+.scenario-slider{position:relative}
+.scenario-slider output{position:absolute;right:0;top:0;font-variant-numeric:tabular-nums;font-weight:650;color:var(--ink)}
+.outlook-controls input[type=range]{appearance:auto;accent-color:var(--green);height:35px;min-height:35px;padding:0;border:0;border-radius:0;background:transparent;cursor:pointer;width:100%}
+.outlook-assumptions{margin-top:10px}
+.outlook-assumptions p{font-size:9px;margin-top:4px}
+.plan-verdict{padding:22px 24px;border-bottom:1px solid var(--line)}
+.plan-verdict h2{font-family:var(--display);font-size:19px;font-weight:550;line-height:1.4}
+.plan-verdict>p{font-size:11px;line-height:1.7;color:var(--muted);margin-top:8px;max-width:850px}
+.plan-verdict ul{font-size:11px;line-height:1.9;margin:12px 0 0;padding-left:17px;max-width:900px}
+.response-summary{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line);padding:20px 24px;gap:24px}
+.response-summary>div+div{border-left:1px solid var(--line);padding-left:24px}
+.response-summary h3{font-size:11px;margin-bottom:9px;color:var(--muted)}
+.response-summary strong{font-family:var(--display);font-size:28px;font-weight:550;color:var(--green)}
+.response-summary>div+div strong{color:var(--red)}
+.response-summary strong small{font:400 12px var(--font);color:var(--muted)}
+.response-summary p{font-size:10px;color:var(--muted);line-height:1.7;margin-top:7px}
+.plot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-width:0}
+.plot-section{min-width:0;padding:19px 22px 16px;border-bottom:1px solid var(--line)}
+.plot-section:nth-child(odd){border-right:1px solid var(--line)}
+.plot-section:last-child:nth-child(odd){grid-column:1/-1;border-right:0}
+.plot-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:13px;min-height:32px}
+.plot-heading h3{font-size:12px;line-height:1.5}
+.plot-frame{position:relative;height:235px;min-width:0;width:100%}
+.plot-frame canvas{display:block;width:100%!important;height:100%!important}
+.plot-caption{font-size:10px;line-height:1.7;color:var(--muted);margin-top:12px;min-height:34px}
+.battlefield-heading{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 24px 14px}
+.battlefield-heading h2{font-size:12px}
+.battlefield-heading>span{font-size:10px;color:var(--muted)}
+.stars-standing{color:var(--amber);font-weight:650;font-variant-numeric:tabular-nums}
+.stars-cleared{color:var(--green);font-variant-numeric:tabular-nums}
+@media(max-width:1250px){.outlook-controls{grid-template-columns:1fr 1fr}.scenario-slider{grid-column:1/-1}.outlook-controls .scenario-slider{max-width:100%}.goal-row{gap:16px}.goal-status{font-size:10px}.loss-allowance{max-width:135px}.plot-section{padding:16px}.plot-frame{height:215px}}
+@media(max-width:950px){.outlook-band{padding:17px}.outlook-heading{align-items:flex-start;gap:14px}.outlook-heading h2{font-size:20px}.scoreboard{gap:10px}.scoreboard strong{font-size:28px}.scoreboard>span{min-width:35px}.goal-row{flex-wrap:wrap;gap:12px}.goal-status{flex:1;min-width:140px}.loss-allowance{margin-left:0;max-width:none;flex-basis:100%}.loss-allowance>span{display:inline;margin-right:8px}.loss-allowance>strong{font-size:13px}.plot-grid{grid-template-columns:1fr}.plot-section:nth-child(odd){border-right:0}.plot-frame{height:230px}.response-summary{gap:16px;padding:20px}.response-summary>div+div{padding-left:16px}.response-summary strong{font-size:25px}}
+@media(max-width:700px){.outlook-band{padding:15px;margin-bottom:19px}.outlook-heading{flex-direction:column;gap:14px}.outlook-heading h2{font-size:21px}.outlook-heading p{font-size:10px}.outlook-heading .eyebrow{font-size:8px}.scoreboard{width:100%;justify-content:center;gap:35px;border-top:1px solid #edf0ef;padding-top:12px}.scoreboard strong{font-size:32px}.scoreboard>span{min-width:55px}.goal-row{margin-top:14px;padding:13px 0}.goal-row>div:first-child{min-width:95px}.goal-row>div:first-child>strong{font-size:23px}.goal-label{font-size:9px}.goal-status{font-size:10px}.outlook-controls{grid-template-columns:1fr;gap:12px;margin-top:14px}.outlook-controls .field{font-size:10px}.scenario-slider{grid-column:auto}.outlook-assumptions p{font-size:9px;line-height:1.7}.plan-verdict{padding:19px 16px}.plan-verdict h2{font-size:18px}.plan-verdict ul{font-size:10px}.response-summary{padding:17px 16px;gap:15px}.response-summary h3{font-size:10px}.response-summary strong{font-size:25px}.response-summary strong small{display:block;font-size:10px;margin-top:3px}.response-summary p{font-size:9px}.response-summary>div+div{padding-left:15px}.plot-section{padding:16px 13px}.plot-heading h3{font-size:11px}.plot-frame{height:235px}.plot-caption{font-size:9px}.battlefield-heading{padding:18px 15px 13px;display:block}.battlefield-heading>span{display:block;margin-top:6px;font-size:9px}}
+@media print{.outlook-controls,.outlook-assumptions,.plot-heading button{display:none!important}.plot-grid{display:grid;grid-template-columns:1fr 1fr}.plot-section{break-inside:avoid}.outlook-band{break-inside:avoid}}

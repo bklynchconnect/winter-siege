@@ -1,0 +1,424 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_2006.PNG",
+  "text": "ink Stronghold 6 (Primitive)\n\nTroops ttle Record\n\n! Va 120/208 1x21 $191236/865/255\n\n\\ AN\na. 4.\nWAN b\n\n2 [Allisonscap's Squad/l\n\n2B (536 .271.035\naed J ? ’\nSh) YYVVV\n3 |Ruxis'Squadil\nR3 Ny\n\n(¥ 522,760,819\nYOoVVOV\n\n[Rewards JAlliancellfabel\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 274,
+      "y": 456,
+      "width": 66,
+      "height": 72,
+      "confidence": 25.398033,
+      "text": "ink"
+    },
+    {
+      "level": 5,
+      "x": 367,
+      "y": 476,
+      "width": 215,
+      "height": 44,
+      "confidence": 80.866058,
+      "text": "Stronghold"
+    },
+    {
+      "level": 5,
+      "x": 628,
+      "y": 475,
+      "width": 24,
+      "height": 46,
+      "confidence": 95.994759,
+      "text": "6"
+    },
+    {
+      "level": 5,
+      "x": 723,
+      "y": 472,
+      "width": 184,
+      "height": 52,
+      "confidence": 96.102203,
+      "text": "(Primitive)"
+    },
+    {
+      "level": 5,
+      "x": 256,
+      "y": 622,
+      "width": 133,
+      "height": 41,
+      "confidence": 96.11795,
+      "text": "Troops"
+    },
+    {
+      "level": 5,
+      "x": 765,
+      "y": 622,
+      "width": 68,
+      "height": 28,
+      "confidence": 96.379356,
+      "text": "ttle"
+    },
+    {
+      "level": 5,
+      "x": 842,
+      "y": 622,
+      "width": 138,
+      "height": 40,
+      "confidence": 96.802155,
+      "text": "Record"
+    },
+    {
+      "level": 5,
+      "x": 112,
+      "y": 766,
+      "width": 16,
+      "height": 32,
+      "confidence": 59.93351,
+      "text": "!"
+    },
+    {
+      "level": 5,
+      "x": 148,
+      "y": 756,
+      "width": 45,
+      "height": 60,
+      "confidence": 18.246307,
+      "text": "Va"
+    },
+    {
+      "level": 5,
+      "x": 213,
+      "y": 760,
+      "width": 132,
+      "height": 48,
+      "confidence": 38.944252,
+      "text": "120/208"
+    },
+    {
+      "level": 5,
+      "x": 410,
+      "y": 764,
+      "width": 80,
+      "height": 39,
+      "confidence": 36.025623,
+      "text": "1x21"
+    },
+    {
+      "level": 5,
+      "x": 714,
+      "y": 761,
+      "width": 356,
+      "height": 45,
+      "confidence": 25.984077,
+      "text": "$191236/865/255"
+    },
+    {
+      "level": 5,
+      "x": 991,
+      "y": 870,
+      "width": 4,
+      "height": 1,
+      "confidence": 0,
+      "text": "\\"
+    },
+    {
+      "level": 5,
+      "x": 1046,
+      "y": 861,
+      "width": 79,
+      "height": 10,
+      "confidence": 24.053627,
+      "text": "AN"
+    },
+    {
+      "level": 5,
+      "x": 970,
+      "y": 873,
+      "width": 35,
+      "height": 13,
+      "confidence": 39.592636,
+      "text": "a."
+    },
+    {
+      "level": 5,
+      "x": 1025,
+      "y": 874,
+      "width": 44,
+      "height": 12,
+      "confidence": 64.140724,
+      "text": "4."
+    },
+    {
+      "level": 5,
+      "x": 966,
+      "y": 885,
+      "width": 105,
+      "height": 34,
+      "confidence": 30.643768,
+      "text": "WAN"
+    },
+    {
+      "level": 5,
+      "x": 1114,
+      "y": 897,
+      "width": 11,
+      "height": 11,
+      "confidence": 24.828629,
+      "text": "b"
+    },
+    {
+      "level": 5,
+      "x": 100,
+      "y": 1206,
+      "width": 31,
+      "height": 40,
+      "confidence": 91.984406,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 141,
+      "y": 1200,
+      "width": 265,
+      "height": 60,
+      "confidence": 58.070381,
+      "text": "[Allisonscap's"
+    },
+    {
+      "level": 5,
+      "x": 426,
+      "y": 1200,
+      "width": 136,
+      "height": 60,
+      "confidence": 13.748138,
+      "text": "Squad/l"
+    },
+    {
+      "level": 5,
+      "x": 102,
+      "y": 1286,
+      "width": 77,
+      "height": 38,
+      "confidence": 12.575912,
+      "text": "2B"
+    },
+    {
+      "level": 5,
+      "x": 285,
+      "y": 1320,
+      "width": 130,
+      "height": 35,
+      "confidence": 40.024624,
+      "text": "(536"
+    },
+    {
+      "level": 5,
+      "x": 430,
+      "y": 1322,
+      "width": 153,
+      "height": 33,
+      "confidence": 20.291389,
+      "text": ".271.035"
+    },
+    {
+      "level": 5,
+      "x": 182,
+      "y": 1343,
+      "width": 76,
+      "height": 50,
+      "confidence": 26.427872,
+      "text": "aed"
+    },
+    {
+      "level": 5,
+      "x": 287,
+      "y": 1345,
+      "width": 29,
+      "height": 13,
+      "confidence": 62.067719,
+      "text": "J"
+    },
+    {
+      "level": 5,
+      "x": 420,
+      "y": 1347,
+      "width": 6,
+      "height": 15,
+      "confidence": 9.381775,
+      "text": "?"
+    },
+    {
+      "level": 5,
+      "x": 495,
+      "y": 1347,
+      "width": 6,
+      "height": 15,
+      "confidence": 0,
+      "text": "’"
+    },
+    {
+      "level": 5,
+      "x": 159,
+      "y": 1375,
+      "width": 106,
+      "height": 74,
+      "confidence": 0,
+      "text": "Sh)"
+    },
+    {
+      "level": 5,
+      "x": 287,
+      "y": 1387,
+      "width": 262,
+      "height": 38,
+      "confidence": 0,
+      "text": "YYVVV"
+    },
+    {
+      "level": 5,
+      "x": 100,
+      "y": 1524,
+      "width": 32,
+      "height": 41,
+      "confidence": 89.922005,
+      "text": "3"
+    },
+    {
+      "level": 5,
+      "x": 161,
+      "y": 1522,
+      "width": 256,
+      "height": 52,
+      "confidence": 59.014694,
+      "text": "|Ruxis'Squadil"
+    },
+    {
+      "level": 5,
+      "x": 109,
+      "y": 1621,
+      "width": 34,
+      "height": 39,
+      "confidence": 75.863831,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 158,
+      "y": 1610,
+      "width": 107,
+      "height": 39,
+      "confidence": 21.559532,
+      "text": "Ny"
+    },
+    {
+      "level": 5,
+      "x": 285,
+      "y": 1638,
+      "width": 36,
+      "height": 38,
+      "confidence": 53.583603,
+      "text": "(¥"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1640,
+      "width": 248,
+      "height": 41,
+      "confidence": 96.370216,
+      "text": "522,760,819"
+    },
+    {
+      "level": 5,
+      "x": 287,
+      "y": 1704,
+      "width": 262,
+      "height": 39,
+      "confidence": 0,
+      "text": "YOoVVOV"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2065,
+      "width": 125,
+      "height": 22,
+      "confidence": 44.226585,
+      "text": "[Rewards"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 158,
+      "height": 21,
+      "confidence": 45.628658,
+      "text": "JAlliancellfabel"
+    }
+  ],
+  "power_text": "1\n\n540,643,544\n\n1\n\n536,271,035\n\n11\n\n522,760,819\n\n2\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 863,
+      "width": 310,
+      "height": 82,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 992,
+      "width": 302,
+      "height": 43,
+      "confidence": 6.825195,
+      "text": "540,643,544"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1203,
+      "width": 234,
+      "height": 54,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1321,
+      "width": 302,
+      "height": 43,
+      "confidence": 0,
+      "text": "536,271,035"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1524,
+      "width": 89,
+      "height": 41,
+      "confidence": 0,
+      "text": "11"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1639,
+      "width": 302,
+      "height": 43,
+      "confidence": 0,
+      "text": "522,760,819"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1839,
+      "width": 299,
+      "height": 55,
+      "confidence": 0,
+      "text": "2"
+    }
+  ]
+}

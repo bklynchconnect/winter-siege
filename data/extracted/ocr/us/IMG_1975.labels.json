@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1975.PNG",
+  "stronghold_header": "Stronghold 1 (Empowered)",
+  "total_text": "24.,576,457,958",
+  "labels": [
+    {
+      "power_text": "893,713,410",
+      "power_y": 1008,
+      "text": "16 NiX's Squad 1",
+      "confidence": 91
+    },
+    {
+      "power_text": "886,282,551",
+      "power_y": 1326,
+      "text": "17 Ludwig 23's Squad 1",
+      "confidence": 92
+    },
+    {
+      "power_text": "879,422,163",
+      "power_y": 1644,
+      "text": "18 TheSaint07's Squad 2",
+      "confidence": 88
+    }
+  ]
+}

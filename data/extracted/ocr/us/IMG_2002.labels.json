@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_2002.PNG",
+  "stronghold_header": "Stronghold 5 (Primitive)",
+  "total_text": "に 9 716.904.677",
+  "labels": [
+    {
+      "power_text": "483,201,959",
+      "power_y": 1019,
+      "text": "10 Roland's Squad 2",
+      "confidence": 95
+    },
+    {
+      "power_text": "474,383,126",
+      "power_y": 1337,
+      "text": "11 Loki's Squad 2",
+      "confidence": 87
+    },
+    {
+      "power_text": "465,978,157",
+      "power_y": 1654,
+      "text": "12 Kidney~Napping's Squad 1",
+      "confidence": 93
+    }
+  ]
+}

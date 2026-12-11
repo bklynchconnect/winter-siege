@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1972.PNG",
+  "stronghold_header": "Stronghold 1 (Empowered)",
+  "total_text": "24.,576,457,958",
+  "labels": [
+    {
+      "power_text": "1,335,376,532",
+      "power_y": 1018,
+      "text": "7 Snowie Arlo's Squad 1",
+      "confidence": 92
+    },
+    {
+      "power_text": "1,331,964,282",
+      "power_y": 1337,
+      "text": "8 minapi's Squad 1",
+      "confidence": 89
+    },
+    {
+      "power_text": "1,279,066,079",
+      "power_y": 1655,
+      "text": "9 hKai007's Squad 1",
+      "confidence": 81
+    }
+  ]
+}

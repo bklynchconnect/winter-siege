@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1974.PNG",
+  "stronghold_header": "Stronghold 1 (Empowered)",
+  "total_text": "24.,576,457,958",
+  "labels": [
+    {
+      "power_text": "1,048,572,161",
+      "power_y": 993,
+      "text": "13 minapi's Squad 2",
+      "confidence": 91
+    },
+    {
+      "power_text": "938,247,428",
+      "power_y": 1311,
+      "text": "14 Toni B's Squad 1",
+      "confidence": 53
+    },
+    {
+      "power_text": "933,251,976",
+      "power_y": 1628,
+      "text": "15 Snowie Arlo's Squad 2",
+      "confidence": 88
+    }
+  ]
+}

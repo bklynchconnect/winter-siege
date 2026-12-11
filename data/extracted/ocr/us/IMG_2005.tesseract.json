@@ -1,0 +1,244 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_2005.PNG",
+  "text": "19771659 04\"677/,\n(] 100%\n\n18 JAllisonscap's Squad|2\n\n[=\nR3\n!\nJ\na so\n\n19 |VJ3010s/Squad|2\n\n20 ‘Angela's Squadil\n\nR3\n\n[Rewards] fAlliancellfabel\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 727,
+      "y": 772,
+      "width": 192,
+      "height": 18,
+      "confidence": 0,
+      "text": "19771659"
+    },
+    {
+      "level": 5,
+      "x": 931,
+      "y": 760,
+      "width": 140,
+      "height": 50,
+      "confidence": 0,
+      "text": "04\"677/,"
+    },
+    {
+      "level": 5,
+      "x": 635,
+      "y": 867,
+      "width": 56,
+      "height": 59,
+      "confidence": 7.893867,
+      "text": "(]"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 880,
+      "width": 94,
+      "height": 26,
+      "confidence": 96.063713,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1014,
+      "width": 47,
+      "height": 40,
+      "confidence": 92.620819,
+      "text": "18"
+    },
+    {
+      "level": 5,
+      "x": 147,
+      "y": 1009,
+      "width": 261,
+      "height": 59,
+      "confidence": 76.555267,
+      "text": "JAllisonscap's"
+    },
+    {
+      "level": 5,
+      "x": 427,
+      "y": 1009,
+      "width": 145,
+      "height": 59,
+      "confidence": 36.936722,
+      "text": "Squad|2"
+    },
+    {
+      "level": 5,
+      "x": 113,
+      "y": 1078,
+      "width": 33,
+      "height": 23,
+      "confidence": 16.266777,
+      "text": "[="
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1109,
+      "width": 43,
+      "height": 22,
+      "confidence": 58.574673,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 257,
+      "y": 1134,
+      "width": 6,
+      "height": 26,
+      "confidence": 77.491875,
+      "text": "!"
+    },
+    {
+      "level": 5,
+      "x": 258,
+      "y": 1162,
+      "width": 4,
+      "height": 30,
+      "confidence": 73.581352,
+      "text": "J"
+    },
+    {
+      "level": 5,
+      "x": 107,
+      "y": 1085,
+      "width": 117,
+      "height": 172,
+      "confidence": 31.513527,
+      "text": "a"
+    },
+    {
+      "level": 5,
+      "x": 299,
+      "y": 1194,
+      "width": 250,
+      "height": 40,
+      "confidence": 17.320404,
+      "text": "so"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1332,
+      "width": 48,
+      "height": 40,
+      "confidence": 93.249184,
+      "text": "19"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1331,
+      "width": 342,
+      "height": 41,
+      "confidence": 46.018787,
+      "text": "|VJ3010s/Squad|2"
+    },
+    {
+      "level": 5,
+      "x": 87,
+      "y": 1650,
+      "width": 57,
+      "height": 40,
+      "confidence": 77.539627,
+      "text": "20"
+    },
+    {
+      "level": 5,
+      "x": 156,
+      "y": 1645,
+      "width": 170,
+      "height": 59,
+      "confidence": 4.165253,
+      "text": "‘Angela's"
+    },
+    {
+      "level": 5,
+      "x": 343,
+      "y": 1645,
+      "width": 135,
+      "height": 59,
+      "confidence": 24.582565,
+      "text": "Squadil"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1747,
+      "width": 32,
+      "height": 21,
+      "confidence": 92.109962,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2057,
+      "width": 129,
+      "height": 42,
+      "confidence": 73.187828,
+      "text": "[Rewards]"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 158,
+      "height": 21,
+      "confidence": 0.468735,
+      "text": "fAlliancellfabel"
+    }
+  ],
+  "power_text": "2\n\n434,639,832\n\n2\n\n428,835,391\n\n418,669,665\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1011,
+      "width": 245,
+      "height": 54,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1130,
+      "width": 303,
+      "height": 41,
+      "confidence": 0,
+      "text": "434,639,832"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1332,
+      "width": 175,
+      "height": 51,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1448,
+      "width": 303,
+      "height": 42,
+      "confidence": 0,
+      "text": "428,835,391"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1766,
+      "width": 303,
+      "height": 42,
+      "confidence": 0,
+      "text": "418,669,665"
+    }
+  ]
+}

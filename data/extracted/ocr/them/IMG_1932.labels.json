@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1932.PNG",
+  "stronghold_header": "Stronghold 1 (Empowered)",
+  "total_text": "- 19,354,796,741",
+  "labels": [
+    {
+      "power_text": "671,269,983",
+      "power_y": 986,
+      "text": "13 [SUN] eRinG.~2\".7's Squad 1",
+      "confidence": 60
+    },
+    {
+      "power_text": "634,936,760",
+      "power_y": 1307,
+      "text": "14 [SUN] 5 っ うさ きら oc3App's Squad 1",
+      "confidence": 74
+    },
+    {
+      "power_text": "618,609,188",
+      "power_y": 1625,
+      "text": "15 [SUN] SAKU<o3's Squad 1",
+      "confidence": 74
+    }
+  ]
+}

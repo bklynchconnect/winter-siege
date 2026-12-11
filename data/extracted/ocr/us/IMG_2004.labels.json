@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_2004.PNG",
+  "stronghold_header": "Stronghold 5 (Primitive)",
+  "total_text": "に 9 716.904.677",
+  "labels": [
+    {
+      "power_text": "450,100,839",
+      "power_y": 983,
+      "text": "16 ‘eagle's Squad 2",
+      "confidence": 86
+    },
+    {
+      "power_text": "439,272,704",
+      "power_y": 1301,
+      "text": "17 MarshMilo's Squad 1",
+      "confidence": 92
+    },
+    {
+      "power_text": "434,639,832",
+      "power_y": 1620,
+      "text": "18 Allisonscap's Squad 2",
+      "confidence": 90
+    }
+  ]
+}

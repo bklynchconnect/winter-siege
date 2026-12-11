@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1945.PNG",
+  "stronghold_header": "| Stronghold 3 (Advanced)",
+  "total_text": "+ 17,278,575,567",
+  "labels": [
+    {
+      "power_text": "619,032,133",
+      "power_y": 985,
+      "text": "10 [SUN] hiragi's Squad 2",
+      "confidence": 93
+    },
+    {
+      "power_text": "580,975,568",
+      "power_y": 1304,
+      "text": "11 [SUN] SUN%j¢3-vyxPNT's Squad 2",
+      "confidence": 70
+    },
+    {
+      "power_text": "543,326,825",
+      "power_y": 1621,
+      "text": "12 [SUN] な な ちゃ ん '%$s Squad 1",
+      "confidence": 86
+    }
+  ]
+}

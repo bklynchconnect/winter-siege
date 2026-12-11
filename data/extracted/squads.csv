@@ -1,0 +1,241 @@
+﻿team,stronghold,stronghold_type,slot,player,squad,power,hearts,stars,source_screenshot,card_image,review_notes
+us,1,Empowered,1,Santa_Yeti,1,1953314409,6,6,data/screenshots/us/IMG_1970.PNG,data/extracted/cards/us/stronghold_1/slot_01.png,
+us,1,Empowered,2,Santa_Yeti,2,1757735642,5,3,data/screenshots/us/IMG_1970.PNG,data/extracted/cards/us/stronghold_1/slot_02.png,
+us,1,Empowered,3,Doge McClane,1,1721290973,5,3,data/screenshots/us/IMG_1970.PNG,data/extracted/cards/us/stronghold_1/slot_03.png,
+us,1,Empowered,4,iWaxxy,1,1621067217,5,3,data/screenshots/us/IMG_1971.PNG,data/extracted/cards/us/stronghold_1/slot_04.png,
+us,1,Empowered,5,iWaxxy,2,1406183242,5,3,data/screenshots/us/IMG_1971.PNG,data/extracted/cards/us/stronghold_1/slot_05.png,
+us,1,Empowered,6,Doge McClane,2,1400230813,5,3,data/screenshots/us/IMG_1971.PNG,data/extracted/cards/us/stronghold_1/slot_06.png,
+us,1,Empowered,7,Snowie Arlo,1,1335376532,5,3,data/screenshots/us/IMG_1972.PNG,data/extracted/cards/us/stronghold_1/slot_07.png,
+us,1,Empowered,8,minapi,1,1331964282,5,3,data/screenshots/us/IMG_1972.PNG,data/extracted/cards/us/stronghold_1/slot_08.png,
+us,1,Empowered,9,hKai007,1,1279066079,5,3,data/screenshots/us/IMG_1972.PNG,data/extracted/cards/us/stronghold_1/slot_09.png,
+us,1,Empowered,10,hKai007,2,1229276723,5,3,data/screenshots/us/IMG_1973.PNG,data/extracted/cards/us/stronghold_1/slot_10.png,
+us,1,Empowered,11,OAKS,1,1156510270,5,3,data/screenshots/us/IMG_1973.PNG,data/extracted/cards/us/stronghold_1/slot_11.png,Decorative name symbols omitted; see card image.
+us,1,Empowered,12,TheSaint07,1,1080512407,5,3,data/screenshots/us/IMG_1973.PNG,data/extracted/cards/us/stronghold_1/slot_12.png,
+us,1,Empowered,13,minapi,2,1048572161,5,3,data/screenshots/us/IMG_1974.PNG,data/extracted/cards/us/stronghold_1/slot_13.png,
+us,1,Empowered,14,Toni B,1,938247428,5,3,data/screenshots/us/IMG_1974.PNG,data/extracted/cards/us/stronghold_1/slot_14.png,
+us,1,Empowered,15,Snowie Arlo,2,933251976,5,3,data/screenshots/us/IMG_1974.PNG,data/extracted/cards/us/stronghold_1/slot_15.png,
+us,1,Empowered,16,NiX,1,893713410,5,3,data/screenshots/us/IMG_1975.PNG,data/extracted/cards/us/stronghold_1/slot_16.png,
+us,1,Empowered,17,Ludwig 23,1,886282551,5,3,data/screenshots/us/IMG_1975.PNG,data/extracted/cards/us/stronghold_1/slot_17.png,
+us,1,Empowered,18,TheSaint07,2,879422163,5,3,data/screenshots/us/IMG_1975.PNG,data/extracted/cards/us/stronghold_1/slot_18.png,
+us,1,Empowered,19,fader,1,865670492,5,3,data/screenshots/us/IMG_1976.PNG,data/extracted/cards/us/stronghold_1/slot_19.png,
+us,1,Empowered,20,OAKS,2,858769188,5,3,data/screenshots/us/IMG_1976.PNG,data/extracted/cards/us/stronghold_1/slot_20.png,Decorative name symbols omitted; see card image.
+us,2,Advanced,1,Slystallone,1,842492408,6,4,data/screenshots/us/IMG_1977.PNG,data/extracted/cards/us/stronghold_2/slot_01.png,
+us,2,Advanced,2,Spammo,1,808068696,5,2,data/screenshots/us/IMG_1977.PNG,data/extracted/cards/us/stronghold_2/slot_02.png,
+us,2,Advanced,3,SparkyElf Barbie,1,788126373,5,2,data/screenshots/us/IMG_1977.PNG,data/extracted/cards/us/stronghold_2/slot_03.png,
+us,2,Advanced,4,snowflake,1,769987370,5,2,data/screenshots/us/IMG_1978.PNG,data/extracted/cards/us/stronghold_2/slot_04.png,
+us,2,Advanced,5,Toni B,2,744380462,5,2,data/screenshots/us/IMG_1978.PNG,data/extracted/cards/us/stronghold_2/slot_05.png,
+us,2,Advanced,6,Christmas Tree,1,736870777,5,2,data/screenshots/us/IMG_1978.PNG,data/extracted/cards/us/stronghold_2/slot_06.png,
+us,2,Advanced,7,Ludwig 23,2,677249972,5,2,data/screenshots/us/IMG_1979.PNG,data/extracted/cards/us/stronghold_2/slot_07.png,
+us,2,Advanced,8,Jinx,1,675011246,5,2,data/screenshots/us/IMG_1979.PNG,data/extracted/cards/us/stronghold_2/slot_08.png,
+us,2,Advanced,9,Slystallone,2,662481374,5,2,data/screenshots/us/IMG_1979.PNG,data/extracted/cards/us/stronghold_2/slot_09.png,
+us,2,Advanced,10,Spammo,2,651647751,5,2,data/screenshots/us/IMG_1980.PNG,data/extracted/cards/us/stronghold_2/slot_10.png,
+us,2,Advanced,11,Furking,1,614909886,5,2,data/screenshots/us/IMG_1980.PNG,data/extracted/cards/us/stronghold_2/slot_11.png,
+us,2,Advanced,12,Shade,1,613053865,5,2,data/screenshots/us/IMG_1980.PNG,data/extracted/cards/us/stronghold_2/slot_12.png,
+us,2,Advanced,13,ImJustJace,2,606025628,5,2,data/screenshots/us/IMG_1981.PNG,data/extracted/cards/us/stronghold_2/slot_13.png,
+us,2,Advanced,14,MadaraSama,1,602756375,5,2,data/screenshots/us/IMG_1981.PNG,data/extracted/cards/us/stronghold_2/slot_14.png,
+us,2,Advanced,15,Stuffed Ferret,1,590402910,5,2,data/screenshots/us/IMG_1981.PNG,data/extracted/cards/us/stronghold_2/slot_15.png,
+us,2,Advanced,16,Nikara,1,575490118,5,2,data/screenshots/us/IMG_1982.PNG,data/extracted/cards/us/stronghold_2/slot_16.png,
+us,2,Advanced,17,DannyDenim,2,572816596,5,2,data/screenshots/us/IMG_1982.PNG,data/extracted/cards/us/stronghold_2/slot_17.png,
+us,2,Advanced,18,Spudolph,1,561225563,5,2,data/screenshots/us/IMG_1982.PNG,data/extracted/cards/us/stronghold_2/slot_18.png,
+us,2,Advanced,19,Titi,1,557412529,5,2,data/screenshots/us/IMG_1983.PNG,data/extracted/cards/us/stronghold_2/slot_19.png,Check final name character/accent against card image.
+us,2,Advanced,20,Sandrine,1,549161115,5,2,data/screenshots/us/IMG_1983.PNG,data/extracted/cards/us/stronghold_2/slot_20.png,
+us,3,Advanced,1,Red$nake,1,838140094,6,4,data/screenshots/us/IMG_1984.PNG,data/extracted/cards/us/stronghold_3/slot_01.png,
+us,3,Advanced,2,R J,1,809874133,5,2,data/screenshots/us/IMG_1984.PNG,data/extracted/cards/us/stronghold_3/slot_02.png,
+us,3,Advanced,3,NateIsHere,1,776641148,5,2,data/screenshots/us/IMG_1984.PNG,data/extracted/cards/us/stronghold_3/slot_03.png,
+us,3,Advanced,4,fader,2,750859562,5,2,data/screenshots/us/IMG_1985.PNG,data/extracted/cards/us/stronghold_3/slot_04.png,
+us,3,Advanced,5,ImJustJace,1,743205246,5,2,data/screenshots/us/IMG_1985.PNG,data/extracted/cards/us/stronghold_3/slot_05.png,
+us,3,Advanced,6,DannyDenim,1,731841577,5,2,data/screenshots/us/IMG_1985.PNG,data/extracted/cards/us/stronghold_3/slot_06.png,
+us,3,Advanced,7,NiX,2,699399333,5,2,data/screenshots/us/IMG_1986.PNG,data/extracted/cards/us/stronghold_3/slot_07.png,
+us,3,Advanced,8,R J,2,661903350,5,2,data/screenshots/us/IMG_1986.PNG,data/extracted/cards/us/stronghold_3/slot_08.png,
+us,3,Advanced,9,Red$nake,2,655072896,5,2,data/screenshots/us/IMG_1986.PNG,data/extracted/cards/us/stronghold_3/slot_09.png,
+us,3,Advanced,10,Sleighmo,1,629802321,5,2,data/screenshots/us/IMG_1987.PNG,data/extracted/cards/us/stronghold_3/slot_10.png,
+us,3,Advanced,11,Loki,1,625242424,5,2,data/screenshots/us/IMG_1987.PNG,data/extracted/cards/us/stronghold_3/slot_11.png,
+us,3,Advanced,12,SparkyElf Barbie,2,610823181,5,2,data/screenshots/us/IMG_1987.PNG,data/extracted/cards/us/stronghold_3/slot_12.png,
+us,3,Advanced,13,SnowieSisu,1,602634390,5,2,data/screenshots/us/IMG_1988.PNG,data/extracted/cards/us/stronghold_3/slot_13.png,
+us,3,Advanced,14,Artémis,1,598827726,5,2,data/screenshots/us/IMG_1988.PNG,data/extracted/cards/us/stronghold_3/slot_14.png,Decorative name symbols omitted; see card image.
+us,3,Advanced,15,NateIsHere,2,585145248,5,2,data/screenshots/us/IMG_1988.PNG,data/extracted/cards/us/stronghold_3/slot_15.png,
+us,3,Advanced,16,snowflake,2,574571620,5,2,data/screenshots/us/IMG_1989.PNG,data/extracted/cards/us/stronghold_3/slot_16.png,
+us,3,Advanced,17,Jessie,1,563363490,5,2,data/screenshots/us/IMG_1989.PNG,data/extracted/cards/us/stronghold_3/slot_17.png,
+us,3,Advanced,18,Christmas Tree,2,559789795,5,2,data/screenshots/us/IMG_1989.PNG,data/extracted/cards/us/stronghold_3/slot_18.png,
+us,3,Advanced,19,MoJoY to All,1,556150481,5,2,data/screenshots/us/IMG_1990.PNG,data/extracted/cards/us/stronghold_3/slot_19.png,
+us,3,Advanced,20,Roland,1,545411522,5,2,data/screenshots/us/IMG_1990.PNG,data/extracted/cards/us/stronghold_3/slot_20.png,
+us,4,Primitive,1,Hiroşima,1,542386068,6,2,data/screenshots/us/IMG_1991.PNG,data/extracted/cards/us/stronghold_4/slot_01.png,
+us,4,Primitive,2,VJ3010,1,539944922,5,1,data/screenshots/us/IMG_1991.PNG,data/extracted/cards/us/stronghold_4/slot_02.png,
+us,4,Primitive,3,Camaro,1,523123604,5,1,data/screenshots/us/IMG_1991.PNG,data/extracted/cards/us/stronghold_4/slot_03.png,
+us,4,Primitive,4,Sleighmo,2,519545530,5,1,data/screenshots/us/IMG_1992.PNG,data/extracted/cards/us/stronghold_4/slot_04.png,
+us,4,Primitive,5,Artémis,2,503454294,5,1,data/screenshots/us/IMG_1992.PNG,data/extracted/cards/us/stronghold_4/slot_05.png,Decorative name symbols omitted; see card image.
+us,4,Primitive,6,Spam farm,1,490914079,5,1,data/screenshots/us/IMG_1992.PNG,data/extracted/cards/us/stronghold_4/slot_06.png,
+us,4,Primitive,7,Matty D,1,476090801,5,1,data/screenshots/us/IMG_1993.PNG,data/extracted/cards/us/stronghold_4/slot_07.png,
+us,4,Primitive,8,Skar,2,472260065,5,1,data/screenshots/us/IMG_1993.PNG,data/extracted/cards/us/stronghold_4/slot_08.png,
+us,4,Primitive,9,TOTALIZATOR,1,463607945,5,1,data/screenshots/us/IMG_1993.PNG,data/extracted/cards/us/stronghold_4/slot_09.png,
+us,4,Primitive,10,AAA222,2,460247210,5,1,data/screenshots/us/IMG_1994.PNG,data/extracted/cards/us/stronghold_4/slot_10.png,
+us,4,Primitive,11,Furking,2,457489393,5,1,data/screenshots/us/IMG_1994.PNG,data/extracted/cards/us/stronghold_4/slot_11.png,
+us,4,Primitive,12,「By_Stopper」,1,452327274,5,1,data/screenshots/us/IMG_1994.PNG,data/extracted/cards/us/stronghold_4/slot_12.png,Check decorative brackets/spacing against card image.
+us,4,Primitive,13,MoJoY to All,2,440701579,5,1,data/screenshots/us/IMG_1995.PNG,data/extracted/cards/us/stronghold_4/slot_13.png,
+us,4,Primitive,14,Spudolph,2,436067924,5,1,data/screenshots/us/IMG_1995.PNG,data/extracted/cards/us/stronghold_4/slot_14.png,
+us,4,Primitive,15,raya,2,431830091,5,1,data/screenshots/us/IMG_1995.PNG,data/extracted/cards/us/stronghold_4/slot_15.png,
+us,4,Primitive,16,WaxOff,1,422024950,5,1,data/screenshots/us/IMG_1996.PNG,data/extracted/cards/us/stronghold_4/slot_16.png,
+us,4,Primitive,17,ElfAdelor,2,414912812,5,1,data/screenshots/us/IMG_1996.PNG,data/extracted/cards/us/stronghold_4/slot_17.png,
+us,4,Primitive,18,Rux,2,394764841,5,1,data/screenshots/us/IMG_1996.PNG,data/extracted/cards/us/stronghold_4/slot_18.png,
+us,4,Primitive,19,Kidney~Napping,2,393125720,5,1,data/screenshots/us/IMG_1997.PNG,data/extracted/cards/us/stronghold_4/slot_19.png,
+us,4,Primitive,20,「By_Stopper」,2,378457638,5,1,data/screenshots/us/IMG_1997.PNG,data/extracted/cards/us/stronghold_4/slot_20.png,Check decorative brackets/spacing against card image.
+us,5,Primitive,1,eagle,1,559782121,6,2,data/screenshots/us/IMG_1998.PNG,data/extracted/cards/us/stronghold_5/slot_01.png,
+us,5,Primitive,2,AAA222,1,543821895,5,1,data/screenshots/us/IMG_1998.PNG,data/extracted/cards/us/stronghold_5/slot_02.png,
+us,5,Primitive,3,Skar,1,539121984,5,1,data/screenshots/us/IMG_1998.PNG,data/extracted/cards/us/stronghold_5/slot_03.png,
+us,5,Primitive,4,Jinx,2,530217747,5,1,data/screenshots/us/IMG_1999.PNG,data/extracted/cards/us/stronghold_5/slot_04.png,
+us,5,Primitive,5,BringEzeHorizon,1,527938968,5,1,data/screenshots/us/IMG_1999.PNG,data/extracted/cards/us/stronghold_5/slot_05.png,
+us,5,Primitive,6,Damouz,1,524977223,5,1,data/screenshots/us/IMG_1999.PNG,data/extracted/cards/us/stronghold_5/slot_06.png,
+us,5,Primitive,7,TOTALIZATOR,2,521946438,5,1,data/screenshots/us/IMG_2001.PNG,data/extracted/cards/us/stronghold_5/slot_07.png,
+us,5,Primitive,8,Possibly Nix,1,506671987,5,1,data/screenshots/us/IMG_2001.PNG,data/extracted/cards/us/stronghold_5/slot_08.png,
+us,5,Primitive,9,MadaraSama,2,495842220,5,1,data/screenshots/us/IMG_2001.PNG,data/extracted/cards/us/stronghold_5/slot_09.png,
+us,5,Primitive,10,Roland,2,483201959,5,1,data/screenshots/us/IMG_2002.PNG,data/extracted/cards/us/stronghold_5/slot_10.png,
+us,5,Primitive,11,Loki,2,474383126,5,1,data/screenshots/us/IMG_2002.PNG,data/extracted/cards/us/stronghold_5/slot_11.png,
+us,5,Primitive,12,Kidney~Napping,1,465978157,5,1,data/screenshots/us/IMG_2002.PNG,data/extracted/cards/us/stronghold_5/slot_12.png,
+us,5,Primitive,13,Sandrine,2,460719378,5,1,data/screenshots/us/IMG_2003.PNG,data/extracted/cards/us/stronghold_5/slot_13.png,
+us,5,Primitive,14,Shade,2,458149434,5,1,data/screenshots/us/IMG_2003.PNG,data/extracted/cards/us/stronghold_5/slot_14.png,
+us,5,Primitive,15,ElfAdelor,1,452633609,5,1,data/screenshots/us/IMG_2003.PNG,data/extracted/cards/us/stronghold_5/slot_15.png,
+us,5,Primitive,16,eagle,2,450100839,5,1,data/screenshots/us/IMG_2004.PNG,data/extracted/cards/us/stronghold_5/slot_16.png,
+us,5,Primitive,17,MarshMilo,1,439272704,5,1,data/screenshots/us/IMG_2004.PNG,data/extracted/cards/us/stronghold_5/slot_17.png,
+us,5,Primitive,18,Allisonscap,2,434639832,5,1,data/screenshots/us/IMG_2004.PNG,data/extracted/cards/us/stronghold_5/slot_18.png,
+us,5,Primitive,19,VJ3010,2,428835391,5,1,data/screenshots/us/IMG_2005.PNG,data/extracted/cards/us/stronghold_5/slot_19.png,
+us,5,Primitive,20,Angela,1,418669665,5,1,data/screenshots/us/IMG_2005.PNG,data/extracted/cards/us/stronghold_5/slot_20.png,
+us,6,Primitive,1,raya,1,540643544,6,2,data/screenshots/us/IMG_2006.PNG,data/extracted/cards/us/stronghold_6/slot_01.png,
+us,6,Primitive,2,Allisonscap,1,536271035,5,1,data/screenshots/us/IMG_2006.PNG,data/extracted/cards/us/stronghold_6/slot_02.png,
+us,6,Primitive,3,Rux,1,522760819,5,1,data/screenshots/us/IMG_2006.PNG,data/extracted/cards/us/stronghold_6/slot_03.png,
+us,6,Primitive,4,Stuffed Ferret,2,508341411,5,1,data/screenshots/us/IMG_2007.PNG,data/extracted/cards/us/stronghold_6/slot_04.png,
+us,6,Primitive,5,Stinky,1,501332957,5,1,data/screenshots/us/IMG_2007.PNG,data/extracted/cards/us/stronghold_6/slot_05.png,
+us,6,Primitive,6,Roblotlizard,1,485151077,5,1,data/screenshots/us/IMG_2007.PNG,data/extracted/cards/us/stronghold_6/slot_06.png,
+us,6,Primitive,7,Panda Claus,1,475104291,5,1,data/screenshots/us/IMG_2008.PNG,data/extracted/cards/us/stronghold_6/slot_07.png,
+us,6,Primitive,8,TeenAngst Piggy,1,469057861,5,1,data/screenshots/us/IMG_2008.PNG,data/extracted/cards/us/stronghold_6/slot_08.png,
+us,6,Primitive,9,Camaro,2,462098808,5,1,data/screenshots/us/IMG_2008.PNG,data/extracted/cards/us/stronghold_6/slot_09.png,
+us,6,Primitive,10,Hiroşima,2,458923967,5,1,data/screenshots/us/IMG_2009.PNG,data/extracted/cards/us/stronghold_6/slot_10.png,
+us,6,Primitive,11,SnowieSisu,2,454575499,5,1,data/screenshots/us/IMG_2009.PNG,data/extracted/cards/us/stronghold_6/slot_11.png,
+us,6,Primitive,12,Nikara,2,450389851,5,1,data/screenshots/us/IMG_2009.PNG,data/extracted/cards/us/stronghold_6/slot_12.png,
+us,6,Primitive,13,Jessie,2,449150763,5,1,data/screenshots/us/IMG_2010.PNG,data/extracted/cards/us/stronghold_6/slot_13.png,
+us,6,Primitive,14,Titi,2,438384176,5,1,data/screenshots/us/IMG_2010.PNG,data/extracted/cards/us/stronghold_6/slot_14.png,Check final name character/accent against card image.
+us,6,Primitive,15,destroyergonow,1,434124668,5,1,data/screenshots/us/IMG_2010.PNG,data/extracted/cards/us/stronghold_6/slot_15.png,
+us,6,Primitive,16,Damouz,2,428551412,5,1,data/screenshots/us/IMG_2011.PNG,data/extracted/cards/us/stronghold_6/slot_16.png,
+us,6,Primitive,17,Stinky,2,415950215,5,1,data/screenshots/us/IMG_2011.PNG,data/extracted/cards/us/stronghold_6/slot_17.png,
+us,6,Primitive,18,Possibly Nix,2,413699925,5,1,data/screenshots/us/IMG_2011.PNG,data/extracted/cards/us/stronghold_6/slot_18.png,
+us,6,Primitive,19,BringEzeHorizon,2,397934297,5,1,data/screenshots/us/IMG_2012.PNG,data/extracted/cards/us/stronghold_6/slot_19.png,
+us,6,Primitive,20,Angela,2,394418679,5,1,data/screenshots/us/IMG_2012.PNG,data/extracted/cards/us/stronghold_6/slot_20.png,
+them,1,Empowered,1,[SUN] SS DEMONKING,1,2591764676,6,6,data/screenshots/them/IMG_1928.PNG,data/extracted/cards/them/stronghold_1/slot_01.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,2,[SUN] あんずぅ43 beloved c,1,1574800143,5,3,data/screenshots/them/IMG_1928.PNG,data/extracted/cards/them/stronghold_1/slot_02.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,3,[SUN] ザクシー,2,1428997750,5,3,data/screenshots/them/IMG_1928.PNG,data/extracted/cards/them/stronghold_1/slot_03.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,4,[SUN] nicobo,1,1286773614,5,3,data/screenshots/them/IMG_1929.PNG,data/extracted/cards/them/stronghold_1/slot_04.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,5,[SUN] もっち,1,1253654359,5,3,data/screenshots/them/IMG_1929.PNG,data/extracted/cards/them/stronghold_1/slot_05.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,6,[SUN] Luminous Apple,2,1231632485,5,3,data/screenshots/them/IMG_1929.PNG,data/extracted/cards/them/stronghold_1/slot_06.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,7,[SUN] ピクシー,2,1138848743,5,3,data/screenshots/them/IMG_1930.PNG,data/extracted/cards/them/stronghold_1/slot_07.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,8,[SUN] HIROTOBAsKET,1,1073244402,5,3,data/screenshots/them/IMG_1930.PNG,data/extracted/cards/them/stronghold_1/slot_08.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,9,[SUN] ピクシー,1,1000081553,5,3,data/screenshots/them/IMG_1930.PNG,data/extracted/cards/them/stronghold_1/slot_09.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,10,[SUN] SUN菊 spyxPNT,1,717554877,5,3,data/screenshots/them/IMG_1931.PNG,data/extracted/cards/them/stronghold_1/slot_10.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,11,[SUN] あるえ,1,703879834,5,3,data/screenshots/them/IMG_1931.PNG,data/extracted/cards/them/stronghold_1/slot_11.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,12,[SUN] すぎもと,2,701220300,5,3,data/screenshots/them/IMG_1931.PNG,data/extracted/cards/them/stronghold_1/slot_12.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,13,[SUN] eRin,1,671269983,5,3,data/screenshots/them/IMG_1932.PNG,data/extracted/cards/them/stronghold_1/slot_13.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,14,[SUN] うさぎ App,1,634936760,5,3,data/screenshots/them/IMG_1932.PNG,data/extracted/cards/them/stronghold_1/slot_14.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,15,[SUN] SAKU,1,618609188,5,3,data/screenshots/them/IMG_1932.PNG,data/extracted/cards/them/stronghold_1/slot_15.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,16,[SUN] よしおか,1,595166564,5,3,data/screenshots/them/IMG_1933.PNG,data/extracted/cards/them/stronghold_1/slot_16.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,17,[SUN] かつ丼,1,593249284,5,3,data/screenshots/them/IMG_1933.PNG,data/extracted/cards/them/stronghold_1/slot_17.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,18,[SUN] PINK626,1,555480505,5,3,data/screenshots/them/IMG_1933.PNG,data/extracted/cards/them/stronghold_1/slot_18.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,19,[SUN] eRin,2,555186735,5,3,data/screenshots/them/IMG_1934.PNG,data/extracted/cards/them/stronghold_1/slot_19.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,1,Empowered,20,[SUN] スースースー,1,428444986,5,3,data/screenshots/them/IMG_1934.PNG,data/extracted/cards/them/stronghold_1/slot_20.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,1,[SUN] YUL MOON,1,2426581316,6,4,data/screenshots/them/IMG_1935.PNG,data/extracted/cards/them/stronghold_2/slot_01.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,2,[SUN] a dog,1,1764729012,5,2,data/screenshots/them/IMG_1935.PNG,data/extracted/cards/them/stronghold_2/slot_02.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,3,[SUN] Mami,2,1550725748,5,2,data/screenshots/them/IMG_1935.PNG,data/extracted/cards/them/stronghold_2/slot_03.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,4,[SUN] Show5 NOON,1,1276600855,5,2,data/screenshots/them/IMG_1936.PNG,data/extracted/cards/them/stronghold_2/slot_04.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,5,[SUN] ちびゆる,2,1080160854,5,2,data/screenshots/them/IMG_1936.PNG,data/extracted/cards/them/stronghold_2/slot_05.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,6,[SUN] もっち,2,1055431823,5,2,data/screenshots/them/IMG_1936.PNG,data/extracted/cards/them/stronghold_2/slot_06.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,7,[SUN] HIROTOBAsKET,2,847287384,5,2,data/screenshots/them/IMG_1937.PNG,data/extracted/cards/them/stronghold_2/slot_07.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,8,[SUN] Umi,2,810507698,5,2,data/screenshots/them/IMG_1937.PNG,data/extracted/cards/them/stronghold_2/slot_08.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,9,[SUN] LOLO,2,659806394,5,2,data/screenshots/them/IMG_1937.PNG,data/extracted/cards/them/stronghold_2/slot_09.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,10,[SUN] Takimasa,1,633279226,5,2,data/screenshots/them/IMG_1938.PNG,data/extracted/cards/them/stronghold_2/slot_10.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,11,[SUN] KK01,1,584820091,5,2,data/screenshots/them/IMG_1938.PNG,data/extracted/cards/them/stronghold_2/slot_11.png,Check O/0 and I/1 in player name against card image.
+them,2,Advanced,12,[SUN] Jack crew,2,579084703,5,2,data/screenshots/them/IMG_1938.PNG,data/extracted/cards/them/stronghold_2/slot_12.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,13,[SUN] mirai,1,537366989,5,2,data/screenshots/them/IMG_1939.PNG,data/extracted/cards/them/stronghold_2/slot_13.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,14,[SUN] 月明かり,1,535541692,5,2,data/screenshots/them/IMG_1939.PNG,data/extracted/cards/them/stronghold_2/slot_14.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,15,[SUN] PINK2,1,526410767,5,2,data/screenshots/them/IMG_1939.PNG,data/extracted/cards/them/stronghold_2/slot_15.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,16,[SUN] ひざ小僧63,2,526111644,5,2,data/screenshots/them/IMG_1940.PNG,data/extracted/cards/them/stronghold_2/slot_16.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,17,[SUN] ななちゃん,2,494163459,5,2,data/screenshots/them/IMG_1940.PNG,data/extracted/cards/them/stronghold_2/slot_17.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,18,[SUN] ØはやてぃØ,1,462044477,5,2,data/screenshots/them/IMG_1940.PNG,data/extracted/cards/them/stronghold_2/slot_18.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,19,[SUN] たまに現れるバド,1,447772709,5,2,data/screenshots/them/IMG_1941.PNG,data/extracted/cards/them/stronghold_2/slot_19.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,2,Advanced,20,[SUN] まみみ,1,442850144,5,2,data/screenshots/them/IMG_1941.PNG,data/extracted/cards/them/stronghold_2/slot_20.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,1,[SUN] SS DEMONKING,2,2467532481,6,4,data/screenshots/them/IMG_1942.PNG,data/extracted/cards/them/stronghold_3/slot_01.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,2,[SUN] つかさ star,2,1904536145,5,2,data/screenshots/them/IMG_1942.PNG,data/extracted/cards/them/stronghold_3/slot_02.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,3,[SUN] Luminous Apple,1,1474837159,5,2,data/screenshots/them/IMG_1942.PNG,data/extracted/cards/them/stronghold_3/slot_03.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,4,[SUN] あんずぅ43 beloved c,2,1265472705,5,2,data/screenshots/them/IMG_1943.PNG,data/extracted/cards/them/stronghold_3/slot_04.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,5,[SUN] nicobo,2,1162242562,5,2,data/screenshots/them/IMG_1943.PNG,data/extracted/cards/them/stronghold_3/slot_05.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,6,[SUN] Show5 NOON,2,1084267698,5,2,data/screenshots/them/IMG_1943.PNG,data/extracted/cards/them/stronghold_3/slot_06.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,7,[SUN] すぎもと,1,824330529,5,2,data/screenshots/them/IMG_1944.PNG,data/extracted/cards/them/stronghold_3/slot_07.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,8,[SUN] Jack crew,1,737443033,5,2,data/screenshots/them/IMG_1944.PNG,data/extracted/cards/them/stronghold_3/slot_08.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,9,[SUN] LOLO,1,697481878,5,2,data/screenshots/them/IMG_1944.PNG,data/extracted/cards/them/stronghold_3/slot_09.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,10,[SUN] hiragi,2,619032133,5,2,data/screenshots/them/IMG_1945.PNG,data/extracted/cards/them/stronghold_3/slot_10.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,11,[SUN] SUN菊 spyxPNT,2,580975568,5,2,data/screenshots/them/IMG_1945.PNG,data/extracted/cards/them/stronghold_3/slot_11.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,12,[SUN] ななちゃん,1,543326825,5,2,data/screenshots/them/IMG_1945.PNG,data/extracted/cards/them/stronghold_3/slot_12.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,13,[SUN] 桜ちゃん,2,536893603,5,2,data/screenshots/them/IMG_1946.PNG,data/extracted/cards/them/stronghold_3/slot_13.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,14,[SUN] シノブねぇSUN,1,509917855,5,2,data/screenshots/them/IMG_1946.PNG,data/extracted/cards/them/stronghold_3/slot_14.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,15,[SUN] SAKU,2,503956242,5,2,data/screenshots/them/IMG_1946.PNG,data/extracted/cards/them/stronghold_3/slot_15.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,16,[SUN] うさぎ App,2,499224298,5,2,data/screenshots/them/IMG_1947.PNG,data/extracted/cards/them/stronghold_3/slot_16.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,17,[SUN] Takimasa,2,495331958,5,2,data/screenshots/them/IMG_1947.PNG,data/extracted/cards/them/stronghold_3/slot_17.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,18,[SUN] 権之助,2,464629943,5,2,data/screenshots/them/IMG_1947.PNG,data/extracted/cards/them/stronghold_3/slot_18.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,19,[SUN] ゆ き,1,457740682,5,2,data/screenshots/them/IMG_1948.PNG,data/extracted/cards/them/stronghold_3/slot_19.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,3,Advanced,20,[SUN] ØはやてぃØ,2,449402270,5,2,data/screenshots/them/IMG_1948.PNG,data/extracted/cards/them/stronghold_3/slot_20.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,1,[SUN] つかさ star,1,2021264603,6,2,data/screenshots/them/IMG_1949.PNG,data/extracted/cards/them/stronghold_4/slot_01.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,2,[SUN] もっさり MOHILAND,1,923699783,5,1,data/screenshots/them/IMG_1949.PNG,data/extracted/cards/them/stronghold_4/slot_02.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,3,[SUN] hiragi,1,742469552,5,1,data/screenshots/them/IMG_1949.PNG,data/extracted/cards/them/stronghold_4/slot_03.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,4,[SUN] unknown,1,723418394,5,1,data/screenshots/them/IMG_1950.PNG,data/extracted/cards/them/stronghold_4/slot_04.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,5,[SUN] さかぼし DENEBOLA,1,657639818,5,1,data/screenshots/them/IMG_1950.PNG,data/extracted/cards/them/stronghold_4/slot_05.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,6,[SUN] ゆーー,1,637828333,5,1,data/screenshots/them/IMG_1950.PNG,data/extracted/cards/them/stronghold_4/slot_06.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,7,[SUN] ニムニム,1,578212073,5,1,data/screenshots/them/IMG_1951.PNG,data/extracted/cards/them/stronghold_4/slot_07.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,8,[SUN] Himawari,1,570304547,5,1,data/screenshots/them/IMG_1951.PNG,data/extracted/cards/them/stronghold_4/slot_08.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,9,[SUN] りおた ペット『ウオ』,1,559863121,5,1,data/screenshots/them/IMG_1951.PNG,data/extracted/cards/them/stronghold_4/slot_09.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,10,[SUN] yogurt,1,547550170,5,1,data/screenshots/them/IMG_1952.PNG,data/extracted/cards/them/stronghold_4/slot_10.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,11,[SUN] ゆーー,2,509896502,5,1,data/screenshots/them/IMG_1952.PNG,data/extracted/cards/them/stronghold_4/slot_11.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,12,[SUN] うなぎ,1,453563648,5,1,data/screenshots/them/IMG_1952.PNG,data/extracted/cards/them/stronghold_4/slot_12.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,13,[SUN] ノリノリ,2,451625480,5,1,data/screenshots/them/IMG_1953.PNG,data/extracted/cards/them/stronghold_4/slot_13.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,14,[SUN] シノブねぇSUN,2,449692260,5,1,data/screenshots/them/IMG_1953.PNG,data/extracted/cards/them/stronghold_4/slot_14.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,15,[SUN] Mike,1,433474763,5,1,data/screenshots/them/IMG_1953.PNG,data/extracted/cards/them/stronghold_4/slot_15.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,16,[SUN] よしおか,2,424407882,5,1,data/screenshots/them/IMG_1954.PNG,data/extracted/cards/them/stronghold_4/slot_16.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,17,[SUN] Akky,2,420098797,5,1,data/screenshots/them/IMG_1954.PNG,data/extracted/cards/them/stronghold_4/slot_17.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,18,[SUN] PINK2,2,410809868,5,1,data/screenshots/them/IMG_1954.PNG,data/extracted/cards/them/stronghold_4/slot_18.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,19,[SUN] 解凍都市,2,408099117,5,1,data/screenshots/them/IMG_1955.PNG,data/extracted/cards/them/stronghold_4/slot_19.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,4,Primitive,20,[SUN] ましろ,2,407975395,5,1,data/screenshots/them/IMG_1955.PNG,data/extracted/cards/them/stronghold_4/slot_20.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,1,[SUN] YUL MOON,2,2256872035,6,2,data/screenshots/them/IMG_1956.PNG,data/extracted/cards/them/stronghold_5/slot_01.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,2,[SUN] ザクシー,1,1726715898,5,1,data/screenshots/them/IMG_1956.PNG,data/extracted/cards/them/stronghold_5/slot_02.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,3,[SUN] ちびゆる,1,1128866816,5,1,data/screenshots/them/IMG_1956.PNG,data/extracted/cards/them/stronghold_5/slot_03.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,4,[SUN] 冷凍都市,1,978970907,5,1,data/screenshots/them/IMG_1957.PNG,data/extracted/cards/them/stronghold_5/slot_04.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,5,[SUN] Umi,1,954816739,5,1,data/screenshots/them/IMG_1957.PNG,data/extracted/cards/them/stronghold_5/slot_05.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,6,[SUN] 冷凍都市,2,849216645,5,1,data/screenshots/them/IMG_1957.PNG,data/extracted/cards/them/stronghold_5/slot_06.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,7,[SUN] もっさり MOHILAND,2,718324348,5,1,data/screenshots/them/IMG_1958.PNG,data/extracted/cards/them/stronghold_5/slot_07.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,8,[SUN] マロッシュ MOA,1,672514782,5,1,data/screenshots/them/IMG_1958.PNG,data/extracted/cards/them/stronghold_5/slot_08.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,9,[SUN] ぴょん43 beloved R,1,670205652,5,1,data/screenshots/them/IMG_1958.PNG,data/extracted/cards/them/stronghold_5/slot_09.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,10,[SUN] りおた,1,626743259,5,1,data/screenshots/them/IMG_1959.PNG,data/extracted/cards/them/stronghold_5/slot_10.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,11,[SUN] あるえ,2,533728637,5,1,data/screenshots/them/IMG_1959.PNG,data/extracted/cards/them/stronghold_5/slot_11.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,12,[SUN] さかぼし DENEBOLA,2,530286542,5,1,data/screenshots/them/IMG_1959.PNG,data/extracted/cards/them/stronghold_5/slot_12.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,13,[SUN] ヨセミテ出身古烏,1,500303041,5,1,data/screenshots/them/IMG_1960.PNG,data/extracted/cards/them/stronghold_5/slot_13.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,14,[SUN] fujiko,1,495056290,5,1,data/screenshots/them/IMG_1960.PNG,data/extracted/cards/them/stronghold_5/slot_14.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,15,[SUN] 桜ちゃん,1,480804045,5,1,data/screenshots/them/IMG_1960.PNG,data/extracted/cards/them/stronghold_5/slot_15.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,16,[SUN] ましろ,1,480106248,5,1,data/screenshots/them/IMG_1961.PNG,data/extracted/cards/them/stronghold_5/slot_16.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,17,[SUN] ノリノリ,1,472891873,5,1,data/screenshots/them/IMG_1961.PNG,data/extracted/cards/them/stronghold_5/slot_17.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,18,[SUN] さつま,1,448584192,5,1,data/screenshots/them/IMG_1961.PNG,data/extracted/cards/them/stronghold_5/slot_18.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,19,[SUN] yogurt,2,444977278,5,1,data/screenshots/them/IMG_1962.PNG,data/extracted/cards/them/stronghold_5/slot_19.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,5,Primitive,20,[SUN] Mike,2,436466809,5,1,data/screenshots/them/IMG_1962.PNG,data/extracted/cards/them/stronghold_5/slot_20.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,1,[SUN] Mami,1,1766524829,6,2,data/screenshots/them/IMG_1963.PNG,data/extracted/cards/them/stronghold_6/slot_01.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,2,[SUN] a dog,2,1328177181,5,1,data/screenshots/them/IMG_1963.PNG,data/extracted/cards/them/stronghold_6/slot_02.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,3,[SUN] もーりーファンタジー,1,907645775,5,1,data/screenshots/them/IMG_1963.PNG,data/extracted/cards/them/stronghold_6/slot_03.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,4,[SUN] もーりーファンタジー,2,784429061,5,1,data/screenshots/them/IMG_1964.PNG,data/extracted/cards/them/stronghold_6/slot_04.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,5,[SUN] unknown,2,573702683,5,1,data/screenshots/them/IMG_1964.PNG,data/extracted/cards/them/stronghold_6/slot_05.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,6,[SUN] Akky,1,564746679,5,1,data/screenshots/them/IMG_1964.PNG,data/extracted/cards/them/stronghold_6/slot_06.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,7,[SUN] マロッシュ MOA,2,563688487,5,1,data/screenshots/them/IMG_1965.PNG,data/extracted/cards/them/stronghold_6/slot_07.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,8,[SUN] ひざ小僧63,1,545099341,5,1,data/screenshots/them/IMG_1965.PNG,data/extracted/cards/them/stronghold_6/slot_08.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,9,[SUN] 権之助,1,540001403,5,1,data/screenshots/them/IMG_1965.PNG,data/extracted/cards/them/stronghold_6/slot_09.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,10,[SUN] りおた,2,530386735,5,1,data/screenshots/them/IMG_1966.PNG,data/extracted/cards/them/stronghold_6/slot_10.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,11,[SUN] ぴょん43 beloved R,2,477245541,5,1,data/screenshots/them/IMG_1966.PNG,data/extracted/cards/them/stronghold_6/slot_11.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,12,[SUN] mirai,2,466524964,5,1,data/screenshots/them/IMG_1966.PNG,data/extracted/cards/them/stronghold_6/slot_12.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,13,[SUN] KK01,2,462549529,5,1,data/screenshots/them/IMG_1967.PNG,data/extracted/cards/them/stronghold_6/slot_13.png,Check O/0 and I/1 in player name against card image.
+them,6,Primitive,14,[SUN] Himawari,2,442310949,5,1,data/screenshots/them/IMG_1967.PNG,data/extracted/cards/them/stronghold_6/slot_14.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,15,[SUN] ニムニム,2,441811222,5,1,data/screenshots/them/IMG_1967.PNG,data/extracted/cards/them/stronghold_6/slot_15.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,16,[SUN] PINK626,2,441713902,5,1,data/screenshots/them/IMG_1968.PNG,data/extracted/cards/them/stronghold_6/slot_16.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,17,[SUN] くろみつとう subxPNT,1,434597454,5,1,data/screenshots/them/IMG_1968.PNG,data/extracted/cards/them/stronghold_6/slot_17.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,18,[SUN] fujiko,2,411638209,5,1,data/screenshots/them/IMG_1968.PNG,data/extracted/cards/them/stronghold_6/slot_18.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,19,[SUN] yama,1,403688878,5,1,data/screenshots/them/IMG_1969.PNG,data/extracted/cards/them/stronghold_6/slot_19.png,Decorative glyphs omitted and superscript text flattened where present; see card image.
+them,6,Primitive,20,[SUN] なおっきー,1,402788097,5,1,data/screenshots/them/IMG_1969.PNG,data/extracted/cards/them/stronghold_6/slot_20.png,Decorative glyphs omitted and superscript text flattened where present; see card image.

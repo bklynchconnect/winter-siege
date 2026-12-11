@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_2009.PNG",
+  "stronghold_header": "Stronghold 6 (Primitive)",
+  "total_text": "+ 9,236,865,255",
+  "labels": [
+    {
+      "power_text": "458,923,967",
+      "power_y": 1012,
+      "text": "10 Hirosima's Squad 2",
+      "confidence": 77
+    },
+    {
+      "power_text": "454,575,499",
+      "power_y": 1330,
+      "text": "11 SnowieSisu's Squad 2",
+      "confidence": 90
+    },
+    {
+      "power_text": "450,389,851",
+      "power_y": 1647,
+      "text": "12 Nikara's Squad 2",
+      "confidence": 94
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1964.PNG",
+  "stronghold_header": "Stronghold 6 (Primitive)",
+  "total_text": "+ 12,489,270,919",
+  "labels": [
+    {
+      "power_text": "784,429,061",
+      "power_y": 1023,
+      "text": "4 【SUN] も ーー ワー ファ ンタ シーo35 Squad 2",
+      "confidence": 73
+    },
+    {
+      "power_text": "573,702,683",
+      "power_y": 1341,
+      "text": "5 [SUN] unknown's Squad 2",
+      "confidence": 64
+    },
+    {
+      "power_text": "564,746,679",
+      "power_y": 1661,
+      "text": "6 [SUN] Akkyc3's Squad 1",
+      "confidence": 76
+    }
+  ]
+}

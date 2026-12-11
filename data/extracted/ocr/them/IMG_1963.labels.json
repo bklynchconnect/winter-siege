@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1963.PNG",
+  "stronghold_header": "Stronghold 6 (Primitive)",
+  "total_text": "+ 12,489,270,919",
+  "labels": [
+    {
+      "power_text": "1,766,524,829",
+      "power_y": 992,
+      "text": "1 [SUN] Mamic3's Squad 1",
+      "confidence": 70
+    },
+    {
+      "power_text": "1,328,177,181",
+      "power_y": 1320,
+      "text": "2 [SUN] a dog's Squad 2",
+      "confidence": 56
+    },
+    {
+      "power_text": "907,645,775",
+      "power_y": 1638,
+      "text": "3 [SUN £—D—T 7% —c¢i'sSquad 1",
+      "confidence": 45
+    }
+  ]
+}

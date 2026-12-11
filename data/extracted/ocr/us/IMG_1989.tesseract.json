@@ -1,0 +1,379 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1989.PNG",
+  "text": "[120/208 x42 §1137118769975377,\n\n ——\n\n16 |snowflake's Squad'2 IT\n\nCal p—\n\nR3 ES\nFED VOVVY  @ioox\n\n18 [Christmas Tree's Squad 2\n\n17 | Jessie's|Squad'1\n\nR3\nA YY 100%\nLo)\n19 |MoJoY/to/All's Squad/1 IT\n\nils\n\n[Rewards] fAlliancellfabel\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 159,
+      "y": 761,
+      "width": 186,
+      "height": 47,
+      "confidence": 0,
+      "text": "[120/208"
+    },
+    {
+      "level": 5,
+      "x": 370,
+      "y": 757,
+      "width": 135,
+      "height": 48,
+      "confidence": 47.116589,
+      "text": "x42"
+    },
+    {
+      "level": 5,
+      "x": 722,
+      "y": 764,
+      "width": 349,
+      "height": 41,
+      "confidence": 0,
+      "text": "§1137118769975377,"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 830,
+      "width": 161,
+      "height": 17,
+      "confidence": 10.149872,
+      "text": " ——"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 915,
+      "width": 48,
+      "height": 40,
+      "confidence": 89.869606,
+      "text": "16"
+    },
+    {
+      "level": 5,
+      "x": 149,
+      "y": 903,
+      "width": 246,
+      "height": 67,
+      "confidence": 45.913982,
+      "text": "|snowflake's"
+    },
+    {
+      "level": 5,
+      "x": 411,
+      "y": 903,
+      "width": 146,
+      "height": 67,
+      "confidence": 43.7258,
+      "text": "Squad'2"
+    },
+    {
+      "level": 5,
+      "x": 967,
+      "y": 908,
+      "width": 105,
+      "height": 48,
+      "confidence": 46.042236,
+      "text": "IT"
+    },
+    {
+      "level": 5,
+      "x": 312,
+      "y": 1253,
+      "width": 42,
+      "height": 34,
+      "confidence": 39.421558,
+      "text": "Cal"
+    },
+    {
+      "level": 5,
+      "x": 359,
+      "y": 1267,
+      "width": 32,
+      "height": 16,
+      "confidence": 14.100456,
+      "text": "p—"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1330,
+      "width": 32,
+      "height": 21,
+      "confidence": 88.495071,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 208,
+      "y": 1349,
+      "width": 5,
+      "height": 6,
+      "confidence": 31.724548,
+      "text": "ES"
+    },
+    {
+      "level": 5,
+      "x": 107,
+      "y": 1444,
+      "width": 52,
+      "height": 22,
+      "confidence": 15.241013,
+      "text": "FED"
+    },
+    {
+      "level": 5,
+      "x": 218,
+      "y": 1413,
+      "width": 331,
+      "height": 62,
+      "confidence": 2.751846,
+      "text": "VOVVY"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1408,
+      "width": 162,
+      "height": 52,
+      "confidence": 0,
+      "text": " @ioox"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1552,
+      "width": 47,
+      "height": 39,
+      "confidence": 96.265709,
+      "text": "18"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1550,
+      "width": 490,
+      "height": 51,
+      "confidence": 52.350746,
+      "text": "[Christmas"
+    },
+    {
+      "level": 5,
+      "x": 374,
+      "y": 1529,
+      "width": 116,
+      "height": 86,
+      "confidence": 87.52533,
+      "text": "Tree's"
+    },
+    {
+      "level": 5,
+      "x": 510,
+      "y": 1529,
+      "width": 102,
+      "height": 86,
+      "confidence": 52.760368,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 632,
+      "y": 1529,
+      "width": 23,
+      "height": 86,
+      "confidence": 52.760368,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 94,
+      "y": 1233,
+      "width": 43,
+      "height": 39,
+      "confidence": 96.214691,
+      "text": "17"
+    },
+    {
+      "level": 5,
+      "x": 149,
+      "y": 1228,
+      "width": 10,
+      "height": 59,
+      "confidence": 64.796646,
+      "text": "|"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1232,
+      "width": 298,
+      "height": 40,
+      "confidence": 7.35202,
+      "text": "Jessie's|Squad'1"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1648,
+      "width": 32,
+      "height": 21,
+      "confidence": 90.271957,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 140,
+      "y": 1656,
+      "width": 95,
+      "height": 126,
+      "confidence": 79.641342,
+      "text": "A"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1731,
+      "width": 263,
+      "height": 40,
+      "confidence": 0,
+      "text": "YY"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1726,
+      "width": 162,
+      "height": 52,
+      "confidence": 2.15641,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 163,
+      "y": 1783,
+      "width": 51,
+      "height": 22,
+      "confidence": 8.588043,
+      "text": "Lo)"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1870,
+      "width": 48,
+      "height": 39,
+      "confidence": 92.024727,
+      "text": "19"
+    },
+    {
+      "level": 5,
+      "x": 155,
+      "y": 1856,
+      "width": 283,
+      "height": 67,
+      "confidence": 0,
+      "text": "|MoJoY/to/All's"
+    },
+    {
+      "level": 5,
+      "x": 456,
+      "y": 1856,
+      "width": 134,
+      "height": 67,
+      "confidence": 21.045845,
+      "text": "Squad/1"
+    },
+    {
+      "level": 5,
+      "x": 967,
+      "y": 1862,
+      "width": 105,
+      "height": 49,
+      "confidence": 44.413723,
+      "text": "IT"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1974,
+      "width": 74,
+      "height": 71,
+      "confidence": 33.016121,
+      "text": "ils"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2057,
+      "width": 128,
+      "height": 36,
+      "confidence": 33.109505,
+      "text": "[Rewards]"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 158,
+      "height": 21,
+      "confidence": 0,
+      "text": "fAlliancellfabel"
+    }
+  ],
+  "power_text": "2\n\n574,571,620\n\n1\n\n563,363,490\n\n559,789,795\n\n01\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 912,
+      "width": 230,
+      "height": 54,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1030,
+      "width": 301,
+      "height": 42,
+      "confidence": 0,
+      "text": "574,571,620"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1233,
+      "width": 131,
+      "height": 51,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1349,
+      "width": 301,
+      "height": 41,
+      "confidence": 0,
+      "text": "563,363,490"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1666,
+      "width": 301,
+      "height": 43,
+      "confidence": 0,
+      "text": "559,789,795"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1867,
+      "width": 263,
+      "height": 54,
+      "confidence": 0,
+      "text": "01"
+    }
+  ]
+}

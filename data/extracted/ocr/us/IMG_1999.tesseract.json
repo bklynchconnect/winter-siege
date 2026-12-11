@@ -1,0 +1,325 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1999.PNG",
+  "text": "120/208 # bi £)9}7161904677\n\n4 [Jinx's Squad +\nD> i\n\nll vvvve  @oox\n\n5 |BringEzeHorizon's Squad|l\n\nR3\n\n@ YVVVYVY 100%\n\n6 |Damouz's'Squadl\n\n7 [TOTALIZATOR's Squad|2 +\n\nils\n\n[Rewards] JA|lian cell*abel]\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 159,
+      "y": 761,
+      "width": 186,
+      "height": 47,
+      "confidence": 0,
+      "text": "120/208"
+    },
+    {
+      "level": 5,
+      "x": 383,
+      "y": 752,
+      "width": 12,
+      "height": 72,
+      "confidence": 0,
+      "text": "#"
+    },
+    {
+      "level": 5,
+      "x": 370,
+      "y": 757,
+      "width": 120,
+      "height": 48,
+      "confidence": 66.919647,
+      "text": "bi"
+    },
+    {
+      "level": 5,
+      "x": 727,
+      "y": 764,
+      "width": 344,
+      "height": 41,
+      "confidence": 0,
+      "text": "£)9}7161904677"
+    },
+    {
+      "level": 5,
+      "x": 98,
+      "y": 907,
+      "width": 36,
+      "height": 38,
+      "confidence": 92.852242,
+      "text": "4"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 901,
+      "width": 112,
+      "height": 59,
+      "confidence": 55.168762,
+      "text": "[Jinx's"
+    },
+    {
+      "level": 5,
+      "x": 290,
+      "y": 901,
+      "width": 145,
+      "height": 59,
+      "confidence": 0,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 1022,
+      "y": 900,
+      "width": 50,
+      "height": 47,
+      "confidence": 52.841835,
+      "text": "+"
+    },
+    {
+      "level": 5,
+      "x": 105,
+      "y": 969,
+      "width": 106,
+      "height": 74,
+      "confidence": 32.069199,
+      "text": "D>"
+    },
+    {
+      "level": 5,
+      "x": 236,
+      "y": 987,
+      "width": 22,
+      "height": 30,
+      "confidence": 25.075439,
+      "text": "i"
+    },
+    {
+      "level": 5,
+      "x": 158,
+      "y": 1053,
+      "width": 110,
+      "height": 99,
+      "confidence": 5.422142,
+      "text": "ll"
+    },
+    {
+      "level": 5,
+      "x": 305,
+      "y": 1086,
+      "width": 242,
+      "height": 40,
+      "confidence": 31.32943,
+      "text": "vvvve"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1081,
+      "width": 162,
+      "height": 52,
+      "confidence": 31.32943,
+      "text": " @oox"
+    },
+    {
+      "level": 5,
+      "x": 101,
+      "y": 1225,
+      "width": 29,
+      "height": 39,
+      "confidence": 90.631134,
+      "text": "5"
+    },
+    {
+      "level": 5,
+      "x": 141,
+      "y": 1201,
+      "width": 381,
+      "height": 76,
+      "confidence": 85.440041,
+      "text": "|BringEzeHorizon's"
+    },
+    {
+      "level": 5,
+      "x": 540,
+      "y": 1201,
+      "width": 135,
+      "height": 76,
+      "confidence": 32.863647,
+      "text": "Squad|l"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1321,
+      "width": 32,
+      "height": 21,
+      "confidence": 90.687355,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 130,
+      "y": 1310,
+      "width": 132,
+      "height": 141,
+      "confidence": 63.2155,
+      "text": "@"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1404,
+      "width": 263,
+      "height": 40,
+      "confidence": 0,
+      "text": "YVVVYVY"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1400,
+      "width": 162,
+      "height": 51,
+      "confidence": 39.901711,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 99,
+      "y": 1543,
+      "width": 32,
+      "height": 39,
+      "confidence": 92.093964,
+      "text": "6"
+    },
+    {
+      "level": 5,
+      "x": 162,
+      "y": 1541,
+      "width": 343,
+      "height": 51,
+      "confidence": 5.484467,
+      "text": "|Damouz's'Squadl"
+    },
+    {
+      "level": 5,
+      "x": 102,
+      "y": 1861,
+      "width": 28,
+      "height": 39,
+      "confidence": 91.345367,
+      "text": "7"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1859,
+      "width": 385,
+      "height": 41,
+      "confidence": 0,
+      "text": "[TOTALIZATOR's"
+    },
+    {
+      "level": 5,
+      "x": 546,
+      "y": 1861,
+      "width": 106,
+      "height": 39,
+      "confidence": 0,
+      "text": "Squad|2"
+    },
+    {
+      "level": 5,
+      "x": 1022,
+      "y": 1854,
+      "width": 50,
+      "height": 48,
+      "confidence": 87.195168,
+      "text": "+"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1974,
+      "width": 74,
+      "height": 71,
+      "confidence": 33.016121,
+      "text": "ils"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2057,
+      "width": 129,
+      "height": 37,
+      "confidence": 0,
+      "text": "[Rewards]"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 93,
+      "height": 21,
+      "confidence": 13.483849,
+      "text": "JA|lian"
+    },
+    {
+      "level": 5,
+      "x": 1006,
+      "y": 2059,
+      "width": 54,
+      "height": 21,
+      "confidence": 4.573051,
+      "text": "cell*abel]"
+    }
+  ],
+  "power_text": "2\n\n530,217,747\n\n527,938,968\n\n1\n\n524,977,223\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 906,
+      "width": 108,
+      "height": 49,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1021,
+      "width": 301,
+      "height": 43,
+      "confidence": 0,
+      "text": "530,217,747"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1340,
+      "width": 301,
+      "height": 42,
+      "confidence": 0,
+      "text": "527,938,968"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1540,
+      "width": 178,
+      "height": 54,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1658,
+      "width": 301,
+      "height": 42,
+      "confidence": 0,
+      "text": "524,977,223"
+    }
+  ]
+}

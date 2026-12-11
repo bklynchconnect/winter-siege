@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1988.PNG",
+  "stronghold_header": "| Stronghold 3 (Advanced)",
+  "total_text": "と 13.118.699,537",
+  "labels": [
+    {
+      "power_text": "602,634,390",
+      "power_y": 1049,
+      "text": "13 SnowieSisu's Squad 1",
+      "confidence": 88
+    },
+    {
+      "power_text": "598,827,726",
+      "power_y": 1366,
+      "text": "14 Artemis さ ー's Squad 1",
+      "confidence": 81
+    },
+    {
+      "power_text": "585,145,248",
+      "power_y": 1684,
+      "text": "15 NatelsHere's Squad 2",
+      "confidence": 93
+    }
+  ]
+}

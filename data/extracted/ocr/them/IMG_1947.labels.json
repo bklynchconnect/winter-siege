@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1947.PNG",
+  "stronghold_header": "| Stronghold 3 (Advanced)",
+  "total_text": "+ 17,278,575,567",
+  "labels": [
+    {
+      "power_text": "499,224,298",
+      "power_y": 1085,
+      "text": "16 [SUN] © & Z¢3~rr's Squad 2",
+      "confidence": 75
+    },
+    {
+      "power_text": "495,331,958",
+      "power_y": 1401,
+      "text": "17 [SUN] Takimasa's Squad 2",
+      "confidence": 93
+    },
+    {
+      "power_text": "464,629,943",
+      "power_y": 1722,
+      "text": "18 [SUN] 権 之 助 c3s Squad 2",
+      "confidence": 85
+    }
+  ]
+}

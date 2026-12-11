@@ -1,0 +1,523 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1972.PNG",
+  "text": "Atlassian now\nBefore logging off for the weekend, try...\nTurn this week's work into a shareable\n\nrecap Atlassian Rovo Wrap up your week...\n\nJay Stronghold 1 (Empowered)\n\nTroops\n[120/208 x63\n\n7 'Snowie Ario's/Squadil\n\nminapijs|Squad 1\nEo\n\nA 91,331,964,282\nL\\NOVVVVY\nuad|l\n\na: 91,279,066,079\nWL VV\n10 |hKai007s Squad 2\n\nBREWERS Alliancellfabel\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 217,
+      "y": 162,
+      "width": 192,
+      "height": 36,
+      "confidence": 95.219666,
+      "text": "Atlassian"
+    },
+    {
+      "level": 5,
+      "x": 1023,
+      "y": 176,
+      "width": 70,
+      "height": 21,
+      "confidence": 96.080139,
+      "text": "now"
+    },
+    {
+      "level": 5,
+      "x": 220,
+      "y": 217,
+      "width": 136,
+      "height": 35,
+      "confidence": 96.215233,
+      "text": "Before"
+    },
+    {
+      "level": 5,
+      "x": 371,
+      "y": 216,
+      "width": 155,
+      "height": 44,
+      "confidence": 96.423271,
+      "text": "logging"
+    },
+    {
+      "level": 5,
+      "x": 542,
+      "y": 217,
+      "width": 58,
+      "height": 35,
+      "confidence": 96.544823,
+      "text": "off"
+    },
+    {
+      "level": 5,
+      "x": 613,
+      "y": 217,
+      "width": 60,
+      "height": 35,
+      "confidence": 96.644173,
+      "text": "for"
+    },
+    {
+      "level": 5,
+      "x": 685,
+      "y": 217,
+      "width": 68,
+      "height": 35,
+      "confidence": 96.471786,
+      "text": "the"
+    },
+    {
+      "level": 5,
+      "x": 766,
+      "y": 217,
+      "width": 201,
+      "height": 43,
+      "confidence": 96.434479,
+      "text": "weekend,"
+    },
+    {
+      "level": 5,
+      "x": 983,
+      "y": 221,
+      "width": 97,
+      "height": 39,
+      "confidence": 96.713623,
+      "text": "try..."
+    },
+    {
+      "level": 5,
+      "x": 218,
+      "y": 273,
+      "width": 87,
+      "height": 33,
+      "confidence": 96.004845,
+      "text": "Turn"
+    },
+    {
+      "level": 5,
+      "x": 321,
+      "y": 271,
+      "width": 72,
+      "height": 35,
+      "confidence": 96.317886,
+      "text": "this"
+    },
+    {
+      "level": 5,
+      "x": 408,
+      "y": 272,
+      "width": 139,
+      "height": 34,
+      "confidence": 95.454536,
+      "text": "week's"
+    },
+    {
+      "level": 5,
+      "x": 562,
+      "y": 272,
+      "width": 98,
+      "height": 34,
+      "confidence": 96.278114,
+      "text": "work"
+    },
+    {
+      "level": 5,
+      "x": 675,
+      "y": 271,
+      "width": 74,
+      "height": 35,
+      "confidence": 95.792,
+      "text": "into"
+    },
+    {
+      "level": 5,
+      "x": 763,
+      "y": 281,
+      "width": 20,
+      "height": 25,
+      "confidence": 96.547676,
+      "text": "a"
+    },
+    {
+      "level": 5,
+      "x": 800,
+      "y": 272,
+      "width": 197,
+      "height": 34,
+      "confidence": 96.547676,
+      "text": "shareable"
+    },
+    {
+      "level": 5,
+      "x": 219,
+      "y": 335,
+      "width": 111,
+      "height": 32,
+      "confidence": 96.409164,
+      "text": "recap"
+    },
+    {
+      "level": 5,
+      "x": 345,
+      "y": 325,
+      "width": 180,
+      "height": 35,
+      "confidence": 93.01767,
+      "text": "Atlassian"
+    },
+    {
+      "level": 5,
+      "x": 544,
+      "y": 327,
+      "width": 97,
+      "height": 33,
+      "confidence": 91.933945,
+      "text": "Rovo"
+    },
+    {
+      "level": 5,
+      "x": 655,
+      "y": 327,
+      "width": 105,
+      "height": 40,
+      "confidence": 96.132454,
+      "text": "Wrap"
+    },
+    {
+      "level": 5,
+      "x": 777,
+      "y": 335,
+      "width": 48,
+      "height": 32,
+      "confidence": 95.89798,
+      "text": "up"
+    },
+    {
+      "level": 5,
+      "x": 839,
+      "y": 335,
+      "width": 90,
+      "height": 33,
+      "confidence": 95.695587,
+      "text": "your"
+    },
+    {
+      "level": 5,
+      "x": 942,
+      "y": 326,
+      "width": 139,
+      "height": 34,
+      "confidence": 95.094101,
+      "text": "week..."
+    },
+    {
+      "level": 5,
+      "x": 234,
+      "y": 455,
+      "width": 79,
+      "height": 79,
+      "confidence": 2.509163,
+      "text": "Jay"
+    },
+    {
+      "level": 5,
+      "x": 339,
+      "y": 477,
+      "width": 210,
+      "height": 43,
+      "confidence": 96.831604,
+      "text": "Stronghold"
+    },
+    {
+      "level": 5,
+      "x": 602,
+      "y": 477,
+      "width": 17,
+      "height": 44,
+      "confidence": 14.983406,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 627,
+      "y": 472,
+      "width": 310,
+      "height": 55,
+      "confidence": 14.983406,
+      "text": "(Empowered)"
+    },
+    {
+      "level": 5,
+      "x": 256,
+      "y": 623,
+      "width": 132,
+      "height": 40,
+      "confidence": 96.245178,
+      "text": "Troops"
+    },
+    {
+      "level": 5,
+      "x": 158,
+      "y": 761,
+      "width": 187,
+      "height": 47,
+      "confidence": 7.755447,
+      "text": "[120/208"
+    },
+    {
+      "level": 5,
+      "x": 427,
+      "y": 764,
+      "width": 76,
+      "height": 36,
+      "confidence": 60.877731,
+      "text": "x63"
+    },
+    {
+      "level": 5,
+      "x": 101,
+      "y": 903,
+      "width": 30,
+      "height": 39,
+      "confidence": 92.398758,
+      "text": "7"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 903,
+      "width": 88,
+      "height": 39,
+      "confidence": 65.638992,
+      "text": "'Snowie"
+    },
+    {
+      "level": 5,
+      "x": 224,
+      "y": 902,
+      "width": 356,
+      "height": 51,
+      "confidence": 39.832005,
+      "text": "Ario's/Squadil"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1216,
+      "width": 290,
+      "height": 58,
+      "confidence": 0,
+      "text": "minapijs|Squad"
+    },
+    {
+      "level": 5,
+      "x": 387,
+      "y": 1233,
+      "width": 17,
+      "height": 17,
+      "confidence": 26.453888,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 98,
+      "y": 1221,
+      "width": 143,
+      "height": 118,
+      "confidence": 7.234764,
+      "text": "Eo"
+    },
+    {
+      "level": 5,
+      "x": 99,
+      "y": 1318,
+      "width": 318,
+      "height": 270,
+      "confidence": 50.127758,
+      "text": "A"
+    },
+    {
+      "level": 5,
+      "x": 298,
+      "y": 1337,
+      "width": 319,
+      "height": 41,
+      "confidence": 0,
+      "text": "91,331,964,282"
+    },
+    {
+      "level": 5,
+      "x": 204,
+      "y": 1402,
+      "width": 344,
+      "height": 41,
+      "confidence": 0,
+      "text": "L\\NOVVVVY"
+    },
+    {
+      "level": 5,
+      "x": 415,
+      "y": 1540,
+      "width": 98,
+      "height": 42,
+      "confidence": 21.182022,
+      "text": "uad|l"
+    },
+    {
+      "level": 5,
+      "x": 106,
+      "y": 1537,
+      "width": 303,
+      "height": 239,
+      "confidence": 44.686756,
+      "text": "a:"
+    },
+    {
+      "level": 5,
+      "x": 298,
+      "y": 1656,
+      "width": 327,
+      "height": 40,
+      "confidence": 6.199944,
+      "text": "91,279,066,079"
+    },
+    {
+      "level": 5,
+      "x": 102,
+      "y": 1754,
+      "width": 166,
+      "height": 39,
+      "confidence": 18.641373,
+      "text": "WL"
+    },
+    {
+      "level": 5,
+      "x": 300,
+      "y": 1720,
+      "width": 248,
+      "height": 38,
+      "confidence": 0,
+      "text": "VV"
+    },
+    {
+      "level": 5,
+      "x": 87,
+      "y": 1835,
+      "width": 51,
+      "height": 86,
+      "confidence": 90.091812,
+      "text": "10"
+    },
+    {
+      "level": 5,
+      "x": 158,
+      "y": 1835,
+      "width": 202,
+      "height": 86,
+      "confidence": 0,
+      "text": "|hKai007s"
+    },
+    {
+      "level": 5,
+      "x": 373,
+      "y": 1835,
+      "width": 109,
+      "height": 86,
+      "confidence": 74.297638,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 502,
+      "y": 1858,
+      "width": 21,
+      "height": 39,
+      "confidence": 74.297638,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2065,
+      "width": 125,
+      "height": 22,
+      "confidence": 14.220978,
+      "text": "BREWERS"
+    },
+    {
+      "level": 5,
+      "x": 903,
+      "y": 2059,
+      "width": 157,
+      "height": 21,
+      "confidence": 0,
+      "text": "Alliancellfabel"
+    }
+  ],
+  "power_text": "1\n\n1,335,376,532\n\n1\n\n1,331,964,282\n\n1\n\n1,279,066,079\n\n52\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 900,
+      "width": 253,
+      "height": 54,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1018,
+      "width": 285,
+      "height": 42,
+      "confidence": 92.649307,
+      "text": "1,335,376,532"
+    },
+    {
+      "level": 5,
+      "x": 329,
+      "y": 1221,
+      "width": 148,
+      "height": 51,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1337,
+      "width": 282,
+      "height": 42,
+      "confidence": 91.811607,
+      "text": "1,331,964,282"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1536,
+      "width": 186,
+      "height": 54,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1655,
+      "width": 290,
+      "height": 42,
+      "confidence": 92.476761,
+      "text": "1,279,066,079"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1855,
+      "width": 196,
+      "height": 54,
+      "confidence": 0,
+      "text": "52"
+    }
+  ]
+}

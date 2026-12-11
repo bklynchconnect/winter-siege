@@ -1,0 +1,244 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1947.PNG",
+  "text": "12] Stronghold 3 (Advanced)\n\nTroops\n\n0 x42\n16 [SUN] 5\n\nFm\n\n1% oe\n\n17 |[SUN] Takimasa's Squad |2\n\nL\n\nRewards) fAlliance]lfabell\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 265,
+      "y": 467,
+      "width": 78,
+      "height": 57,
+      "confidence": 0,
+      "text": "12]"
+    },
+    {
+      "level": 5,
+      "x": 362,
+      "y": 477,
+      "width": 245,
+      "height": 53,
+      "confidence": 96.315689,
+      "text": "Stronghold"
+    },
+    {
+      "level": 5,
+      "x": 620,
+      "y": 477,
+      "width": 29,
+      "height": 41,
+      "confidence": 96.773743,
+      "text": "3"
+    },
+    {
+      "level": 5,
+      "x": 661,
+      "y": 474,
+      "width": 252,
+      "height": 47,
+      "confidence": 96.479179,
+      "text": "(Advanced)"
+    },
+    {
+      "level": 5,
+      "x": 255,
+      "y": 621,
+      "width": 135,
+      "height": 43,
+      "confidence": 96.47879,
+      "text": "Troops"
+    },
+    {
+      "level": 5,
+      "x": 97,
+      "y": 759,
+      "width": 44,
+      "height": 44,
+      "confidence": 68.220612,
+      "text": "0"
+    },
+    {
+      "level": 5,
+      "x": 370,
+      "y": 763,
+      "width": 136,
+      "height": 42,
+      "confidence": 53.363632,
+      "text": "x42"
+    },
+    {
+      "level": 5,
+      "x": 93,
+      "y": 970,
+      "width": 46,
+      "height": 39,
+      "confidence": 95.922234,
+      "text": "16"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 967,
+      "width": 151,
+      "height": 48,
+      "confidence": 89.131622,
+      "text": "[SUN]"
+    },
+    {
+      "level": 5,
+      "x": 285,
+      "y": 963,
+      "width": 27,
+      "height": 62,
+      "confidence": 81.605499,
+      "text": "5"
+    },
+    {
+      "level": 5,
+      "x": 106,
+      "y": 967,
+      "width": 345,
+      "height": 226,
+      "confidence": 36.935715,
+      "text": "Fm"
+    },
+    {
+      "level": 5,
+      "x": 102,
+      "y": 1098,
+      "width": 87,
+      "height": 110,
+      "confidence": 51.380356,
+      "text": "1%"
+    },
+    {
+      "level": 5,
+      "x": 103,
+      "y": 1181,
+      "width": 173,
+      "height": 43,
+      "confidence": 0,
+      "text": "oe"
+    },
+    {
+      "level": 5,
+      "x": 95,
+      "y": 1289,
+      "width": 42,
+      "height": 38,
+      "confidence": 93.101028,
+      "text": "17"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1285,
+      "width": 105,
+      "height": 48,
+      "confidence": 67.891449,
+      "text": "|[SUN]"
+    },
+    {
+      "level": 5,
+      "x": 280,
+      "y": 1281,
+      "width": 210,
+      "height": 63,
+      "confidence": 92.113831,
+      "text": "Takimasa's"
+    },
+    {
+      "level": 5,
+      "x": 511,
+      "y": 1281,
+      "width": 100,
+      "height": 63,
+      "confidence": 7.224815,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 629,
+      "y": 1289,
+      "width": 28,
+      "height": 38,
+      "confidence": 7.224815,
+      "text": "|2"
+    },
+    {
+      "level": 5,
+      "x": 536,
+      "y": 1325,
+      "width": 3,
+      "height": 11,
+      "confidence": 76.381027,
+      "text": "L"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2060,
+      "width": 126,
+      "height": 27,
+      "confidence": 36.926746,
+      "text": "Rewards)"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2058,
+      "width": 159,
+      "height": 23,
+      "confidence": 41.762535,
+      "text": "fAlliance]lfabell"
+    }
+  ],
+  "power_text": "34\n\n499,224,298\n\n495,331,958\n\n2382\n\n464,629,943\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 966,
+      "width": 310,
+      "height": 54,
+      "confidence": 0,
+      "text": "34"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1085,
+      "width": 303,
+      "height": 42,
+      "confidence": 0,
+      "text": "499,224,298"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1401,
+      "width": 303,
+      "height": 44,
+      "confidence": 0,
+      "text": "495,331,958"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1603,
+      "width": 306,
+      "height": 54,
+      "confidence": 0,
+      "text": "2382"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1722,
+      "width": 303,
+      "height": 41,
+      "confidence": 17.565384,
+      "text": "464,629,943"
+    }
+  ]
+}

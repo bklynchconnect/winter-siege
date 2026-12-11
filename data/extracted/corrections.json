@@ -1,0 +1,79 @@
+{
+  "us/1/11": { "player": "OAKS", "review_notes": "Decorative name symbols omitted; see card image." },
+  "us/1/20": { "player": "OAKS", "review_notes": "Decorative name symbols omitted; see card image." },
+  "us/2/1": { "player": "Slystallone" },
+  "us/2/3": { "player": "SparkyElf Barbie" },
+  "us/2/19": { "player": "Titi", "review_notes": "Check final name character/accent against card image." },
+  "us/3/1": { "player": "Red$nake" },
+  "us/3/2": { "player": "R J" },
+  "us/3/3": { "player": "NateIsHere" },
+  "us/3/8": { "player": "R J" },
+  "us/3/9": { "player": "Red$nake" },
+  "us/3/12": { "player": "SparkyElf Barbie" },
+  "us/3/14": { "player": "Artémis", "review_notes": "Decorative name symbols omitted; see card image." },
+  "us/3/15": { "player": "NateIsHere" },
+  "us/4/1": { "player": "Hiroşima" },
+  "us/4/5": { "player": "Artémis", "review_notes": "Decorative name symbols omitted; see card image." },
+  "us/4/12": { "player": "「By_Stopper」", "review_notes": "Check decorative brackets/spacing against card image." },
+  "us/4/17": { "player": "ElfAdelor" },
+  "us/4/20": { "player": "「By_Stopper」", "review_notes": "Check decorative brackets/spacing against card image." },
+  "us/5/5": { "player": "BringEzeHorizon" },
+  "us/5/15": { "player": "ElfAdelor" },
+  "us/5/16": { "player": "eagle" },
+  "us/6/10": { "player": "Hiroşima" },
+  "us/6/14": { "player": "Titi", "review_notes": "Check final name character/accent against card image." },
+  "us/6/19": { "player": "BringEzeHorizon" },
+  "us/6/4": { "power": 508341411 },
+  "them/2/11": { "review_notes": "Check O/0 and I/1 in player name against card image." },
+  "them/2/19": { "squad": 1 },
+  "them/4/7": { "squad": 1 },
+  "them/3/5": { "power": 1162242562 },
+  "them/6/13": { "review_notes": "Check O/0 and I/1 in player name against card image." },
+  "them/6/15": { "power": 441811222 },
+  "player_names": {
+    "them": [
+      [
+        "[SUN] SS DEMONKING", "[SUN] あんずぅ43 beloved c", "[SUN] ザクシー", "[SUN] nicobo",
+        "[SUN] もっち", "[SUN] Luminous Apple", "[SUN] ピクシー", "[SUN] HIROTOBAsKET",
+        "[SUN] ピクシー", "[SUN] SUN菊 spyxPNT", "[SUN] あるえ", "[SUN] すぎもと",
+        "[SUN] eRin", "[SUN] うさぎ App", "[SUN] SAKU", "[SUN] よしおか",
+        "[SUN] かつ丼", "[SUN] PINK626", "[SUN] eRin", "[SUN] スースースー"
+      ],
+      [
+        "[SUN] YUL MOON", "[SUN] a dog", "[SUN] Mami", "[SUN] Show5 NOON",
+        "[SUN] ちびゆる", "[SUN] もっち", "[SUN] HIROTOBAsKET", "[SUN] Umi",
+        "[SUN] LOLO", "[SUN] Takimasa", "[SUN] KK01", "[SUN] Jack crew",
+        "[SUN] mirai", "[SUN] 月明かり", "[SUN] PINK2", "[SUN] ひざ小僧63",
+        "[SUN] ななちゃん", "[SUN] ØはやてぃØ", "[SUN] たまに現れるバド", "[SUN] まみみ"
+      ],
+      [
+        "[SUN] SS DEMONKING", "[SUN] つかさ star", "[SUN] Luminous Apple", "[SUN] あんずぅ43 beloved c",
+        "[SUN] nicobo", "[SUN] Show5 NOON", "[SUN] すぎもと", "[SUN] Jack crew",
+        "[SUN] LOLO", "[SUN] hiragi", "[SUN] SUN菊 spyxPNT", "[SUN] ななちゃん",
+        "[SUN] 桜ちゃん", "[SUN] シノブねぇSUN", "[SUN] SAKU", "[SUN] うさぎ App",
+        "[SUN] Takimasa", "[SUN] 権之助", "[SUN] ゆ き", "[SUN] ØはやてぃØ"
+      ],
+      [
+        "[SUN] つかさ star", "[SUN] もっさり MOHILAND", "[SUN] hiragi", "[SUN] unknown",
+        "[SUN] さかぼし DENEBOLA", "[SUN] ゆーー", "[SUN] ニムニム", "[SUN] Himawari",
+        "[SUN] りおた ペット『ウオ』", "[SUN] yogurt", "[SUN] ゆーー", "[SUN] うなぎ",
+        "[SUN] ノリノリ", "[SUN] シノブねぇSUN", "[SUN] Mike", "[SUN] よしおか",
+        "[SUN] Akky", "[SUN] PINK2", "[SUN] 解凍都市", "[SUN] ましろ"
+      ],
+      [
+        "[SUN] YUL MOON", "[SUN] ザクシー", "[SUN] ちびゆる", "[SUN] 冷凍都市",
+        "[SUN] Umi", "[SUN] 冷凍都市", "[SUN] もっさり MOHILAND", "[SUN] マロッシュ MOA",
+        "[SUN] ぴょん43 beloved R", "[SUN] りおた", "[SUN] あるえ", "[SUN] さかぼし DENEBOLA",
+        "[SUN] ヨセミテ出身古烏", "[SUN] fujiko", "[SUN] 桜ちゃん", "[SUN] ましろ",
+        "[SUN] ノリノリ", "[SUN] さつま", "[SUN] yogurt", "[SUN] Mike"
+      ],
+      [
+        "[SUN] Mami", "[SUN] a dog", "[SUN] もーりーファンタジー", "[SUN] もーりーファンタジー",
+        "[SUN] unknown", "[SUN] Akky", "[SUN] マロッシュ MOA", "[SUN] ひざ小僧63",
+        "[SUN] 権之助", "[SUN] りおた", "[SUN] ぴょん43 beloved R", "[SUN] mirai",
+        "[SUN] KK01", "[SUN] Himawari", "[SUN] ニムニム", "[SUN] PINK626",
+        "[SUN] くろみつとう subxPNT", "[SUN] fujiko", "[SUN] yama", "[SUN] なおっきー"
+      ]
+    ]
+  }
+}

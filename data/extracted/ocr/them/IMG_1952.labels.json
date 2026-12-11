@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1952.PNG",
+  "stronghold_header": "Stronghold 4 (Primitive)",
+  "total_text": "© 12.331,.894,106",
+  "labels": [
+    {
+      "power_text": "547,550,170",
+      "power_y": 1050,
+      "text": "10 [SUN] yoeutc3's Squad 1",
+      "confidence": 68
+    },
+    {
+      "power_text": "509,896,502",
+      "power_y": 1371,
+      "text": "11 [SUN] ゆーー。<o3's Squad 2",
+      "confidence": 81
+    },
+    {
+      "power_text": "453,563,648",
+      "power_y": 1689,
+      "text": "12 [SUN] 57%: =\"'s Squad 1",
+      "confidence": 74
+    }
+  ]
+}

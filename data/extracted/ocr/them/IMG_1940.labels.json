@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1940.PNG",
+  "stronghold_header": ", Stronghold 2 (Advanced)",
+  "total_text": "- 17,241,276,985",
+  "labels": [
+    {
+      "power_text": "526,111,644",
+      "power_y": 1090,
+      "text": "16 [SUN] ひざ 小僧 63's Squad 2",
+      "confidence": 87
+    },
+    {
+      "power_text": "494,163,459",
+      "power_y": 1409,
+      "text": "17 [SUN] な な ちゃ ん 's Squad 2",
+      "confidence": 90
+    },
+    {
+      "power_text": "462,044,477",
+      "power_y": 1729,
+      "text": "18 [SUN]|9 は や て い ぃ 9s Squad 1",
+      "confidence": 79
+    }
+  ]
+}

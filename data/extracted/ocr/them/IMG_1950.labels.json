@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1950.PNG",
+  "stronghold_header": "Stronghold 4 (Primitive)",
+  "total_text": "© 12.331,.894,106",
+  "labels": [
+    {
+      "power_text": "723,418,394",
+      "power_y": 1091,
+      "text": "4 [SUN] unknown's Squad 1",
+      "confidence": 65
+    },
+    {
+      "power_text": "657,639,818",
+      "power_y": 1409,
+      "text": "5 [SUN] & さか ぼ し DENEBoLA's Squad 1",
+      "confidence": 77
+    },
+    {
+      "power_text": "637,828,333",
+      "power_y": 1729,
+      "text": "6 [SUN] ゆーー。o3's Squad 1",
+      "confidence": 81
+    }
+  ]
+}

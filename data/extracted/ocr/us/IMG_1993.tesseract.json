@@ -1,0 +1,271 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1993.PNG",
+  "text": "120/208 # x21 £/9/213/276740\n\n7 |Matty/Dis/Squad|1 ok\n\nR28\n|e\n\n8 |Skar's'Squad2\n\nLf\n\n& 100%\n\n9 'TOTALIZATOR!s'Squadil\n\n= YoY & 100%\n\n®\nila\n\nRewards) fAlliancellfabell\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 159,
+      "y": 761,
+      "width": 186,
+      "height": 47,
+      "confidence": 34.152252,
+      "text": "120/208"
+    },
+    {
+      "level": 5,
+      "x": 380,
+      "y": 752,
+      "width": 15,
+      "height": 60,
+      "confidence": 64.596191,
+      "text": "#"
+    },
+    {
+      "level": 5,
+      "x": 370,
+      "y": 757,
+      "width": 120,
+      "height": 48,
+      "confidence": 70.429001,
+      "text": "x21"
+    },
+    {
+      "level": 5,
+      "x": 732,
+      "y": 764,
+      "width": 338,
+      "height": 41,
+      "confidence": 0,
+      "text": "£/9/213/276740"
+    },
+    {
+      "level": 5,
+      "x": 102,
+      "y": 895,
+      "width": 28,
+      "height": 39,
+      "confidence": 91.734039,
+      "text": "7"
+    },
+    {
+      "level": 5,
+      "x": 162,
+      "y": 893,
+      "width": 336,
+      "height": 50,
+      "confidence": 19.057228,
+      "text": "|Matty/Dis/Squad|1"
+    },
+    {
+      "level": 5,
+      "x": 1022,
+      "y": 887,
+      "width": 50,
+      "height": 49,
+      "confidence": 46.277851,
+      "text": "ok"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 992,
+      "width": 60,
+      "height": 19,
+      "confidence": 24.319656,
+      "text": "R28"
+    },
+    {
+      "level": 5,
+      "x": 119,
+      "y": 992,
+      "width": 430,
+      "height": 137,
+      "confidence": 0,
+      "text": "|e"
+    },
+    {
+      "level": 5,
+      "x": 99,
+      "y": 1213,
+      "width": 31,
+      "height": 39,
+      "confidence": 93.231178,
+      "text": "8"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1211,
+      "width": 283,
+      "height": 51,
+      "confidence": 0,
+      "text": "|Skar's'Squad2"
+    },
+    {
+      "level": 5,
+      "x": 227,
+      "y": 1285,
+      "width": 43,
+      "height": 17,
+      "confidence": 18.224228,
+      "text": "Lf"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1387,
+      "width": 36,
+      "height": 52,
+      "confidence": 54.196167,
+      "text": "&"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 1396,
+      "width": 94,
+      "height": 27,
+      "confidence": 96.276199,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 99,
+      "y": 1531,
+      "width": 32,
+      "height": 39,
+      "confidence": 90.885101,
+      "text": "9"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1529,
+      "width": 482,
+      "height": 41,
+      "confidence": 0,
+      "text": "'TOTALIZATOR!s'Squadil"
+    },
+    {
+      "level": 5,
+      "x": 240,
+      "y": 1702,
+      "width": 26,
+      "height": 58,
+      "confidence": 70.068329,
+      "text": "="
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1710,
+      "width": 263,
+      "height": 40,
+      "confidence": 9.792107,
+      "text": "YoY"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1706,
+      "width": 32,
+      "height": 51,
+      "confidence": 74.844711,
+      "text": "&"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 1714,
+      "width": 94,
+      "height": 26,
+      "confidence": 96.374542,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 1022,
+      "y": 1842,
+      "width": 50,
+      "height": 48,
+      "confidence": 0,
+      "text": "®"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1974,
+      "width": 74,
+      "height": 71,
+      "confidence": 48.489044,
+      "text": "ila"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2061,
+      "width": 126,
+      "height": 26,
+      "confidence": 36.926746,
+      "text": "Rewards)"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 158,
+      "height": 21,
+      "confidence": 10.078217,
+      "text": "fAlliancellfabell"
+    }
+  ],
+  "power_text": "476,090,801\n\n2\n\n472,260,065\n\n463,607,945\n\n2\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1009,
+      "width": 303,
+      "height": 43,
+      "confidence": 0,
+      "text": "476,090,801"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1212,
+      "width": 116,
+      "height": 52,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1328,
+      "width": 303,
+      "height": 42,
+      "confidence": 0,
+      "text": "472,260,065"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1646,
+      "width": 303,
+      "height": 42,
+      "confidence": 0,
+      "text": "463,607,945"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1846,
+      "width": 191,
+      "height": 54,
+      "confidence": 0,
+      "text": "2"
+    }
+  ]
+}

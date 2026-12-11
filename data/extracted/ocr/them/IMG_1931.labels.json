@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1931.PNG",
+  "stronghold_header": "Stronghold 1 (Empowered)",
+  "total_text": "- 19,354,796,741",
+  "labels": [
+    {
+      "power_text": "717,554,877",
+      "power_y": 1007,
+      "text": "10 [SUN] SUN%J¢3spyxPNT's Squad 1",
+      "confidence": 76
+    },
+    {
+      "power_text": "703,879,834",
+      "power_y": 1325,
+      "text": "11 [SUN] % Z's Squad 1",
+      "confidence": 85
+    },
+    {
+      "power_text": "701,220,300",
+      "power_y": 1646,
+      "text": "12 [SUN] 9 Zt &¢3's Squad 2",
+      "confidence": 76
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+﻿squad_id,player,squad,power,attempt_limit,attempts_used,unused_attempts,card_image
+us-1-1,Santa_Yeti,1,1953314409,10,10,0,data/extracted/cards/us/stronghold_1/slot_01.png
+us-1-2,Santa_Yeti,2,1757735642,10,10,0,data/extracted/cards/us/stronghold_1/slot_02.png
+us-1-3,Doge McClane,1,1721290973,10,10,0,data/extracted/cards/us/stronghold_1/slot_03.png
+us-1-4,iWaxxy,1,1621067217,10,10,0,data/extracted/cards/us/stronghold_1/slot_04.png
+us-1-5,iWaxxy,2,1406183242,10,10,0,data/extracted/cards/us/stronghold_1/slot_05.png
+us-1-6,Doge McClane,2,1400230813,10,10,0,data/extracted/cards/us/stronghold_1/slot_06.png
+us-1-7,Snowie Arlo,1,1335376532,10,10,0,data/extracted/cards/us/stronghold_1/slot_07.png
+us-1-8,minapi,1,1331964282,10,10,0,data/extracted/cards/us/stronghold_1/slot_08.png
+us-1-9,hKai007,1,1279066079,10,10,0,data/extracted/cards/us/stronghold_1/slot_09.png
+us-1-10,hKai007,2,1229276723,10,10,0,data/extracted/cards/us/stronghold_1/slot_10.png
+us-1-11,OAKS,1,1156510270,10,10,0,data/extracted/cards/us/stronghold_1/slot_11.png
+us-1-12,TheSaint07,1,1080512407,10,10,0,data/extracted/cards/us/stronghold_1/slot_12.png
+us-1-13,minapi,2,1048572161,10,10,0,data/extracted/cards/us/stronghold_1/slot_13.png
+us-1-14,Toni B,1,938247428,10,5,5,data/extracted/cards/us/stronghold_1/slot_14.png
+us-1-15,Snowie Arlo,2,933251976,10,10,0,data/extracted/cards/us/stronghold_1/slot_15.png
+us-1-16,NiX,1,893713410,10,10,0,data/extracted/cards/us/stronghold_1/slot_16.png
+us-1-17,Ludwig 23,1,886282551,10,0,10,data/extracted/cards/us/stronghold_1/slot_17.png
+us-1-18,TheSaint07,2,879422163,10,0,10,data/extracted/cards/us/stronghold_1/slot_18.png
+us-1-19,fader,1,865670492,10,5,5,data/extracted/cards/us/stronghold_1/slot_19.png
+us-1-20,OAKS,2,858769188,10,5,5,data/extracted/cards/us/stronghold_1/slot_20.png
+us-2-1,Slystallone,1,842492408,10,0,10,data/extracted/cards/us/stronghold_2/slot_01.png
+us-2-2,Spammo,1,808068696,10,0,10,data/extracted/cards/us/stronghold_2/slot_02.png
+us-2-3,SparkyElf Barbie,1,788126373,10,10,0,data/extracted/cards/us/stronghold_2/slot_03.png
+us-2-4,snowflake,1,769987370,10,10,0,data/extracted/cards/us/stronghold_2/slot_04.png
+us-2-5,Toni B,2,744380462,10,10,0,data/extracted/cards/us/stronghold_2/slot_05.png
+us-2-6,Christmas Tree,1,736870777,10,10,0,data/extracted/cards/us/stronghold_2/slot_06.png
+us-2-7,Ludwig 23,2,677249972,10,10,0,data/extracted/cards/us/stronghold_2/slot_07.png
+us-2-8,Jinx,1,675011246,10,10,0,data/extracted/cards/us/stronghold_2/slot_08.png
+us-2-9,Slystallone,2,662481374,10,10,0,data/extracted/cards/us/stronghold_2/slot_09.png
+us-2-10,Spammo,2,651647751,10,10,0,data/extracted/cards/us/stronghold_2/slot_10.png
+us-2-11,Furking,1,614909886,10,10,0,data/extracted/cards/us/stronghold_2/slot_11.png
+us-2-12,Shade,1,613053865,10,10,0,data/extracted/cards/us/stronghold_2/slot_12.png
+us-2-13,ImJustJace,2,606025628,10,10,0,data/extracted/cards/us/stronghold_2/slot_13.png
+us-2-14,MadaraSama,1,602756375,10,10,0,data/extracted/cards/us/stronghold_2/slot_14.png
+us-2-15,Stuffed Ferret,1,590402910,10,10,0,data/extracted/cards/us/stronghold_2/slot_15.png
+us-2-16,Nikara,1,575490118,10,10,0,data/extracted/cards/us/stronghold_2/slot_16.png
+us-2-17,DannyDenim,2,572816596,10,10,0,data/extracted/cards/us/stronghold_2/slot_17.png
+us-2-18,Spudolph,1,561225563,10,10,0,data/extracted/cards/us/stronghold_2/slot_18.png
+us-2-19,Titi,1,557412529,10,10,0,data/extracted/cards/us/stronghold_2/slot_19.png
+us-2-20,Sandrine,1,549161115,10,10,0,data/extracted/cards/us/stronghold_2/slot_20.png
+us-3-1,Red$nake,1,838140094,10,5,5,data/extracted/cards/us/stronghold_3/slot_01.png
+us-3-2,R J,1,809874133,10,0,10,data/extracted/cards/us/stronghold_3/slot_02.png
+us-3-3,NateIsHere,1,776641148,10,10,0,data/extracted/cards/us/stronghold_3/slot_03.png
+us-3-4,fader,2,750859562,10,10,0,data/extracted/cards/us/stronghold_3/slot_04.png
+us-3-5,ImJustJace,1,743205246,10,10,0,data/extracted/cards/us/stronghold_3/slot_05.png
+us-3-6,DannyDenim,1,731841577,10,10,0,data/extracted/cards/us/stronghold_3/slot_06.png
+us-3-7,NiX,2,699399333,10,10,0,data/extracted/cards/us/stronghold_3/slot_07.png
+us-3-8,R J,2,661903350,10,10,0,data/extracted/cards/us/stronghold_3/slot_08.png
+us-3-9,Red$nake,2,655072896,10,10,0,data/extracted/cards/us/stronghold_3/slot_09.png
+us-3-10,Sleighmo,1,629802321,10,10,0,data/extracted/cards/us/stronghold_3/slot_10.png
+us-3-11,Loki,1,625242424,10,10,0,data/extracted/cards/us/stronghold_3/slot_11.png
+us-3-12,SparkyElf Barbie,2,610823181,10,10,0,data/extracted/cards/us/stronghold_3/slot_12.png
+us-3-13,SnowieSisu,1,602634390,10,10,0,data/extracted/cards/us/stronghold_3/slot_13.png
+us-3-14,Artémis,1,598827726,10,10,0,data/extracted/cards/us/stronghold_3/slot_14.png
+us-3-15,NateIsHere,2,585145248,10,10,0,data/extracted/cards/us/stronghold_3/slot_15.png
+us-3-16,snowflake,2,574571620,10,10,0,data/extracted/cards/us/stronghold_3/slot_16.png
+us-3-17,Jessie,1,563363490,10,10,0,data/extracted/cards/us/stronghold_3/slot_17.png
+us-3-18,Christmas Tree,2,559789795,10,10,0,data/extracted/cards/us/stronghold_3/slot_18.png
+us-3-19,MoJoY to All,1,556150481,10,10,0,data/extracted/cards/us/stronghold_3/slot_19.png
+us-3-20,Roland,1,545411522,10,10,0,data/extracted/cards/us/stronghold_3/slot_20.png
+us-4-1,Hiroşima,1,542386068,10,10,0,data/extracted/cards/us/stronghold_4/slot_01.png
+us-4-2,VJ3010,1,539944922,10,10,0,data/extracted/cards/us/stronghold_4/slot_02.png
+us-4-3,Camaro,1,523123604,10,10,0,data/extracted/cards/us/stronghold_4/slot_03.png
+us-4-4,Sleighmo,2,519545530,10,10,0,data/extracted/cards/us/stronghold_4/slot_04.png
+us-4-5,Artémis,2,503454294,10,10,0,data/extracted/cards/us/stronghold_4/slot_05.png
+us-4-6,Spam farm,1,490914079,10,10,0,data/extracted/cards/us/stronghold_4/slot_06.png
+us-4-7,Matty D,1,476090801,10,10,0,data/extracted/cards/us/stronghold_4/slot_07.png
+us-4-8,Skar,2,472260065,10,10,0,data/extracted/cards/us/stronghold_4/slot_08.png
+us-4-9,TOTALIZATOR,1,463607945,10,10,0,data/extracted/cards/us/stronghold_4/slot_09.png
+us-4-10,AAA222,2,460247210,10,10,0,data/extracted/cards/us/stronghold_4/slot_10.png
+us-4-11,Furking,2,457489393,10,10,0,data/extracted/cards/us/stronghold_4/slot_11.png
+us-4-12,「By_Stopper」,1,452327274,10,10,0,data/extracted/cards/us/stronghold_4/slot_12.png
+us-4-13,MoJoY to All,2,440701579,10,10,0,data/extracted/cards/us/stronghold_4/slot_13.png
+us-4-14,Spudolph,2,436067924,10,10,0,data/extracted/cards/us/stronghold_4/slot_14.png
+us-4-15,raya,2,431830091,10,10,0,data/extracted/cards/us/stronghold_4/slot_15.png
+us-4-16,WaxOff,1,422024950,10,10,0,data/extracted/cards/us/stronghold_4/slot_16.png
+us-4-17,ElfAdelor,2,414912812,10,10,0,data/extracted/cards/us/stronghold_4/slot_17.png
+us-4-18,Rux,2,394764841,10,10,0,data/extracted/cards/us/stronghold_4/slot_18.png
+us-4-19,Kidney~Napping,2,393125720,10,10,0,data/extracted/cards/us/stronghold_4/slot_19.png
+us-4-20,「By_Stopper」,2,378457638,10,10,0,data/extracted/cards/us/stronghold_4/slot_20.png
+us-5-1,eagle,1,559782121,10,10,0,data/extracted/cards/us/stronghold_5/slot_01.png
+us-5-2,AAA222,1,543821895,10,10,0,data/extracted/cards/us/stronghold_5/slot_02.png
+us-5-3,Skar,1,539121984,10,10,0,data/extracted/cards/us/stronghold_5/slot_03.png
+us-5-4,Jinx,2,530217747,10,10,0,data/extracted/cards/us/stronghold_5/slot_04.png
+us-5-5,BringEzeHorizon,1,527938968,10,10,0,data/extracted/cards/us/stronghold_5/slot_05.png
+us-5-6,Damouz,1,524977223,10,10,0,data/extracted/cards/us/stronghold_5/slot_06.png
+us-5-7,TOTALIZATOR,2,521946438,10,10,0,data/extracted/cards/us/stronghold_5/slot_07.png
+us-5-8,Possibly Nix,1,506671987,10,10,0,data/extracted/cards/us/stronghold_5/slot_08.png
+us-5-9,MadaraSama,2,495842220,10,10,0,data/extracted/cards/us/stronghold_5/slot_09.png
+us-5-10,Roland,2,483201959,10,10,0,data/extracted/cards/us/stronghold_5/slot_10.png
+us-5-11,Loki,2,474383126,10,10,0,data/extracted/cards/us/stronghold_5/slot_11.png
+us-5-12,Kidney~Napping,1,465978157,10,10,0,data/extracted/cards/us/stronghold_5/slot_12.png
+us-5-13,Sandrine,2,460719378,10,10,0,data/extracted/cards/us/stronghold_5/slot_13.png
+us-5-14,Shade,2,458149434,10,10,0,data/extracted/cards/us/stronghold_5/slot_14.png
+us-5-15,ElfAdelor,1,452633609,10,10,0,data/extracted/cards/us/stronghold_5/slot_15.png
+us-5-16,eagle,2,450100839,10,10,0,data/extracted/cards/us/stronghold_5/slot_16.png
+us-5-17,MarshMilo,1,439272704,10,10,0,data/extracted/cards/us/stronghold_5/slot_17.png
+us-5-18,Allisonscap,2,434639832,10,10,0,data/extracted/cards/us/stronghold_5/slot_18.png
+us-5-19,VJ3010,2,428835391,10,10,0,data/extracted/cards/us/stronghold_5/slot_19.png
+us-5-20,Angela,1,418669665,10,10,0,data/extracted/cards/us/stronghold_5/slot_20.png
+us-6-1,raya,1,540643544,10,10,0,data/extracted/cards/us/stronghold_6/slot_01.png
+us-6-2,Allisonscap,1,536271035,10,10,0,data/extracted/cards/us/stronghold_6/slot_02.png
+us-6-3,Rux,1,522760819,10,10,0,data/extracted/cards/us/stronghold_6/slot_03.png
+us-6-4,Stuffed Ferret,2,508341411,10,10,0,data/extracted/cards/us/stronghold_6/slot_04.png
+us-6-5,Stinky,1,501332957,10,10,0,data/extracted/cards/us/stronghold_6/slot_05.png
+us-6-6,Roblotlizard,1,485151077,10,10,0,data/extracted/cards/us/stronghold_6/slot_06.png
+us-6-7,Panda Claus,1,475104291,10,10,0,data/extracted/cards/us/stronghold_6/slot_07.png
+us-6-8,TeenAngst Piggy,1,469057861,10,10,0,data/extracted/cards/us/stronghold_6/slot_08.png
+us-6-9,Camaro,2,462098808,10,10,0,data/extracted/cards/us/stronghold_6/slot_09.png
+us-6-10,Hiroşima,2,458923967,10,10,0,data/extracted/cards/us/stronghold_6/slot_10.png
+us-6-11,SnowieSisu,2,454575499,10,10,0,data/extracted/cards/us/stronghold_6/slot_11.png
+us-6-12,Nikara,2,450389851,10,10,0,data/extracted/cards/us/stronghold_6/slot_12.png
+us-6-13,Jessie,2,449150763,10,10,0,data/extracted/cards/us/stronghold_6/slot_13.png
+us-6-14,Titi,2,438384176,10,10,0,data/extracted/cards/us/stronghold_6/slot_14.png
+us-6-15,destroyergonow,1,434124668,10,10,0,data/extracted/cards/us/stronghold_6/slot_15.png
+us-6-16,Damouz,2,428551412,10,10,0,data/extracted/cards/us/stronghold_6/slot_16.png
+us-6-17,Stinky,2,415950215,10,10,0,data/extracted/cards/us/stronghold_6/slot_17.png
+us-6-18,Possibly Nix,2,413699925,10,10,0,data/extracted/cards/us/stronghold_6/slot_18.png
+us-6-19,BringEzeHorizon,2,397934297,10,10,0,data/extracted/cards/us/stronghold_6/slot_19.png
+us-6-20,Angela,2,394418679,10,10,0,data/extracted/cards/us/stronghold_6/slot_20.png

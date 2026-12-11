@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_2003.PNG",
+  "stronghold_header": "Stronghold 5 (Primitive)",
+  "total_text": "に 9 716.904.677",
+  "labels": [
+    {
+      "power_text": "460,719,378",
+      "power_y": 1016,
+      "text": "13 Sandrine's Squad 2",
+      "confidence": 90
+    },
+    {
+      "power_text": "458,149,434",
+      "power_y": 1334,
+      "text": "14 Shade's Squad 2",
+      "confidence": 92
+    },
+    {
+      "power_text": "452,633,609",
+      "power_y": 1652,
+      "text": "15 ElIfAdelor's Squad 1",
+      "confidence": 81
+    }
+  ]
+}

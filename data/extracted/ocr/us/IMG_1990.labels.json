@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1990.PNG",
+  "stronghold_header": "| Stronghold 3 (Advanced)",
+  "total_text": "と 13.118.699,537",
+  "labels": [
+    {
+      "power_text": "559,789,795",
+      "power_y": 1129,
+      "text": "18 Christmas Tree's Squad 2",
+      "confidence": 96
+    },
+    {
+      "power_text": "556,150,481",
+      "power_y": 1448,
+      "text": "19 MoJoY to All's Squad 1",
+      "confidence": 93
+    },
+    {
+      "power_text": "545,411,522",
+      "power_y": 1766,
+      "text": "20 Roland's Squad 1",
+      "confidence": 92
+    }
+  ]
+}

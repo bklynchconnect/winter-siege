@@ -1,0 +1,370 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1985.PNG",
+  "text": "120/208 1x42 €113118/699/537,\n\nJC)\n\nR3\nGel 3\nYYVYVYY 100%\n\n4 |fader's Squad 2 ove\n\n\"Mp RAL ALY &® 100%\n\n6 |DannyDenim's Squad!\n\nIg [his & 100%\n\n7 INiX's Souad 2 YY\n\niid)\n\nfAlliancell*abell\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 159,
+      "y": 761,
+      "width": 186,
+      "height": 47,
+      "confidence": 0,
+      "text": "120/208"
+    },
+    {
+      "level": 5,
+      "x": 370,
+      "y": 757,
+      "width": 135,
+      "height": 48,
+      "confidence": 65.400017,
+      "text": "1x42"
+    },
+    {
+      "level": 5,
+      "x": 722,
+      "y": 764,
+      "width": 349,
+      "height": 41,
+      "confidence": 0,
+      "text": "€113118/699/537,"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 962,
+      "width": 71,
+      "height": 28,
+      "confidence": 41.043396,
+      "text": "JC)"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1037,
+      "width": 32,
+      "height": 21,
+      "confidence": 91.897568,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 128,
+      "y": 1061,
+      "width": 51,
+      "height": 44,
+      "confidence": 45.664654,
+      "text": "Gel"
+    },
+    {
+      "level": 5,
+      "x": 200,
+      "y": 1099,
+      "width": 3,
+      "height": 1,
+      "confidence": 45.32497,
+      "text": "3"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1120,
+      "width": 263,
+      "height": 40,
+      "confidence": 0,
+      "text": "YYVYVYY"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1115,
+      "width": 162,
+      "height": 52,
+      "confidence": 13.246201,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 98,
+      "y": 940,
+      "width": 35,
+      "height": 39,
+      "confidence": 93.10009,
+      "text": "4"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 939,
+      "width": 200,
+      "height": 40,
+      "confidence": 60.144737,
+      "text": "|fader's"
+    },
+    {
+      "level": 5,
+      "x": 360,
+      "y": 941,
+      "width": 98,
+      "height": 38,
+      "confidence": 93.548187,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 439,
+      "y": 915,
+      "width": 22,
+      "height": 83,
+      "confidence": 93.548187,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 967,
+      "y": 933,
+      "width": 105,
+      "height": 48,
+      "confidence": 38.709595,
+      "text": "ove"
+    },
+    {
+      "level": 5,
+      "x": 137,
+      "y": 1439,
+      "width": 125,
+      "height": 70,
+      "confidence": 16.07354,
+      "text": "\"Mp"
+    },
+    {
+      "level": 5,
+      "x": 296,
+      "y": 1410,
+      "width": 112,
+      "height": 103,
+      "confidence": 29.161423,
+      "text": "RAL"
+    },
+    {
+      "level": 5,
+      "x": 433,
+      "y": 1438,
+      "width": 116,
+      "height": 40,
+      "confidence": 29.161423,
+      "text": "ALY"
+    },
+    {
+      "level": 5,
+      "x": 635,
+      "y": 1428,
+      "width": 44,
+      "height": 66,
+      "confidence": 32.447006,
+      "text": "&®"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 1442,
+      "width": 94,
+      "height": 26,
+      "confidence": 96.973808,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 99,
+      "y": 1577,
+      "width": 32,
+      "height": 39,
+      "confidence": 90.519424,
+      "text": "6"
+    },
+    {
+      "level": 5,
+      "x": 162,
+      "y": 1575,
+      "width": 331,
+      "height": 50,
+      "confidence": 0,
+      "text": "|DannyDenim's"
+    },
+    {
+      "level": 5,
+      "x": 486,
+      "y": 1578,
+      "width": 112,
+      "height": 48,
+      "confidence": 0,
+      "text": "Squad!"
+    },
+    {
+      "level": 5,
+      "x": 99,
+      "y": 1669,
+      "width": 138,
+      "height": 140,
+      "confidence": 42.079269,
+      "text": "Ig"
+    },
+    {
+      "level": 5,
+      "x": 218,
+      "y": 1682,
+      "width": 327,
+      "height": 139,
+      "confidence": 36.344139,
+      "text": "[his"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1751,
+      "width": 34,
+      "height": 52,
+      "confidence": 81.355385,
+      "text": "&"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 1761,
+      "width": 94,
+      "height": 25,
+      "confidence": 96.681099,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 102,
+      "y": 1895,
+      "width": 28,
+      "height": 30,
+      "confidence": 58.89856,
+      "text": "7"
+    },
+    {
+      "level": 5,
+      "x": 162,
+      "y": 1895,
+      "width": 99,
+      "height": 30,
+      "confidence": 13.5429,
+      "text": "INiX's"
+    },
+    {
+      "level": 5,
+      "x": 282,
+      "y": 1895,
+      "width": 141,
+      "height": 30,
+      "confidence": 53.34557,
+      "text": "Souad"
+    },
+    {
+      "level": 5,
+      "x": 402,
+      "y": 1875,
+      "width": 24,
+      "height": 69,
+      "confidence": 87.242668,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 967,
+      "y": 1887,
+      "width": 105,
+      "height": 38,
+      "confidence": 56.974266,
+      "text": "YY"
+    },
+    {
+      "level": 5,
+      "x": 132,
+      "y": 1974,
+      "width": 119,
+      "height": 107,
+      "confidence": 41.815033,
+      "text": "iid)"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 158,
+      "height": 21,
+      "confidence": 11.856697,
+      "text": "fAlliancell*abell"
+    }
+  ],
+  "power_text": "2\n\n750,859,562\n\n1\n\n743,205,246\n\n1\n\n731,841,577\n\n15\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 940,
+      "width": 131,
+      "height": 51,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1056,
+      "width": 302,
+      "height": 41,
+      "confidence": 0,
+      "text": "750,859,562"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1255,
+      "width": 236,
+      "height": 54,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1374,
+      "width": 302,
+      "height": 42,
+      "confidence": 0,
+      "text": "743,205,246"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1573,
+      "width": 271,
+      "height": 54,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1691,
+      "width": 292,
+      "height": 43,
+      "confidence": 0,
+      "text": "731,841,577"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1895,
+      "width": 96,
+      "height": 30,
+      "confidence": 0,
+      "text": "15"
+    }
+  ]
+}

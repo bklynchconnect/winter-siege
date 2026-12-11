@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_2006.PNG",
+  "stronghold_header": "Stronghold 6 (Primitive)",
+  "total_text": "+ 9,236,865,255",
+  "labels": [
+    {
+      "power_text": "540,643,544",
+      "power_y": 992,
+      "text": "1  raya'sSquad1",
+      "confidence": 61
+    },
+    {
+      "power_text": "536,271,035",
+      "power_y": 1321,
+      "text": "2 Allisonscap's Squad 1",
+      "confidence": 90
+    },
+    {
+      "power_text": "522,760,819",
+      "power_y": 1639,
+      "text": "3 Rux's Squad 1",
+      "confidence": 65
+    }
+  ]
+}

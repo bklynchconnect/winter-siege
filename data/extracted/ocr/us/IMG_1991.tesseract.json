@@ -1,0 +1,388 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1991.PNG",
+  "text": "i Stronghold 4 (Primitive)\nTroops\nt 1120/20 €1912131276/740\n\nOUimembems)\nRa\nIZ = (+) 542,386,068\n\nIAB vvvvve &oox\n\n2 |VJ3010's Squadl\n\n3 [Camaro's Squad 1\n\nR3) 2 ® 523,123,604\nyovee\n\n4 Sleighmo's Squad'2\n\n~~)\n\nals,\n\nBREWERS Alliance] l¥abel|\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 276,
+      "y": 471,
+      "width": 68,
+      "height": 48,
+      "confidence": 38.688828,
+      "text": "i"
+    },
+    {
+      "level": 5,
+      "x": 367,
+      "y": 475,
+      "width": 211,
+      "height": 46,
+      "confidence": 89.982269,
+      "text": "Stronghold"
+    },
+    {
+      "level": 5,
+      "x": 634,
+      "y": 475,
+      "width": 18,
+      "height": 46,
+      "confidence": 91.65712,
+      "text": "4"
+    },
+    {
+      "level": 5,
+      "x": 670,
+      "y": 472,
+      "width": 239,
+      "height": 52,
+      "confidence": 87.570572,
+      "text": "(Primitive)"
+    },
+    {
+      "level": 5,
+      "x": 256,
+      "y": 622,
+      "width": 133,
+      "height": 41,
+      "confidence": 96.684258,
+      "text": "Troops"
+    },
+    {
+      "level": 5,
+      "x": 116,
+      "y": 786,
+      "width": 3,
+      "height": 2,
+      "confidence": 0,
+      "text": "t"
+    },
+    {
+      "level": 5,
+      "x": 158,
+      "y": 756,
+      "width": 187,
+      "height": 73,
+      "confidence": 45.959759,
+      "text": "1120/20"
+    },
+    {
+      "level": 5,
+      "x": 730,
+      "y": 760,
+      "width": 340,
+      "height": 46,
+      "confidence": 2.233414,
+      "text": "€1912131276/740"
+    },
+    {
+      "level": 5,
+      "x": 56,
+      "y": 863,
+      "width": 1069,
+      "height": 92,
+      "confidence": 0,
+      "text": "OUimembems)"
+    },
+    {
+      "level": 5,
+      "x": 109,
+      "y": 949,
+      "width": 165,
+      "height": 46,
+      "confidence": 8.356773,
+      "text": "Ra"
+    },
+    {
+      "level": 5,
+      "x": 106,
+      "y": 1002,
+      "width": 23,
+      "height": 46,
+      "confidence": 55.016624,
+      "text": "IZ"
+    },
+    {
+      "level": 5,
+      "x": 223,
+      "y": 1007,
+      "width": 34,
+      "height": 9,
+      "confidence": 79.727165,
+      "text": "="
+    },
+    {
+      "level": 5,
+      "x": 285,
+      "y": 991,
+      "width": 36,
+      "height": 42,
+      "confidence": 46.838528,
+      "text": "(+)"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 993,
+      "width": 269,
+      "height": 40,
+      "confidence": 96.127762,
+      "text": "542,386,068"
+    },
+    {
+      "level": 5,
+      "x": 52,
+      "y": 1077,
+      "width": 143,
+      "height": 47,
+      "confidence": 22.086365,
+      "text": "IAB"
+    },
+    {
+      "level": 5,
+      "x": 287,
+      "y": 1057,
+      "width": 316,
+      "height": 39,
+      "confidence": 16.945389,
+      "text": "vvvvve"
+    },
+    {
+      "level": 5,
+      "x": 706,
+      "y": 1060,
+      "width": 96,
+      "height": 28,
+      "confidence": 57.134926,
+      "text": "&oox"
+    },
+    {
+      "level": 5,
+      "x": 100,
+      "y": 1206,
+      "width": 22,
+      "height": 40,
+      "confidence": 92.409912,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 146,
+      "y": 1184,
+      "width": 191,
+      "height": 76,
+      "confidence": 61.054455,
+      "text": "|VJ3010's"
+    },
+    {
+      "level": 5,
+      "x": 355,
+      "y": 1184,
+      "width": 137,
+      "height": 76,
+      "confidence": 49.802189,
+      "text": "Squadl"
+    },
+    {
+      "level": 5,
+      "x": 100,
+      "y": 1524,
+      "width": 32,
+      "height": 41,
+      "confidence": 92.488411,
+      "text": "3"
+    },
+    {
+      "level": 5,
+      "x": 148,
+      "y": 1518,
+      "width": 195,
+      "height": 63,
+      "confidence": 25.876953,
+      "text": "[Camaro's"
+    },
+    {
+      "level": 5,
+      "x": 363,
+      "y": 1518,
+      "width": 101,
+      "height": 63,
+      "confidence": 21.901863,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 480,
+      "y": 1526,
+      "width": 18,
+      "height": 37,
+      "confidence": 21.901863,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 99,
+      "y": 1613,
+      "width": 51,
+      "height": 34,
+      "confidence": 40.874443,
+      "text": "R3)"
+    },
+    {
+      "level": 5,
+      "x": 239,
+      "y": 1607,
+      "width": 25,
+      "height": 28,
+      "confidence": 33.468826,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 285,
+      "y": 1638,
+      "width": 36,
+      "height": 38,
+      "confidence": 0,
+      "text": "®"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1641,
+      "width": 252,
+      "height": 40,
+      "confidence": 96.813568,
+      "text": "523,123,604"
+    },
+    {
+      "level": 5,
+      "x": 287,
+      "y": 1704,
+      "width": 262,
+      "height": 39,
+      "confidence": 6.853798,
+      "text": "yovee"
+    },
+    {
+      "level": 5,
+      "x": 97,
+      "y": 1842,
+      "width": 26,
+      "height": 40,
+      "confidence": 92.983185,
+      "text": "4"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1818,
+      "width": 205,
+      "height": 88,
+      "confidence": 58.715366,
+      "text": "Sleighmo's"
+    },
+    {
+      "level": 5,
+      "x": 386,
+      "y": 1818,
+      "width": 146,
+      "height": 88,
+      "confidence": 55.999809,
+      "text": "Squad'2"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1974,
+      "width": 57,
+      "height": 11,
+      "confidence": 67.09874,
+      "text": "~~)"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1985,
+      "width": 74,
+      "height": 60,
+      "confidence": 56.504749,
+      "text": "als,"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2065,
+      "width": 125,
+      "height": 22,
+      "confidence": 14.220978,
+      "text": "BREWERS"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2051,
+      "width": 93,
+      "height": 35,
+      "confidence": 0,
+      "text": "Alliance]"
+    },
+    {
+      "level": 5,
+      "x": 1002,
+      "y": 2061,
+      "width": 58,
+      "height": 19,
+      "confidence": 0,
+      "text": "l¥abel|"
+    }
+  ],
+  "power_text": "542,386,068\n\n539,944,922\n\n51\n\n523,123,604\n\n52\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 336,
+      "y": 992,
+      "width": 302,
+      "height": 42,
+      "confidence": 0,
+      "text": "542,386,068"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1322,
+      "width": 301,
+      "height": 42,
+      "confidence": 0,
+      "text": "539,944,922"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1523,
+      "width": 171,
+      "height": 53,
+      "confidence": 0,
+      "text": "51"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1639,
+      "width": 301,
+      "height": 43,
+      "confidence": 0,
+      "text": "523,123,604"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1839,
+      "width": 205,
+      "height": 55,
+      "confidence": 0,
+      "text": "52"
+    }
+  ]
+}

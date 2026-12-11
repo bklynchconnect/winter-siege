@@ -1,0 +1,451 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1970.PNG",
+  "text": "Troops Rattle Record\n2 J 120/208 # x63 ©124'576/457/958\n\n1 [santa YetisSquadil kkk AAO\nEL ——— ER a a\nKER (91,953,314,409\nlovwvwy 100%\n\n2 [Santa Yeti's Squad|2\n\nTEE (91,757,735,642\nZF -lyvvee\n\n3 |Doge|McClane's{Squad|1\n\n= (1,721,290,973\nYOoVVY\n\n4 |iWanxys Squad|l\n\n~~)\n\nil\n\nRewards! JAlliancellfabel\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 256,
+      "y": 622,
+      "width": 133,
+      "height": 41,
+      "confidence": 96.11795,
+      "text": "Troops"
+    },
+    {
+      "level": 5,
+      "x": 727,
+      "y": 622,
+      "width": 106,
+      "height": 28,
+      "confidence": 86.02491,
+      "text": "Rattle"
+    },
+    {
+      "level": 5,
+      "x": 842,
+      "y": 622,
+      "width": 138,
+      "height": 40,
+      "confidence": 96.865196,
+      "text": "Record"
+    },
+    {
+      "level": 5,
+      "x": 112,
+      "y": 766,
+      "width": 16,
+      "height": 22,
+      "confidence": 42.491341,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 148,
+      "y": 752,
+      "width": 14,
+      "height": 80,
+      "confidence": 23.074715,
+      "text": "J"
+    },
+    {
+      "level": 5,
+      "x": 194,
+      "y": 752,
+      "width": 174,
+      "height": 80,
+      "confidence": 2.369507,
+      "text": "120/208"
+    },
+    {
+      "level": 5,
+      "x": 388,
+      "y": 752,
+      "width": 14,
+      "height": 80,
+      "confidence": 64.677399,
+      "text": "#"
+    },
+    {
+      "level": 5,
+      "x": 428,
+      "y": 752,
+      "width": 81,
+      "height": 80,
+      "confidence": 55.040932,
+      "text": "x63"
+    },
+    {
+      "level": 5,
+      "x": 687,
+      "y": 760,
+      "width": 383,
+      "height": 46,
+      "confidence": 12.740135,
+      "text": "©124'576/457/958"
+    },
+    {
+      "level": 5,
+      "x": 82,
+      "y": 864,
+      "width": 48,
+      "height": 66,
+      "confidence": 39.377293,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 167,
+      "y": 856,
+      "width": 171,
+      "height": 89,
+      "confidence": 29.578362,
+      "text": "[santa"
+    },
+    {
+      "level": 5,
+      "x": 359,
+      "y": 856,
+      "width": 257,
+      "height": 89,
+      "confidence": 62.174789,
+      "text": "YetisSquadil"
+    },
+    {
+      "level": 5,
+      "x": 749,
+      "y": 870,
+      "width": 205,
+      "height": 49,
+      "confidence": 18.562431,
+      "text": "kkk"
+    },
+    {
+      "level": 5,
+      "x": 975,
+      "y": 861,
+      "width": 149,
+      "height": 58,
+      "confidence": 43.432163,
+      "text": "AAO"
+    },
+    {
+      "level": 5,
+      "x": 56,
+      "y": 937,
+      "width": 1054,
+      "height": 18,
+      "confidence": 0,
+      "text": "EL"
+    },
+    {
+      "level": 5,
+      "x": 504,
+      "y": 931,
+      "width": 153,
+      "height": 28,
+      "confidence": 0,
+      "text": "———"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 931,
+      "width": 90,
+      "height": 28,
+      "confidence": 29.067848,
+      "text": "ER"
+    },
+    {
+      "level": 5,
+      "x": 838,
+      "y": 931,
+      "width": 75,
+      "height": 28,
+      "confidence": 29.067848,
+      "text": "a"
+    },
+    {
+      "level": 5,
+      "x": 1010,
+      "y": 931,
+      "width": 57,
+      "height": 28,
+      "confidence": 28.104584,
+      "text": "a"
+    },
+    {
+      "level": 5,
+      "x": 106,
+      "y": 970,
+      "width": 146,
+      "height": 142,
+      "confidence": 24.51844,
+      "text": "KER"
+    },
+    {
+      "level": 5,
+      "x": 285,
+      "y": 991,
+      "width": 339,
+      "height": 43,
+      "confidence": 29.508591,
+      "text": "(91,953,314,409"
+    },
+    {
+      "level": 5,
+      "x": 215,
+      "y": 1016,
+      "width": 388,
+      "height": 93,
+      "confidence": 0,
+      "text": "lovwvwy"
+    },
+    {
+      "level": 5,
+      "x": 706,
+      "y": 1060,
+      "width": 96,
+      "height": 28,
+      "confidence": 96.757645,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 100,
+      "y": 1206,
+      "width": 31,
+      "height": 40,
+      "confidence": 95.677467,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1207,
+      "width": 114,
+      "height": 38,
+      "confidence": 30.417412,
+      "text": "[Santa"
+    },
+    {
+      "level": 5,
+      "x": 288,
+      "y": 1184,
+      "width": 112,
+      "height": 77,
+      "confidence": 34.700775,
+      "text": "Yeti's"
+    },
+    {
+      "level": 5,
+      "x": 416,
+      "y": 1184,
+      "width": 146,
+      "height": 77,
+      "confidence": 35.250786,
+      "text": "Squad|2"
+    },
+    {
+      "level": 5,
+      "x": 108,
+      "y": 1302,
+      "width": 151,
+      "height": 68,
+      "confidence": 17.461891,
+      "text": "TEE"
+    },
+    {
+      "level": 5,
+      "x": 285,
+      "y": 1320,
+      "width": 332,
+      "height": 43,
+      "confidence": 32.896912,
+      "text": "(91,757,735,642"
+    },
+    {
+      "level": 5,
+      "x": 136,
+      "y": 1382,
+      "width": 124,
+      "height": 56,
+      "confidence": 12.734589,
+      "text": "ZF"
+    },
+    {
+      "level": 5,
+      "x": 287,
+      "y": 1387,
+      "width": 262,
+      "height": 38,
+      "confidence": 8.480263,
+      "text": "-lyvvee"
+    },
+    {
+      "level": 5,
+      "x": 100,
+      "y": 1524,
+      "width": 32,
+      "height": 41,
+      "confidence": 91.67382,
+      "text": "3"
+    },
+    {
+      "level": 5,
+      "x": 161,
+      "y": 1522,
+      "width": 462,
+      "height": 52,
+      "confidence": 16.429001,
+      "text": "|Doge|McClane's{Squad|1"
+    },
+    {
+      "level": 5,
+      "x": 109,
+      "y": 1621,
+      "width": 33,
+      "height": 21,
+      "confidence": 84.733383,
+      "text": "="
+    },
+    {
+      "level": 5,
+      "x": 285,
+      "y": 1638,
+      "width": 321,
+      "height": 43,
+      "confidence": 0,
+      "text": "(1,721,290,973"
+    },
+    {
+      "level": 5,
+      "x": 287,
+      "y": 1704,
+      "width": 262,
+      "height": 39,
+      "confidence": 0,
+      "text": "YOoVVY"
+    },
+    {
+      "level": 5,
+      "x": 97,
+      "y": 1842,
+      "width": 38,
+      "height": 40,
+      "confidence": 80.556221,
+      "text": "4"
+    },
+    {
+      "level": 5,
+      "x": 151,
+      "y": 1819,
+      "width": 187,
+      "height": 87,
+      "confidence": 0,
+      "text": "|iWanxys"
+    },
+    {
+      "level": 5,
+      "x": 354,
+      "y": 1819,
+      "width": 136,
+      "height": 87,
+      "confidence": 25.576424,
+      "text": "Squad|l"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1974,
+      "width": 57,
+      "height": 12,
+      "confidence": 64.086288,
+      "text": "~~)"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1984,
+      "width": 74,
+      "height": 61,
+      "confidence": 30.481171,
+      "text": "il"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2065,
+      "width": 125,
+      "height": 22,
+      "confidence": 36.308151,
+      "text": "Rewards!"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 158,
+      "height": 21,
+      "confidence": 46.037594,
+      "text": "JAlliancellfabel"
+    }
+  ],
+  "power_text": "1,953,314,409\n\n2\n\n1,757,735,642\n\n1\n\n1,721,290,973\n\n1\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 336,
+      "y": 992,
+      "width": 289,
+      "height": 43,
+      "confidence": 91.593735,
+      "text": "1,953,314,409"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1203,
+      "width": 235,
+      "height": 54,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1322,
+      "width": 282,
+      "height": 42,
+      "confidence": 90.58136,
+      "text": "1,757,735,642"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1521,
+      "width": 296,
+      "height": 55,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1640,
+      "width": 302,
+      "height": 42,
+      "confidence": 0,
+      "text": "1,721,290,973"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1841,
+      "width": 163,
+      "height": 53,
+      "confidence": 0,
+      "text": "1"
+    }
+  ]
+}

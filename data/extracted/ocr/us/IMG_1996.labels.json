@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1996.PNG",
+  "stronghold_header": "Stronghold 4 (Primitive)",
+  "total_text": "¢ 9,213.276,740",
+  "labels": [
+    {
+      "power_text": "422,024,950",
+      "power_y": 1037,
+      "text": "16 WaxOff's Squad 1",
+      "confidence": 91
+    },
+    {
+      "power_text": "414,912,812",
+      "power_y": 1354,
+      "text": "17 EIfAdelor's Squad 2",
+      "confidence": 93
+    },
+    {
+      "power_text": "394,764,841",
+      "power_y": 1673,
+      "text": "18 Rux's Squad 2",
+      "confidence": 94
+    }
+  ]
+}

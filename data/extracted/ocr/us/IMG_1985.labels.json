@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1985.PNG",
+  "stronghold_header": "| Stronghold 3 (Advanced)",
+  "total_text": "と 13.118.699,537",
+  "labels": [
+    {
+      "power_text": "750,859,562",
+      "power_y": 1056,
+      "text": "4 fader's Squad 2",
+      "confidence": 93
+    },
+    {
+      "power_text": "743,205,246",
+      "power_y": 1374,
+      "text": "5 ImJustJace's Squad 1",
+      "confidence": 87
+    },
+    {
+      "power_text": "731,841,577",
+      "power_y": 1691,
+      "text": "6 DannyDenim's Squad 1",
+      "confidence": 87
+    }
+  ]
+}

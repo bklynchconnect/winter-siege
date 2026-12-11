@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1979.PNG",
+  "stronghold_header": ", Stronghold 2 (Advanced)",
+  "total_text": "¢’ 13.199,571.014",
+  "labels": [
+    {
+      "power_text": "677,249,972",
+      "power_y": 994,
+      "text": "7 Ludwig 23's Squad 2",
+      "confidence": 91
+    },
+    {
+      "power_text": "675,011,246",
+      "power_y": 1313,
+      "text": "8 Jinx's Squad 1",
+      "confidence": 36
+    },
+    {
+      "power_text": "662,481,374",
+      "power_y": 1631,
+      "text": "9 Slystallone's Squad 2",
+      "confidence": 92
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1997.PNG",
+  "stronghold_header": "Stronghold 4 (Primitive)",
+  "total_text": "¢ 9,213.276,740",
+  "labels": [
+    {
+      "power_text": "394,764,841",
+      "power_y": 1129,
+      "text": "18 Rux's Squad 2",
+      "confidence": 93
+    },
+    {
+      "power_text": "393,125,720",
+      "power_y": 1448,
+      "text": "19 Kidney~Napping's Squad 2",
+      "confidence": 93
+    },
+    {
+      "power_text": "378,457,638",
+      "power_y": 1766,
+      "text": "20 '\"By_Stopper; 's Squad 2",
+      "confidence": 79
+    }
+  ]
+}

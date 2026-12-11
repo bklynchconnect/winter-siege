@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_2007.PNG",
+  "stronghold_header": "Stronghold 6 (Primitive)",
+  "total_text": "+ 9,236,865,255",
+  "labels": [
+    {
+      "power_text": "508,34141",
+      "power_y": 1052,
+      "text": "4 Stuffed Ferret's Squad 2",
+      "confidence": 96
+    },
+    {
+      "power_text": "501,332,957",
+      "power_y": 1371,
+      "text": "5 Stinky's Squad 1",
+      "confidence": 86
+    },
+    {
+      "power_text": "485,151,077",
+      "power_y": 1688,
+      "text": "6 Roblotlizard's Squad 1",
+      "confidence": 93
+    }
+  ]
+}

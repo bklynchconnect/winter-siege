@@ -1,0 +1,406 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1988.PNG",
+  "text": "=120/200 # 1x42 ©131118/699/537\n==\n\n13 |SnowieSisu's'Squad 1 Ee\n\nAN N YVoVVY & 100%\n\nArtémis=——'s Squad|l\n\nYVoVVY & 100%\n\n15 | NatelsHere's Squad 2\na\n\nR3 N\nlcs. &® 100%\n\n16  snowflake's Squad!2 SOS\n\nils\n\n[Rewards] fAlliancellfabel\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 159,
+      "y": 761,
+      "width": 186,
+      "height": 47,
+      "confidence": 0,
+      "text": "=120/200"
+    },
+    {
+      "level": 5,
+      "x": 384,
+      "y": 757,
+      "width": 16,
+      "height": 48,
+      "confidence": 79.399139,
+      "text": "#"
+    },
+    {
+      "level": 5,
+      "x": 427,
+      "y": 764,
+      "width": 78,
+      "height": 36,
+      "confidence": 57.707954,
+      "text": "1x42"
+    },
+    {
+      "level": 5,
+      "x": 722,
+      "y": 764,
+      "width": 349,
+      "height": 41,
+      "confidence": 4.838974,
+      "text": "©131118/699/537"
+    },
+    {
+      "level": 5,
+      "x": 114,
+      "y": 830,
+      "width": 199,
+      "height": 39,
+      "confidence": 45.768555,
+      "text": "=="
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 933,
+      "width": 45,
+      "height": 40,
+      "confidence": 88.509392,
+      "text": "13"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 932,
+      "width": 403,
+      "height": 51,
+      "confidence": 9.437294,
+      "text": "|SnowieSisu's'Squad"
+    },
+    {
+      "level": 5,
+      "x": 552,
+      "y": 916,
+      "width": 15,
+      "height": 82,
+      "confidence": 84.83873,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 967,
+      "y": 927,
+      "width": 105,
+      "height": 47,
+      "confidence": 0,
+      "text": "Ee"
+    },
+    {
+      "level": 5,
+      "x": 177,
+      "y": 1108,
+      "width": 44,
+      "height": 48,
+      "confidence": 53.390614,
+      "text": "AN"
+    },
+    {
+      "level": 5,
+      "x": 240,
+      "y": 1146,
+      "width": 28,
+      "height": 29,
+      "confidence": 78.212708,
+      "text": "N"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1104,
+      "width": 263,
+      "height": 53,
+      "confidence": 24.616096,
+      "text": "YVoVVY"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1108,
+      "width": 52,
+      "height": 52,
+      "confidence": 80.362495,
+      "text": "&"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 1117,
+      "width": 94,
+      "height": 26,
+      "confidence": 96.068321,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 155,
+      "y": 1246,
+      "width": 276,
+      "height": 64,
+      "confidence": 0,
+      "text": "Artémis=——'s"
+    },
+    {
+      "level": 5,
+      "x": 448,
+      "y": 1253,
+      "width": 135,
+      "height": 37,
+      "confidence": 42.247791,
+      "text": "Squad|l"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1422,
+      "width": 263,
+      "height": 53,
+      "confidence": 27.746468,
+      "text": "YVoVVY"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1426,
+      "width": 36,
+      "height": 52,
+      "confidence": 70.408478,
+      "text": "&"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 1436,
+      "width": 94,
+      "height": 25,
+      "confidence": 96.036263,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1570,
+      "width": 45,
+      "height": 39,
+      "confidence": 93.754967,
+      "text": "15"
+    },
+    {
+      "level": 5,
+      "x": 151,
+      "y": 1547,
+      "width": 7,
+      "height": 76,
+      "confidence": 29.415894,
+      "text": "|"
+    },
+    {
+      "level": 5,
+      "x": 168,
+      "y": 1570,
+      "width": 235,
+      "height": 29,
+      "confidence": 54.889267,
+      "text": "NatelsHere's"
+    },
+    {
+      "level": 5,
+      "x": 423,
+      "y": 1547,
+      "width": 102,
+      "height": 76,
+      "confidence": 90.036873,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 543,
+      "y": 1570,
+      "width": 22,
+      "height": 38,
+      "confidence": 90.036873,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 107,
+      "y": 1632,
+      "width": 72,
+      "height": 42,
+      "confidence": 3.620773,
+      "text": "a"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1666,
+      "width": 32,
+      "height": 21,
+      "confidence": 90.098045,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 246,
+      "y": 1664,
+      "width": 12,
+      "height": 10,
+      "confidence": 34.722488,
+      "text": "N"
+    },
+    {
+      "level": 5,
+      "x": 118,
+      "y": 1660,
+      "width": 430,
+      "height": 160,
+      "confidence": 5.236023,
+      "text": "lcs."
+    },
+    {
+      "level": 5,
+      "x": 635,
+      "y": 1737,
+      "width": 42,
+      "height": 63,
+      "confidence": 20.104935,
+      "text": "&®"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 1754,
+      "width": 94,
+      "height": 26,
+      "confidence": 96.571007,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1888,
+      "width": 48,
+      "height": 37,
+      "confidence": 48.404804,
+      "text": "16"
+    },
+    {
+      "level": 5,
+      "x": 151,
+      "y": 1876,
+      "width": 242,
+      "height": 59,
+      "confidence": 25.319733,
+      "text": " snowflake's"
+    },
+    {
+      "level": 5,
+      "x": 412,
+      "y": 1888,
+      "width": 145,
+      "height": 37,
+      "confidence": 48.289181,
+      "text": "Squad!2"
+    },
+    {
+      "level": 5,
+      "x": 967,
+      "y": 1880,
+      "width": 105,
+      "height": 45,
+      "confidence": 3.995575,
+      "text": "SOS"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1974,
+      "width": 74,
+      "height": 71,
+      "confidence": 33.016121,
+      "text": "ils"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2057,
+      "width": 128,
+      "height": 36,
+      "confidence": 33.109505,
+      "text": "[Rewards]"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 158,
+      "height": 21,
+      "confidence": 0,
+      "text": "fAlliancellfabel"
+    }
+  ],
+  "power_text": "1\n\n602,634,390\n\n251\n\n598,827,726\n\n2\n\n585,145,248\n\n2\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 930,
+      "width": 236,
+      "height": 54,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1049,
+      "width": 271,
+      "height": 41,
+      "confidence": 0,
+      "text": "602,634,390"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1248,
+      "width": 256,
+      "height": 54,
+      "confidence": 0,
+      "text": "251"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1366,
+      "width": 301,
+      "height": 43,
+      "confidence": 0,
+      "text": "598,827,726"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1566,
+      "width": 238,
+      "height": 55,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1684,
+      "width": 301,
+      "height": 43,
+      "confidence": 0,
+      "text": "585,145,248"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1885,
+      "width": 230,
+      "height": 40,
+      "confidence": 0,
+      "text": "2"
+    }
+  ]
+}

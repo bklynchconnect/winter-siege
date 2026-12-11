@@ -1,0 +1,505 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1971.PNG",
+  "text": "[120/208 # x63 &247576/457,958\n\nTae $Y YY YY vv\n\n4 |iWaxxy's'Squad/l Aka\n\nPd\n\nR4\n3 \\\n\n100%\ni EG &\n\n5 liWaxxy's Squad 2\nod\n\nRA md\n+ ke\n\n100%\n[a &\n\n6 |Doge/McClane's Squad 2\n\nWH YVVVVYY &100%\n\n7_Snowie Arlo's Sauad|l SIS 2S 2\n\nalt\n\n[Rewards] fAlllancellfabel\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 159,
+      "y": 761,
+      "width": 186,
+      "height": 47,
+      "confidence": 0,
+      "text": "[120/208"
+    },
+    {
+      "level": 5,
+      "x": 384,
+      "y": 753,
+      "width": 11,
+      "height": 64,
+      "confidence": 59.542927,
+      "text": "#"
+    },
+    {
+      "level": 5,
+      "x": 370,
+      "y": 757,
+      "width": 133,
+      "height": 48,
+      "confidence": 21.2407,
+      "text": "x63"
+    },
+    {
+      "level": 5,
+      "x": 687,
+      "y": 764,
+      "width": 383,
+      "height": 41,
+      "confidence": 0,
+      "text": "&247576/457,958"
+    },
+    {
+      "level": 5,
+      "x": 121,
+      "y": 830,
+      "width": 418,
+      "height": 21,
+      "confidence": 0,
+      "text": "Tae"
+    },
+    {
+      "level": 5,
+      "x": 282,
+      "y": 822,
+      "width": 42,
+      "height": 33,
+      "confidence": 28.701569,
+      "text": "$Y"
+    },
+    {
+      "level": 5,
+      "x": 353,
+      "y": 822,
+      "width": 28,
+      "height": 33,
+      "confidence": 35.681694,
+      "text": "YY"
+    },
+    {
+      "level": 5,
+      "x": 408,
+      "y": 822,
+      "width": 81,
+      "height": 33,
+      "confidence": 31.280365,
+      "text": "YY"
+    },
+    {
+      "level": 5,
+      "x": 513,
+      "y": 822,
+      "width": 31,
+      "height": 33,
+      "confidence": 0,
+      "text": "vv"
+    },
+    {
+      "level": 5,
+      "x": 98,
+      "y": 939,
+      "width": 35,
+      "height": 38,
+      "confidence": 91.209221,
+      "text": "4"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 937,
+      "width": 330,
+      "height": 51,
+      "confidence": 26.281647,
+      "text": "|iWaxxy's'Squad/l"
+    },
+    {
+      "level": 5,
+      "x": 912,
+      "y": 932,
+      "width": 160,
+      "height": 48,
+      "confidence": 41.216393,
+      "text": "Aka"
+    },
+    {
+      "level": 5,
+      "x": 112,
+      "y": 1009,
+      "width": 30,
+      "height": 14,
+      "confidence": 14.018951,
+      "text": "Pd"
+    },
+    {
+      "level": 5,
+      "x": 108,
+      "y": 1035,
+      "width": 36,
+      "height": 21,
+      "confidence": 86.356377,
+      "text": "R4"
+    },
+    {
+      "level": 5,
+      "x": 107,
+      "y": 1068,
+      "width": 13,
+      "height": 22,
+      "confidence": 76.082687,
+      "text": "3"
+    },
+    {
+      "level": 5,
+      "x": 301,
+      "y": 1094,
+      "width": 5,
+      "height": 1,
+      "confidence": 0,
+      "text": "\\"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 1122,
+      "width": 94,
+      "height": 26,
+      "confidence": 94.65831,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 102,
+      "y": 1025,
+      "width": 120,
+      "height": 151,
+      "confidence": 22.79406,
+      "text": "i"
+    },
+    {
+      "level": 5,
+      "x": 290,
+      "y": 1118,
+      "width": 259,
+      "height": 64,
+      "confidence": 13.867157,
+      "text": "EG"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1113,
+      "width": 50,
+      "height": 52,
+      "confidence": 77.0952,
+      "text": "&"
+    },
+    {
+      "level": 5,
+      "x": 101,
+      "y": 1257,
+      "width": 29,
+      "height": 39,
+      "confidence": 91.529396,
+      "text": "5"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1257,
+      "width": 178,
+      "height": 38,
+      "confidence": 43.307133,
+      "text": "liWaxxy's"
+    },
+    {
+      "level": 5,
+      "x": 355,
+      "y": 1257,
+      "width": 105,
+      "height": 50,
+      "confidence": 84.121307,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 476,
+      "y": 1257,
+      "width": 24,
+      "height": 38,
+      "confidence": 84.121307,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 112,
+      "y": 1327,
+      "width": 30,
+      "height": 13,
+      "confidence": 16.112137,
+      "text": "od"
+    },
+    {
+      "level": 5,
+      "x": 108,
+      "y": 1354,
+      "width": 36,
+      "height": 20,
+      "confidence": 55.515537,
+      "text": "RA"
+    },
+    {
+      "level": 5,
+      "x": 194,
+      "y": 1344,
+      "width": 9,
+      "height": 11,
+      "confidence": 48.347569,
+      "text": "md"
+    },
+    {
+      "level": 5,
+      "x": 107,
+      "y": 1387,
+      "width": 13,
+      "height": 22,
+      "confidence": 50.611439,
+      "text": "+"
+    },
+    {
+      "level": 5,
+      "x": 300,
+      "y": 1412,
+      "width": 7,
+      "height": 1,
+      "confidence": 23.106468,
+      "text": "ke"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 1441,
+      "width": 94,
+      "height": 25,
+      "confidence": 93.158592,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 102,
+      "y": 1352,
+      "width": 441,
+      "height": 149,
+      "confidence": 31.225883,
+      "text": "[a"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1431,
+      "width": 52,
+      "height": 52,
+      "confidence": 21.920952,
+      "text": "&"
+    },
+    {
+      "level": 5,
+      "x": 99,
+      "y": 1575,
+      "width": 22,
+      "height": 39,
+      "confidence": 86.745255,
+      "text": "6"
+    },
+    {
+      "level": 5,
+      "x": 147,
+      "y": 1573,
+      "width": 375,
+      "height": 52,
+      "confidence": 28.268005,
+      "text": "|Doge/McClane's"
+    },
+    {
+      "level": 5,
+      "x": 523,
+      "y": 1575,
+      "width": 110,
+      "height": 49,
+      "confidence": 39.58252,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 602,
+      "y": 1551,
+      "width": 33,
+      "height": 78,
+      "confidence": 39.58252,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1668,
+      "width": 151,
+      "height": 143,
+      "confidence": 38.646744,
+      "text": "WH"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1755,
+      "width": 263,
+      "height": 40,
+      "confidence": 0,
+      "text": "YVVVVYY"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1750,
+      "width": 162,
+      "height": 51,
+      "confidence": 23.009811,
+      "text": "&100%"
+    },
+    {
+      "level": 5,
+      "x": 102,
+      "y": 1892,
+      "width": 478,
+      "height": 33,
+      "confidence": 0,
+      "text": "7_Snowie"
+    },
+    {
+      "level": 5,
+      "x": 318,
+      "y": 1881,
+      "width": 104,
+      "height": 54,
+      "confidence": 14.041557,
+      "text": "Arlo's"
+    },
+    {
+      "level": 5,
+      "x": 444,
+      "y": 1892,
+      "width": 136,
+      "height": 33,
+      "confidence": 42.56115,
+      "text": "Sauad|l"
+    },
+    {
+      "level": 5,
+      "x": 912,
+      "y": 1885,
+      "width": 160,
+      "height": 40,
+      "confidence": 0,
+      "text": "SIS"
+    },
+    {
+      "level": 5,
+      "x": 1002,
+      "y": 1881,
+      "width": 32,
+      "height": 54,
+      "confidence": 35.231461,
+      "text": "2S"
+    },
+    {
+      "level": 5,
+      "x": 1052,
+      "y": 1881,
+      "width": 23,
+      "height": 54,
+      "confidence": 56.667862,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1974,
+      "width": 77,
+      "height": 98,
+      "confidence": 26.677887,
+      "text": "alt"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2057,
+      "width": 130,
+      "height": 40,
+      "confidence": 82.932968,
+      "text": "[Rewards]"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 158,
+      "height": 21,
+      "confidence": 11.997696,
+      "text": "fAlllancellfabel"
+    }
+  ],
+  "power_text": "1\n\n1,621,067,217\n\n2\n\n1,406,183,242\n\n2\n\n1,400,230,813\n\n1\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 938,
+      "width": 163,
+      "height": 51,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1054,
+      "width": 302,
+      "height": 42,
+      "confidence": 0,
+      "text": "1,621,067,217"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1256,
+      "width": 173,
+      "height": 51,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1372,
+      "width": 285,
+      "height": 42,
+      "confidence": 90.34314,
+      "text": "1,406,183,242"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1572,
+      "width": 306,
+      "height": 54,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1690,
+      "width": 284,
+      "height": 42,
+      "confidence": 92.382141,
+      "text": "1,400,230,813"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1890,
+      "width": 253,
+      "height": 35,
+      "confidence": 0,
+      "text": "1"
+    }
+  ]
+}

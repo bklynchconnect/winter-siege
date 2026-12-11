@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1962.PNG",
+  "stronghold_header": "Stronghold 5 (Primitive)",
+  "total_text": "15,406,452,036",
+  "labels": [
+    {
+      "power_text": "448,584,192",
+      "power_y": 1127,
+      "text": "18 [SUN] & D's Squad 1",
+      "confidence": 77
+    },
+    {
+      "power_text": "444,977,278",
+      "power_y": 1445,
+      "text": "19 [SUN] yoeutc3's Squad 2",
+      "confidence": 71
+    },
+    {
+      "power_text": "436,466,809",
+      "power_y": 1766,
+      "text": "20 [SUN] Mike's Squad 2",
+      "confidence": 92
+    }
+  ]
+}

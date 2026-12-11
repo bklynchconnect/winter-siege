@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1946.PNG",
+  "stronghold_header": "| Stronghold 3 (Advanced)",
+  "total_text": "+ 17,278,575,567",
+  "labels": [
+    {
+      "power_text": "536,893,603",
+      "power_y": 1028,
+      "text": "13 [SUN] 桜 ちゃ ん 's Squad 2",
+      "confidence": 90
+    },
+    {
+      "power_text": "509,917,855",
+      "power_y": 1344,
+      "text": "14 [SUN] / 743 2 SUN's Squad 1",
+      "confidence": 69
+    },
+    {
+      "power_text": "503,956,242",
+      "power_y": 1663,
+      "text": "15 [SUN] SAKUc3's Squad 2",
+      "confidence": 73
+    }
+  ]
+}

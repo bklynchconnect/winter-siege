@@ -1,0 +1,352 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_2002.PNG",
+  "text": "1% 120/200 # x21 §/9/716/9047677,\n\n10 |Roland's/Squadf2 *\nR3\n\n11 |Loki's/Squad 2\n\nRe\nR3\nSER vvvee @ 100%\n\n12 |Kidney-Napping's Squad|l\n\nR3\n\nYVVVY & 100%\n13 |Sandrine's'Squad|2 oy\n\niis Ne\n\n[Rewards]\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 159,
+      "y": 761,
+      "width": 52,
+      "height": 47,
+      "confidence": 0,
+      "text": "1%"
+    },
+    {
+      "level": 5,
+      "x": 220,
+      "y": 764,
+      "width": 125,
+      "height": 40,
+      "confidence": 27.24675,
+      "text": "120/200"
+    },
+    {
+      "level": 5,
+      "x": 380,
+      "y": 757,
+      "width": 22,
+      "height": 48,
+      "confidence": 66.510437,
+      "text": "#"
+    },
+    {
+      "level": 5,
+      "x": 427,
+      "y": 764,
+      "width": 63,
+      "height": 36,
+      "confidence": 68.544312,
+      "text": "x21"
+    },
+    {
+      "level": 5,
+      "x": 727,
+      "y": 764,
+      "width": 344,
+      "height": 41,
+      "confidence": 0,
+      "text": "§/9/716/9047677,"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 904,
+      "width": 47,
+      "height": 40,
+      "confidence": 92.355423,
+      "text": "10"
+    },
+    {
+      "level": 5,
+      "x": 162,
+      "y": 902,
+      "width": 328,
+      "height": 41,
+      "confidence": 13.064316,
+      "text": "|Roland's/Squadf2"
+    },
+    {
+      "level": 5,
+      "x": 1022,
+      "y": 897,
+      "width": 50,
+      "height": 48,
+      "confidence": 17.006874,
+      "text": "*"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1001,
+      "width": 32,
+      "height": 20,
+      "confidence": 89.194031,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 99,
+      "y": 1223,
+      "width": 34,
+      "height": 38,
+      "confidence": 87.448227,
+      "text": "11"
+    },
+    {
+      "level": 5,
+      "x": 162,
+      "y": 1221,
+      "width": 278,
+      "height": 51,
+      "confidence": 0,
+      "text": "|Loki's/Squad"
+    },
+    {
+      "level": 5,
+      "x": 413,
+      "y": 1200,
+      "width": 27,
+      "height": 78,
+      "confidence": 83.861366,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 144,
+      "y": 1295,
+      "width": 26,
+      "height": 22,
+      "confidence": 37.491623,
+      "text": "Re"
+    },
+    {
+      "level": 5,
+      "x": 109,
+      "y": 1319,
+      "width": 33,
+      "height": 21,
+      "confidence": 91.252274,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 104,
+      "y": 1365,
+      "width": 161,
+      "height": 107,
+      "confidence": 6.63369,
+      "text": "SER"
+    },
+    {
+      "level": 5,
+      "x": 300,
+      "y": 1402,
+      "width": 249,
+      "height": 40,
+      "confidence": 9.665421,
+      "text": "vvvee"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1397,
+      "width": 32,
+      "height": 52,
+      "confidence": 70.581261,
+      "text": "@"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 1406,
+      "width": 94,
+      "height": 25,
+      "confidence": 96.270592,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 94,
+      "y": 1540,
+      "width": 44,
+      "height": 39,
+      "confidence": 93.218246,
+      "text": "12"
+    },
+    {
+      "level": 5,
+      "x": 154,
+      "y": 1517,
+      "width": 347,
+      "height": 77,
+      "confidence": 16.135269,
+      "text": "|Kidney-Napping's"
+    },
+    {
+      "level": 5,
+      "x": 519,
+      "y": 1517,
+      "width": 138,
+      "height": 77,
+      "confidence": 15.312317,
+      "text": "Squad|l"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1637,
+      "width": 32,
+      "height": 20,
+      "confidence": 88.104218,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1720,
+      "width": 263,
+      "height": 40,
+      "confidence": 0,
+      "text": "YVVVY"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1715,
+      "width": 36,
+      "height": 52,
+      "confidence": 78.014862,
+      "text": "&"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 1724,
+      "width": 94,
+      "height": 26,
+      "confidence": 96.134941,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1858,
+      "width": 45,
+      "height": 40,
+      "confidence": 93.141968,
+      "text": "13"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1857,
+      "width": 367,
+      "height": 51,
+      "confidence": 0,
+      "text": "|Sandrine's'Squad|2"
+    },
+    {
+      "level": 5,
+      "x": 1022,
+      "y": 1852,
+      "width": 50,
+      "height": 47,
+      "confidence": 2.254272,
+      "text": "oy"
+    },
+    {
+      "level": 5,
+      "x": 148,
+      "y": 1970,
+      "width": 83,
+      "height": 110,
+      "confidence": 57.450451,
+      "text": "iis"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 1976,
+      "width": 158,
+      "height": 104,
+      "confidence": 56.701199,
+      "text": "Ne"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2061,
+      "width": 126,
+      "height": 26,
+      "confidence": 82.932968,
+      "text": "[Rewards]"
+    }
+  ],
+  "power_text": "2\n\n483,201,959\n\n2\n\n474,383,126\n\n2\n\n465,978,157\n\n82\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 903,
+      "width": 163,
+      "height": 52,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1019,
+      "width": 303,
+      "height": 42,
+      "confidence": 0,
+      "text": "483,201,959"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1221,
+      "width": 113,
+      "height": 52,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1337,
+      "width": 303,
+      "height": 42,
+      "confidence": 0,
+      "text": "474,383,126"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1537,
+      "width": 310,
+      "height": 54,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1654,
+      "width": 303,
+      "height": 43,
+      "confidence": 0,
+      "text": "465,978,157"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1855,
+      "width": 200,
+      "height": 54,
+      "confidence": 0,
+      "text": "82"
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1995.PNG",
+  "text": "120/208 # x21 £/9/213/276740\n\n13 |MoJoY.to/All's|Squad/2 +\n\n14 |Spudolph's/Squad|2\n\nR3\n4\n= yeveve\n\n> sts 2\n\n16 | WaxOff's Squad 1\n\nils\n\nRewarcs Alliance]lfabel\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 159,
+      "y": 761,
+      "width": 186,
+      "height": 47,
+      "confidence": 34.152252,
+      "text": "120/208"
+    },
+    {
+      "level": 5,
+      "x": 380,
+      "y": 752,
+      "width": 15,
+      "height": 60,
+      "confidence": 64.596191,
+      "text": "#"
+    },
+    {
+      "level": 5,
+      "x": 370,
+      "y": 757,
+      "width": 120,
+      "height": 48,
+      "confidence": 70.429001,
+      "text": "x21"
+    },
+    {
+      "level": 5,
+      "x": 732,
+      "y": 764,
+      "width": 338,
+      "height": 41,
+      "confidence": 0,
+      "text": "£/9/213/276740"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 932,
+      "width": 45,
+      "height": 39,
+      "confidence": 93.29174,
+      "text": "13"
+    },
+    {
+      "level": 5,
+      "x": 162,
+      "y": 930,
+      "width": 438,
+      "height": 51,
+      "confidence": 9.311264,
+      "text": "|MoJoY.to/All's|Squad/2"
+    },
+    {
+      "level": 5,
+      "x": 1022,
+      "y": 925,
+      "width": 50,
+      "height": 48,
+      "confidence": 58.42062,
+      "text": "+"
+    },
+    {
+      "level": 5,
+      "x": 90,
+      "y": 1250,
+      "width": 50,
+      "height": 39,
+      "confidence": 84.646935,
+      "text": "14"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1248,
+      "width": 372,
+      "height": 52,
+      "confidence": 0,
+      "text": "|Spudolph's/Squad|2"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1347,
+      "width": 32,
+      "height": 20,
+      "confidence": 88.056717,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 119,
+      "y": 1420,
+      "width": 14,
+      "height": 21,
+      "confidence": 48.597939,
+      "text": "4"
+    },
+    {
+      "level": 5,
+      "x": 119,
+      "y": 1347,
+      "width": 131,
+      "height": 137,
+      "confidence": 80.534874,
+      "text": "="
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1423,
+      "width": 263,
+      "height": 75,
+      "confidence": 3.289268,
+      "text": "yeveve"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1568,
+      "width": 47,
+      "height": 79,
+      "confidence": 45.236244,
+      "text": ">"
+    },
+    {
+      "level": 5,
+      "x": 153,
+      "y": 1567,
+      "width": 250,
+      "height": 92,
+      "confidence": 20.925049,
+      "text": "sts"
+    },
+    {
+      "level": 5,
+      "x": 412,
+      "y": 1568,
+      "width": 28,
+      "height": 39,
+      "confidence": 96.767113,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1886,
+      "width": 48,
+      "height": 39,
+      "confidence": 96.018341,
+      "text": "16"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1880,
+      "width": 14,
+      "height": 55,
+      "confidence": 41.348114,
+      "text": "|"
+    },
+    {
+      "level": 5,
+      "x": 179,
+      "y": 1880,
+      "width": 166,
+      "height": 55,
+      "confidence": 41.348114,
+      "text": "WaxOff's"
+    },
+    {
+      "level": 5,
+      "x": 363,
+      "y": 1880,
+      "width": 101,
+      "height": 55,
+      "confidence": 9.554901,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 480,
+      "y": 1888,
+      "width": 18,
+      "height": 37,
+      "confidence": 9.554901,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1974,
+      "width": 74,
+      "height": 71,
+      "confidence": 33.016121,
+      "text": "ils"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2057,
+      "width": 126,
+      "height": 54,
+      "confidence": 64.745407,
+      "text": "Rewarcs"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 158,
+      "height": 21,
+      "confidence": 43.013515,
+      "text": "Alliance]lfabel"
+    }
+  ],
+  "power_text": "2\n\n440,701,579\n\n52\n\n436,067,924\n\n2\n\n431,830,091\n\n1\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 928,
+      "width": 273,
+      "height": 54,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1046,
+      "width": 303,
+      "height": 43,
+      "confidence": 0,
+      "text": "440,701,579"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1247,
+      "width": 205,
+      "height": 54,
+      "confidence": 0,
+      "text": "52"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1365,
+      "width": 303,
+      "height": 42,
+      "confidence": 0,
+      "text": "436,067,924"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1568,
+      "width": 113,
+      "height": 51,
+      "confidence": 0,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1683,
+      "width": 303,
+      "height": 42,
+      "confidence": 0,
+      "text": "431,830,091"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1885,
+      "width": 171,
+      "height": 40,
+      "confidence": 0,
+      "text": "1"
+    }
+  ]
+}

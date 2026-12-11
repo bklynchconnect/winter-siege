@@ -1,0 +1,343 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1983.PNG",
+  "text": "120/208 # a2 ©113/199!571014\n\n2) YYVYVYY @ 100%\n\n18 |Spudolph's Squad|l\n\nR3\n% YYVYVYY 100%\n\n19 'Titi'sSquadil\n\nR3\n\nYYVYVYY &100%\n\n20 |Sandrines|Squad|1\n\nBp h\nao YYVYVYY 100%\n\nLS\n\nils\n\nRewards)\n\nAlliance]lfabell\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 159,
+      "y": 761,
+      "width": 186,
+      "height": 47,
+      "confidence": 0,
+      "text": "120/208"
+    },
+    {
+      "level": 5,
+      "x": 381,
+      "y": 757,
+      "width": 15,
+      "height": 48,
+      "confidence": 0,
+      "text": "#"
+    },
+    {
+      "level": 5,
+      "x": 427,
+      "y": 764,
+      "width": 78,
+      "height": 36,
+      "confidence": 0,
+      "text": "a2"
+    },
+    {
+      "level": 5,
+      "x": 732,
+      "y": 764,
+      "width": 339,
+      "height": 41,
+      "confidence": 12.478783,
+      "text": "©113/199!571014"
+    },
+    {
+      "level": 5,
+      "x": 107,
+      "y": 830,
+      "width": 160,
+      "height": 108,
+      "confidence": 11.508347,
+      "text": "2)"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 876,
+      "width": 263,
+      "height": 40,
+      "confidence": 0,
+      "text": "YYVYVYY"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 871,
+      "width": 52,
+      "height": 51,
+      "confidence": 54.642239,
+      "text": "@"
+    },
+    {
+      "level": 5,
+      "x": 707,
+      "y": 880,
+      "width": 94,
+      "height": 26,
+      "confidence": 76.00058,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1014,
+      "width": 47,
+      "height": 40,
+      "confidence": 91.87352,
+      "text": "18"
+    },
+    {
+      "level": 5,
+      "x": 149,
+      "y": 1007,
+      "width": 219,
+      "height": 67,
+      "confidence": 0,
+      "text": "|Spudolph's"
+    },
+    {
+      "level": 5,
+      "x": 383,
+      "y": 1007,
+      "width": 139,
+      "height": 67,
+      "confidence": 48.635139,
+      "text": "Squad|l"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1111,
+      "width": 32,
+      "height": 20,
+      "confidence": 89.408844,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 119,
+      "y": 1111,
+      "width": 133,
+      "height": 138,
+      "confidence": 0,
+      "text": "%"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1194,
+      "width": 263,
+      "height": 40,
+      "confidence": 4.05648,
+      "text": "YYVYVYY"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1189,
+      "width": 162,
+      "height": 52,
+      "confidence": 0,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1332,
+      "width": 48,
+      "height": 40,
+      "confidence": 92.339912,
+      "text": "19"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1331,
+      "width": 248,
+      "height": 51,
+      "confidence": 0,
+      "text": "'Titi'sSquadil"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1429,
+      "width": 32,
+      "height": 21,
+      "confidence": 92.191605,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1512,
+      "width": 263,
+      "height": 40,
+      "confidence": 1.708359,
+      "text": "YYVYVYY"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1507,
+      "width": 162,
+      "height": 52,
+      "confidence": 57.935493,
+      "text": "&100%"
+    },
+    {
+      "level": 5,
+      "x": 87,
+      "y": 1650,
+      "width": 57,
+      "height": 40,
+      "confidence": 91.311607,
+      "text": "20"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1649,
+      "width": 357,
+      "height": 51,
+      "confidence": 0,
+      "text": "|Sandrines|Squad|1"
+    },
+    {
+      "level": 5,
+      "x": 126,
+      "y": 1781,
+      "width": 51,
+      "height": 27,
+      "confidence": 28.804413,
+      "text": "Bp"
+    },
+    {
+      "level": 5,
+      "x": 208,
+      "y": 1786,
+      "width": 19,
+      "height": 29,
+      "confidence": 46.632481,
+      "text": "h"
+    },
+    {
+      "level": 5,
+      "x": 126,
+      "y": 1796,
+      "width": 124,
+      "height": 94,
+      "confidence": 34.533203,
+      "text": "ao"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1830,
+      "width": 263,
+      "height": 40,
+      "confidence": 0,
+      "text": "YYVYVYY"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1825,
+      "width": 162,
+      "height": 52,
+      "confidence": 0,
+      "text": "100%"
+    },
+    {
+      "level": 5,
+      "x": 109,
+      "y": 1877,
+      "width": 122,
+      "height": 23,
+      "confidence": 37.552677,
+      "text": "LS"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1974,
+      "width": 74,
+      "height": 71,
+      "confidence": 33.016121,
+      "text": "ils"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2061,
+      "width": 126,
+      "height": 26,
+      "confidence": 48.969475,
+      "text": "Rewards)"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 159,
+      "height": 21,
+      "confidence": 0,
+      "text": "Alliance]lfabell"
+    }
+  ],
+  "power_text": "51\n\n561,225,563\n\n21\n\n557,412,529\n\n1\n\n549,161,115\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1011,
+      "width": 194,
+      "height": 54,
+      "confidence": 0,
+      "text": "51"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1129,
+      "width": 301,
+      "height": 43,
+      "confidence": 0,
+      "text": "561,225,563"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1332,
+      "width": 81,
+      "height": 41,
+      "confidence": 0,
+      "text": "21"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1448,
+      "width": 301,
+      "height": 42,
+      "confidence": 0,
+      "text": "557,412,529"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1647,
+      "width": 189,
+      "height": 55,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 337,
+      "y": 1766,
+      "width": 279,
+      "height": 42,
+      "confidence": 0,
+      "text": "549,161,115"
+    }
+  ]
+}

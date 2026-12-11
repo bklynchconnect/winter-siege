@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1957.PNG",
+  "stronghold_header": "Stronghold 5 (Primitive)",
+  "total_text": "15,406,452,036",
+  "labels": [
+    {
+      "power_text": "978,970,907",
+      "power_y": 1040,
+      "text": "4 [SUN] 冷凍 都市 's Squad 1",
+      "confidence": 87
+    },
+    {
+      "power_text": "954,816,739",
+      "power_y": 1360,
+      "text": "5 [SUN] Umic3's Squad 1",
+      "confidence": 60
+    },
+    {
+      "power_text": "849,216,645",
+      "power_y": 1676,
+      "text": "6 [SUN] 冷凍 都市 's Squad 2",
+      "confidence": 87
+    }
+  ]
+}

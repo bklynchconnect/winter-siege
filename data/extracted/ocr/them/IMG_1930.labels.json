@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1930.PNG",
+  "stronghold_header": "Stronghold 1 (Empowered)",
+  "total_text": "- 19,354,796,741",
+  "labels": [
+    {
+      "power_text": "1,138,848,743",
+      "power_y": 996,
+      "text": "7. [SUN] kb 7 > —¢3's Squad 2",
+      "confidence": 55
+    },
+    {
+      "power_text": "1,073,244,402",
+      "power_y": 1314,
+      "text": "8 [SUN] HIROTOBASKET's Squad 1",
+      "confidence": 87
+    },
+    {
+      "power_text": "1,000,081,553",
+      "power_y": 1632,
+      "text": "9 [SUN] ヒ ク シ ーco3's Squad 1",
+      "confidence": 82
+    }
+  ]
+}

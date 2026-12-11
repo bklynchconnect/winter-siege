@@ -1,0 +1,370 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1975.PNG",
+  "text": "120/208 # x63\n16 |NiX's Squad|l\nR4\nid YoVVYY\n\n17 | Ludwig|23's|Squad 1\n\nne\n\n[ -\n\\\n\n18 | TheSaint07's Squad|2\n\nR3\n£20\nhs YVoVYVYVY\n\n19 [fader;s|Squad 1\n\nils\n\n[Rewards]\n\nLILILY\n\nEh\n\nfAlliancellfabell\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 159,
+      "y": 761,
+      "width": 186,
+      "height": 47,
+      "confidence": 0.137314,
+      "text": "120/208"
+    },
+    {
+      "level": 5,
+      "x": 379,
+      "y": 750,
+      "width": 13,
+      "height": 71,
+      "confidence": 44.657936,
+      "text": "#"
+    },
+    {
+      "level": 5,
+      "x": 370,
+      "y": 757,
+      "width": 133,
+      "height": 48,
+      "confidence": 65.784973,
+      "text": "x63"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 893,
+      "width": 48,
+      "height": 40,
+      "confidence": 93.265541,
+      "text": "16"
+    },
+    {
+      "level": 5,
+      "x": 148,
+      "y": 880,
+      "width": 113,
+      "height": 72,
+      "confidence": 63.115349,
+      "text": "|NiX's"
+    },
+    {
+      "level": 5,
+      "x": 280,
+      "y": 880,
+      "width": 132,
+      "height": 72,
+      "confidence": 45.560211,
+      "text": "Squad|l"
+    },
+    {
+      "level": 5,
+      "x": 108,
+      "y": 990,
+      "width": 36,
+      "height": 20,
+      "confidence": 90.113861,
+      "text": "R4"
+    },
+    {
+      "level": 5,
+      "x": 115,
+      "y": 986,
+      "width": 142,
+      "height": 147,
+      "confidence": 27.046021,
+      "text": "id"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1060,
+      "width": 263,
+      "height": 73,
+      "confidence": 0,
+      "text": "YoVVYY"
+    },
+    {
+      "level": 5,
+      "x": 94,
+      "y": 1212,
+      "width": 43,
+      "height": 39,
+      "confidence": 95.264404,
+      "text": "17"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1203,
+      "width": 11,
+      "height": 62,
+      "confidence": 58.775742,
+      "text": "|"
+    },
+    {
+      "level": 5,
+      "x": 162,
+      "y": 1210,
+      "width": 391,
+      "height": 51,
+      "confidence": 32.921356,
+      "text": "Ludwig|23's|Squad"
+    },
+    {
+      "level": 5,
+      "x": 529,
+      "y": 1203,
+      "width": 27,
+      "height": 62,
+      "confidence": 74.559509,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 218,
+      "y": 1280,
+      "width": 35,
+      "height": 16,
+      "confidence": 53.088764,
+      "text": "ne"
+    },
+    {
+      "level": 5,
+      "x": 242,
+      "y": 1357,
+      "width": 1,
+      "height": 9,
+      "confidence": 40.600037,
+      "text": "["
+    },
+    {
+      "level": 5,
+      "x": 302,
+      "y": 1367,
+      "width": 3,
+      "height": 1,
+      "confidence": 8.550499,
+      "text": "-"
+    },
+    {
+      "level": 5,
+      "x": 223,
+      "y": 1434,
+      "width": 6,
+      "height": 8,
+      "confidence": 51.587395,
+      "text": "\\"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1530,
+      "width": 47,
+      "height": 39,
+      "confidence": 96.885727,
+      "text": "18"
+    },
+    {
+      "level": 5,
+      "x": 147,
+      "y": 1520,
+      "width": 17,
+      "height": 65,
+      "confidence": 63.804214,
+      "text": "|"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1536,
+      "width": 253,
+      "height": 33,
+      "confidence": 63.804214,
+      "text": "TheSaint07's"
+    },
+    {
+      "level": 5,
+      "x": 434,
+      "y": 1530,
+      "width": 144,
+      "height": 48,
+      "confidence": 16.322823,
+      "text": "Squad|2"
+    },
+    {
+      "level": 5,
+      "x": 110,
+      "y": 1627,
+      "width": 32,
+      "height": 20,
+      "confidence": 88.719017,
+      "text": "R3"
+    },
+    {
+      "level": 5,
+      "x": 132,
+      "y": 1656,
+      "width": 57,
+      "height": 19,
+      "confidence": 10.193161,
+      "text": "£20"
+    },
+    {
+      "level": 5,
+      "x": 161,
+      "y": 1659,
+      "width": 44,
+      "height": 105,
+      "confidence": 19.918594,
+      "text": "hs"
+    },
+    {
+      "level": 5,
+      "x": 286,
+      "y": 1705,
+      "width": 263,
+      "height": 62,
+      "confidence": 0,
+      "text": "YVoVYVYVY"
+    },
+    {
+      "level": 5,
+      "x": 92,
+      "y": 1848,
+      "width": 48,
+      "height": 39,
+      "confidence": 93.262268,
+      "text": "19"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1846,
+      "width": 262,
+      "height": 51,
+      "confidence": 0,
+      "text": "[fader;s|Squad"
+    },
+    {
+      "level": 5,
+      "x": 430,
+      "y": 1850,
+      "width": 18,
+      "height": 37,
+      "confidence": 4.124435,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 152,
+      "y": 1974,
+      "width": 74,
+      "height": 71,
+      "confidence": 33.016121,
+      "text": "ils"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2061,
+      "width": 126,
+      "height": 26,
+      "confidence": 85.317833,
+      "text": "[Rewards]"
+    },
+    {
+      "level": 5,
+      "x": 912,
+      "y": 887,
+      "width": 160,
+      "height": 47,
+      "confidence": 0,
+      "text": "LILILY"
+    },
+    {
+      "level": 5,
+      "x": 912,
+      "y": 1840,
+      "width": 160,
+      "height": 49,
+      "confidence": 0.676727,
+      "text": "Eh"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2059,
+      "width": 158,
+      "height": 21,
+      "confidence": 10.078217,
+      "text": "fAlliancellfabell"
+    }
+  ],
+  "power_text": "1\n\n893,713,410\n\n2351\n\n886,282,551\n\n0752\n\n879,422,163\n\n1\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 893,
+      "width": 86,
+      "height": 41,
+      "confidence": 0,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1008,
+      "width": 302,
+      "height": 43,
+      "confidence": 0,
+      "text": "893,713,410"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1208,
+      "width": 226,
+      "height": 54,
+      "confidence": 0,
+      "text": "2351"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1326,
+      "width": 302,
+      "height": 43,
+      "confidence": 0,
+      "text": "886,282,551"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1527,
+      "width": 251,
+      "height": 54,
+      "confidence": 0,
+      "text": "0752"
+    },
+    {
+      "level": 5,
+      "x": 336,
+      "y": 1644,
+      "width": 302,
+      "height": 43,
+      "confidence": 0,
+      "text": "879,422,163"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1848,
+      "width": 121,
+      "height": 51,
+      "confidence": 0,
+      "text": "1"
+    }
+  ]
+}

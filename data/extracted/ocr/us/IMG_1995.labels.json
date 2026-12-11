@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1995.PNG",
+  "stronghold_header": "Stronghold 4 (Primitive)",
+  "total_text": "¢ 9,213.276,740",
+  "labels": [
+    {
+      "power_text": "440,701,579",
+      "power_y": 1046,
+      "text": "13 MoJoY to All's Squad 2",
+      "confidence": 93
+    },
+    {
+      "power_text": "436,067,924",
+      "power_y": 1365,
+      "text": "14 Spudolph's Squad 2",
+      "confidence": 84
+    },
+    {
+      "power_text": "431,830,091",
+      "power_y": 1683,
+      "text": "15 raya's Squad 2",
+      "confidence": 93
+    }
+  ]
+}

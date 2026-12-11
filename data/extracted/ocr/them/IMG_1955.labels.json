@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1955.PNG",
+  "stronghold_header": "Stronghold 4 (Primitive)",
+  "total_text": "© 12.331,.894,106",
+  "labels": [
+    {
+      "power_text": "410,809,868",
+      "power_y": 1128,
+      "text": "18 [SUN] PINK2's Squad 2",
+      "confidence": 88
+    },
+    {
+      "power_text": "408,099,117",
+      "power_y": 1445,
+      "text": "19 [SUN] 解凍 都市 's Squad 2",
+      "confidence": 88
+    },
+    {
+      "power_text": "407,975,395",
+      "power_y": 1763,
+      "text": "20 [SUN] & LU 23's Squad 2",
+      "confidence": 69
+    }
+  ]
+}

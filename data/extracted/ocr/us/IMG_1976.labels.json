@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1976.PNG",
+  "stronghold_header": "Stronghold 1 (Empowered)",
+  "total_text": "24.,576,457,958",
+  "labels": [
+    {
+      "power_text": "879,422,163",
+      "power_y": 1129,
+      "text": "18 TheSaint07's Squad 2",
+      "confidence": 91
+    },
+    {
+      "power_text": "865,670,492",
+      "power_y": 1448,
+      "text": "19 fader's Squad 1",
+      "confidence": 88
+    },
+    {
+      "power_text": "858,769,188",
+      "power_y": 1766,
+      "text": "20 ~9<0AKS:=e's Squad 2",
+      "confidence": 75
+    }
+  ]
+}

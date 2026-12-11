@@ -1,0 +1,121 @@
+﻿enemy_id,player,stronghold,slot,power,hearts_start,hearts_remaining,morale_start,morale_final,attacks,attacker_wins,attacker_losses,eliminated,stars_removed,card_image
+them-1-1,[SUN] SS DEMONKING,1,1,2591764676,6,0,100,100,102,6,96,true,6,data/extracted/cards/them/stronghold_1/slot_01.png
+them-1-2,[SUN] あんずぅ43 beloved c,1,2,1574800143,5,0,100,100,55,5,50,true,3,data/extracted/cards/them/stronghold_1/slot_02.png
+them-1-3,[SUN] ザクシー,1,3,1428997750,5,0,100,100,20,5,15,true,3,data/extracted/cards/them/stronghold_1/slot_03.png
+them-1-4,[SUN] nicobo,1,4,1286773614,5,0,100,100,5,5,0,true,3,data/extracted/cards/them/stronghold_1/slot_04.png
+them-1-5,[SUN] もっち,1,5,1253654359,5,0,100,100,10,5,5,true,3,data/extracted/cards/them/stronghold_1/slot_05.png
+them-1-6,[SUN] Luminous Apple,1,6,1231632485,5,0,100,100,5,5,0,true,3,data/extracted/cards/them/stronghold_1/slot_06.png
+them-1-7,[SUN] ピクシー,1,7,1138848743,5,0,100,100,10,5,5,true,3,data/extracted/cards/them/stronghold_1/slot_07.png
+them-1-8,[SUN] HIROTOBAsKET,1,8,1073244402,5,0,100,100,5,5,0,true,3,data/extracted/cards/them/stronghold_1/slot_08.png
+them-1-9,[SUN] ピクシー,1,9,1000081553,5,0,100,100,5,5,0,true,3,data/extracted/cards/them/stronghold_1/slot_09.png
+them-1-10,[SUN] SUN菊 spyxPNT,1,10,717554877,5,0,100,100,5,5,0,true,3,data/extracted/cards/them/stronghold_1/slot_10.png
+them-1-11,[SUN] あるえ,1,11,703879834,5,0,100,100,5,5,0,true,3,data/extracted/cards/them/stronghold_1/slot_11.png
+them-1-12,[SUN] すぎもと,1,12,701220300,5,0,100,100,5,5,0,true,3,data/extracted/cards/them/stronghold_1/slot_12.png
+them-1-13,[SUN] eRin,1,13,671269983,5,0,100,100,5,5,0,true,3,data/extracted/cards/them/stronghold_1/slot_13.png
+them-1-14,[SUN] うさぎ App,1,14,634936760,5,0,100,100,5,5,0,true,3,data/extracted/cards/them/stronghold_1/slot_14.png
+them-1-15,[SUN] SAKU,1,15,618609188,5,0,100,100,5,5,0,true,3,data/extracted/cards/them/stronghold_1/slot_15.png
+them-1-16,[SUN] よしおか,1,16,595166564,5,0,100,100,5,5,0,true,3,data/extracted/cards/them/stronghold_1/slot_16.png
+them-1-17,[SUN] かつ丼,1,17,593249284,5,0,100,100,5,5,0,true,3,data/extracted/cards/them/stronghold_1/slot_17.png
+them-1-18,[SUN] PINK626,1,18,555480505,5,0,100,100,5,5,0,true,3,data/extracted/cards/them/stronghold_1/slot_18.png
+them-1-19,[SUN] eRin,1,19,555186735,5,0,100,100,5,5,0,true,3,data/extracted/cards/them/stronghold_1/slot_19.png
+them-1-20,[SUN] スースースー,1,20,428444986,5,0,100,100,5,5,0,true,3,data/extracted/cards/them/stronghold_1/slot_20.png
+them-2-1,[SUN] YUL MOON,2,1,2426581316,6,6,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_01.png
+them-2-2,[SUN] a dog,2,2,1764729012,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_02.png
+them-2-3,[SUN] Mami,2,3,1550725748,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_03.png
+them-2-4,[SUN] Show5 NOON,2,4,1276600855,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_04.png
+them-2-5,[SUN] ちびゆる,2,5,1080160854,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_05.png
+them-2-6,[SUN] もっち,2,6,1055431823,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_06.png
+them-2-7,[SUN] HIROTOBAsKET,2,7,847287384,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_07.png
+them-2-8,[SUN] Umi,2,8,810507698,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_08.png
+them-2-9,[SUN] LOLO,2,9,659806394,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_09.png
+them-2-10,[SUN] Takimasa,2,10,633279226,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_10.png
+them-2-11,[SUN] KK01,2,11,584820091,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_11.png
+them-2-12,[SUN] Jack crew,2,12,579084703,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_12.png
+them-2-13,[SUN] mirai,2,13,537366989,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_13.png
+them-2-14,[SUN] 月明かり,2,14,535541692,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_14.png
+them-2-15,[SUN] PINK2,2,15,526410767,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_15.png
+them-2-16,[SUN] ひざ小僧63,2,16,526111644,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_16.png
+them-2-17,[SUN] ななちゃん,2,17,494163459,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_17.png
+them-2-18,[SUN] ØはやてぃØ,2,18,462044477,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_18.png
+them-2-19,[SUN] たまに現れるバド,2,19,447772709,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_19.png
+them-2-20,[SUN] まみみ,2,20,442850144,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_2/slot_20.png
+them-3-1,[SUN] SS DEMONKING,3,1,2467532481,6,0,100,100,66,6,60,true,4,data/extracted/cards/them/stronghold_3/slot_01.png
+them-3-2,[SUN] つかさ star,3,2,1904536145,5,0,100,100,25,5,20,true,2,data/extracted/cards/them/stronghold_3/slot_02.png
+them-3-3,[SUN] Luminous Apple,3,3,1474837159,5,0,100,100,5,5,0,true,2,data/extracted/cards/them/stronghold_3/slot_03.png
+them-3-4,[SUN] あんずぅ43 beloved c,3,4,1265472705,5,0,100,100,5,5,0,true,2,data/extracted/cards/them/stronghold_3/slot_04.png
+them-3-5,[SUN] nicobo,3,5,1162242562,5,0,100,100,30,5,25,true,2,data/extracted/cards/them/stronghold_3/slot_05.png
+them-3-6,[SUN] Show5 NOON,3,6,1084267698,5,0,100,100,5,5,0,true,2,data/extracted/cards/them/stronghold_3/slot_06.png
+them-3-7,[SUN] すぎもと,3,7,824330529,5,0,100,100,20,5,15,true,2,data/extracted/cards/them/stronghold_3/slot_07.png
+them-3-8,[SUN] Jack crew,3,8,737443033,5,0,100,100,5,5,0,true,2,data/extracted/cards/them/stronghold_3/slot_08.png
+them-3-9,[SUN] LOLO,3,9,697481878,5,0,100,100,5,5,0,true,2,data/extracted/cards/them/stronghold_3/slot_09.png
+them-3-10,[SUN] hiragi,3,10,619032133,5,0,100,100,5,5,0,true,2,data/extracted/cards/them/stronghold_3/slot_10.png
+them-3-11,[SUN] SUN菊 spyxPNT,3,11,580975568,5,0,100,100,5,5,0,true,2,data/extracted/cards/them/stronghold_3/slot_11.png
+them-3-12,[SUN] ななちゃん,3,12,543326825,5,0,100,100,5,5,0,true,2,data/extracted/cards/them/stronghold_3/slot_12.png
+them-3-13,[SUN] 桜ちゃん,3,13,536893603,5,0,100,100,5,5,0,true,2,data/extracted/cards/them/stronghold_3/slot_13.png
+them-3-14,[SUN] シノブねぇSUN,3,14,509917855,5,0,100,100,5,5,0,true,2,data/extracted/cards/them/stronghold_3/slot_14.png
+them-3-15,[SUN] SAKU,3,15,503956242,5,0,100,100,5,5,0,true,2,data/extracted/cards/them/stronghold_3/slot_15.png
+them-3-16,[SUN] うさぎ App,3,16,499224298,5,0,100,100,5,5,0,true,2,data/extracted/cards/them/stronghold_3/slot_16.png
+them-3-17,[SUN] Takimasa,3,17,495331958,5,0,100,100,5,5,0,true,2,data/extracted/cards/them/stronghold_3/slot_17.png
+them-3-18,[SUN] 権之助,3,18,464629943,5,0,100,100,5,5,0,true,2,data/extracted/cards/them/stronghold_3/slot_18.png
+them-3-19,[SUN] ゆ き,3,19,457740682,5,0,100,100,5,5,0,true,2,data/extracted/cards/them/stronghold_3/slot_19.png
+them-3-20,[SUN] ØはやてぃØ,3,20,449402270,5,0,100,100,5,5,0,true,2,data/extracted/cards/them/stronghold_3/slot_20.png
+them-4-1,[SUN] つかさ star,4,1,2021264603,6,6,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_01.png
+them-4-2,[SUN] もっさり MOHILAND,4,2,923699783,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_02.png
+them-4-3,[SUN] hiragi,4,3,742469552,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_03.png
+them-4-4,[SUN] unknown,4,4,723418394,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_04.png
+them-4-5,[SUN] さかぼし DENEBOLA,4,5,657639818,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_05.png
+them-4-6,[SUN] ゆーー,4,6,637828333,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_06.png
+them-4-7,[SUN] ニムニム,4,7,578212073,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_07.png
+them-4-8,[SUN] Himawari,4,8,570304547,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_08.png
+them-4-9,[SUN] りおた ペット『ウオ』,4,9,559863121,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_09.png
+them-4-10,[SUN] yogurt,4,10,547550170,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_10.png
+them-4-11,[SUN] ゆーー,4,11,509896502,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_11.png
+them-4-12,[SUN] うなぎ,4,12,453563648,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_12.png
+them-4-13,[SUN] ノリノリ,4,13,451625480,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_13.png
+them-4-14,[SUN] シノブねぇSUN,4,14,449692260,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_14.png
+them-4-15,[SUN] Mike,4,15,433474763,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_15.png
+them-4-16,[SUN] よしおか,4,16,424407882,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_16.png
+them-4-17,[SUN] Akky,4,17,420098797,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_17.png
+them-4-18,[SUN] PINK2,4,18,410809868,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_18.png
+them-4-19,[SUN] 解凍都市,4,19,408099117,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_19.png
+them-4-20,[SUN] ましろ,4,20,407975395,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_4/slot_20.png
+them-5-1,[SUN] YUL MOON,5,1,2256872035,6,6,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_01.png
+them-5-2,[SUN] ザクシー,5,2,1726715898,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_02.png
+them-5-3,[SUN] ちびゆる,5,3,1128866816,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_03.png
+them-5-4,[SUN] 冷凍都市,5,4,978970907,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_04.png
+them-5-5,[SUN] Umi,5,5,954816739,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_05.png
+them-5-6,[SUN] 冷凍都市,5,6,849216645,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_06.png
+them-5-7,[SUN] もっさり MOHILAND,5,7,718324348,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_07.png
+them-5-8,[SUN] マロッシュ MOA,5,8,672514782,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_08.png
+them-5-9,[SUN] ぴょん43 beloved R,5,9,670205652,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_09.png
+them-5-10,[SUN] りおた,5,10,626743259,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_10.png
+them-5-11,[SUN] あるえ,5,11,533728637,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_11.png
+them-5-12,[SUN] さかぼし DENEBOLA,5,12,530286542,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_12.png
+them-5-13,[SUN] ヨセミテ出身古烏,5,13,500303041,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_13.png
+them-5-14,[SUN] fujiko,5,14,495056290,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_14.png
+them-5-15,[SUN] 桜ちゃん,5,15,480804045,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_15.png
+them-5-16,[SUN] ましろ,5,16,480106248,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_16.png
+them-5-17,[SUN] ノリノリ,5,17,472891873,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_17.png
+them-5-18,[SUN] さつま,5,18,448584192,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_18.png
+them-5-19,[SUN] yogurt,5,19,444977278,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_19.png
+them-5-20,[SUN] Mike,5,20,436466809,5,5,100,100,0,0,0,false,0,data/extracted/cards/them/stronghold_5/slot_20.png
+them-6-1,[SUN] Mami,6,1,1766524829,6,0,100,100,72,6,66,true,2,data/extracted/cards/them/stronghold_6/slot_01.png
+them-6-2,[SUN] a dog,6,2,1328177181,5,0,100,100,15,5,10,true,1,data/extracted/cards/them/stronghold_6/slot_02.png
+them-6-3,[SUN] もーりーファンタジー,6,3,907645775,5,0,100,100,10,5,5,true,1,data/extracted/cards/them/stronghold_6/slot_03.png
+them-6-4,[SUN] もーりーファンタジー,6,4,784429061,5,0,100,100,10,5,5,true,1,data/extracted/cards/them/stronghold_6/slot_04.png
+them-6-5,[SUN] unknown,6,5,573702683,5,0,100,100,5,5,0,true,1,data/extracted/cards/them/stronghold_6/slot_05.png
+them-6-6,[SUN] Akky,6,6,564746679,5,0,100,100,5,5,0,true,1,data/extracted/cards/them/stronghold_6/slot_06.png
+them-6-7,[SUN] マロッシュ MOA,6,7,563688487,5,0,100,100,5,5,0,true,1,data/extracted/cards/them/stronghold_6/slot_07.png
+them-6-8,[SUN] ひざ小僧63,6,8,545099341,5,0,100,100,5,5,0,true,1,data/extracted/cards/them/stronghold_6/slot_08.png
+them-6-9,[SUN] 権之助,6,9,540001403,5,0,100,100,5,5,0,true,1,data/extracted/cards/them/stronghold_6/slot_09.png
+them-6-10,[SUN] りおた,6,10,530386735,5,0,100,100,5,5,0,true,1,data/extracted/cards/them/stronghold_6/slot_10.png
+them-6-11,[SUN] ぴょん43 beloved R,6,11,477245541,5,0,100,100,5,5,0,true,1,data/extracted/cards/them/stronghold_6/slot_11.png
+them-6-12,[SUN] mirai,6,12,466524964,5,0,100,100,5,5,0,true,1,data/extracted/cards/them/stronghold_6/slot_12.png
+them-6-13,[SUN] KK01,6,13,462549529,5,0,100,100,5,5,0,true,1,data/extracted/cards/them/stronghold_6/slot_13.png
+them-6-14,[SUN] Himawari,6,14,442310949,5,0,100,100,5,5,0,true,1,data/extracted/cards/them/stronghold_6/slot_14.png
+them-6-15,[SUN] ニムニム,6,15,441811222,5,0,100,100,5,5,0,true,1,data/extracted/cards/them/stronghold_6/slot_15.png
+them-6-16,[SUN] PINK626,6,16,441713902,5,0,100,100,5,5,0,true,1,data/extracted/cards/them/stronghold_6/slot_16.png
+them-6-17,[SUN] くろみつとう subxPNT,6,17,434597454,5,0,100,100,5,5,0,true,1,data/extracted/cards/them/stronghold_6/slot_17.png
+them-6-18,[SUN] fujiko,6,18,411638209,5,0,100,100,5,5,0,true,1,data/extracted/cards/them/stronghold_6/slot_18.png
+them-6-19,[SUN] yama,6,19,403688878,5,0,100,100,5,5,0,true,1,data/extracted/cards/them/stronghold_6/slot_19.png
+them-6-20,[SUN] なおっきー,6,20,402788097,5,0,100,100,5,5,0,true,1,data/extracted/cards/them/stronghold_6/slot_20.png

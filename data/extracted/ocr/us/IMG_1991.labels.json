@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1991.PNG",
+  "stronghold_header": "Stronghold 4 (Primitive)",
+  "total_text": "¢ 9,213.276,740",
+  "labels": [
+    {
+      "power_text": "542,386,068",
+      "power_y": 992,
+      "text": "1  Hirogima's Squad 1",
+      "confidence": 74
+    },
+    {
+      "power_text": "539,944,922",
+      "power_y": 1322,
+      "text": "2 VJ3010's Squad 1",
+      "confidence": 90
+    },
+    {
+      "power_text": "523,123,604",
+      "power_y": 1639,
+      "text": "3 Camaro's Squad 1",
+      "confidence": 88
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1941.PNG",
+  "text": "12] Stronghold 2 (Advanced) xX\n\n1 520/200 + x42: ©117/241/276'985\n\n\\ 4\n\nS\n\nSISAL\n\n18 [SUN] @(3:* °C 1)\\0's'Sq juad1\n\nQ\nS\n\n5/\\ k's Squad 1\n\nQ\nS\n\n[Rewards] JAlliancellfabel\n\n",
+  "words": [
+    {
+      "level": 5,
+      "x": 265,
+      "y": 467,
+      "width": 78,
+      "height": 57,
+      "confidence": 0,
+      "text": "12]"
+    },
+    {
+      "level": 5,
+      "x": 362,
+      "y": 474,
+      "width": 551,
+      "height": 56,
+      "confidence": 96.612831,
+      "text": "Stronghold"
+    },
+    {
+      "level": 5,
+      "x": 621,
+      "y": 463,
+      "width": 25,
+      "height": 71,
+      "confidence": 96.653816,
+      "text": "2"
+    },
+    {
+      "level": 5,
+      "x": 669,
+      "y": 474,
+      "width": 244,
+      "height": 56,
+      "confidence": 96.377846,
+      "text": "(Advanced)"
+    },
+    {
+      "level": 5,
+      "x": 1059,
+      "y": 474,
+      "width": 46,
+      "height": 46,
+      "confidence": 73.138763,
+      "text": "xX"
+    },
+    {
+      "level": 5,
+      "x": 97,
+      "y": 759,
+      "width": 44,
+      "height": 44,
+      "confidence": 55.877129,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 222,
+      "y": 765,
+      "width": 122,
+      "height": 38,
+      "confidence": 24.241692,
+      "text": "520/200"
+    },
+    {
+      "level": 5,
+      "x": 382,
+      "y": 775,
+      "width": 16,
+      "height": 30,
+      "confidence": 14.30983,
+      "text": "+"
+    },
+    {
+      "level": 5,
+      "x": 402,
+      "y": 763,
+      "width": 104,
+      "height": 42,
+      "confidence": 38.795963,
+      "text": "x42:"
+    },
+    {
+      "level": 5,
+      "x": 714,
+      "y": 758,
+      "width": 357,
+      "height": 50,
+      "confidence": 0,
+      "text": "©117/241/276'985"
+    },
+    {
+      "level": 5,
+      "x": 620,
+      "y": 826,
+      "width": 13,
+      "height": 31,
+      "confidence": 83.011536,
+      "text": "\\"
+    },
+    {
+      "level": 5,
+      "x": 648,
+      "y": 830,
+      "width": 12,
+      "height": 17,
+      "confidence": 40.434994,
+      "text": "4"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 871,
+      "width": 52,
+      "height": 51,
+      "confidence": 70.73494,
+      "text": "S"
+    },
+    {
+      "level": 5,
+      "x": 519,
+      "y": 1043,
+      "width": 114,
+      "height": 20,
+      "confidence": 0,
+      "text": "SISAL"
+    },
+    {
+      "level": 5,
+      "x": 93,
+      "y": 1015,
+      "width": 42,
+      "height": 26,
+      "confidence": 96.854668,
+      "text": "18"
+    },
+    {
+      "level": 5,
+      "x": 160,
+      "y": 1012,
+      "width": 104,
+      "height": 48,
+      "confidence": 81.378075,
+      "text": "[SUN]"
+    },
+    {
+      "level": 5,
+      "x": 277,
+      "y": 1014,
+      "width": 81,
+      "height": 40,
+      "confidence": 0,
+      "text": "@(3:*"
+    },
+    {
+      "level": 5,
+      "x": 349,
+      "y": 1014,
+      "width": 78,
+      "height": 39,
+      "confidence": 35.32502,
+      "text": "°C"
+    },
+    {
+      "level": 5,
+      "x": 443,
+      "y": 1013,
+      "width": 140,
+      "height": 39,
+      "confidence": 8.993057,
+      "text": "1)\\0's'Sq"
+    },
+    {
+      "level": 5,
+      "x": 584,
+      "y": 1017,
+      "width": 104,
+      "height": 46,
+      "confidence": 28.977516,
+      "text": "juad1"
+    },
+    {
+      "level": 5,
+      "x": 628,
+      "y": 1128,
+      "width": 37,
+      "height": 37,
+      "confidence": 81.96804,
+      "text": "Q"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1189,
+      "width": 52,
+      "height": 52,
+      "confidence": 53.130817,
+      "text": "S"
+    },
+    {
+      "level": 5,
+      "x": 471,
+      "y": 1335,
+      "width": 58,
+      "height": 33,
+      "confidence": 47.517746,
+      "text": "5/\\"
+    },
+    {
+      "level": 5,
+      "x": 542,
+      "y": 1334,
+      "width": 54,
+      "height": 36,
+      "confidence": 51.958279,
+      "text": "k's"
+    },
+    {
+      "level": 5,
+      "x": 604,
+      "y": 1335,
+      "width": 123,
+      "height": 44,
+      "confidence": 61.901058,
+      "text": "Squad"
+    },
+    {
+      "level": 5,
+      "x": 722,
+      "y": 1336,
+      "width": 16,
+      "height": 33,
+      "confidence": 61.901058,
+      "text": "1"
+    },
+    {
+      "level": 5,
+      "x": 615,
+      "y": 1446,
+      "width": 37,
+      "height": 36,
+      "confidence": 77.978363,
+      "text": "Q"
+    },
+    {
+      "level": 5,
+      "x": 639,
+      "y": 1507,
+      "width": 52,
+      "height": 52,
+      "confidence": 67.606537,
+      "text": "S"
+    },
+    {
+      "level": 5,
+      "x": 125,
+      "y": 2056,
+      "width": 130,
+      "height": 40,
+      "confidence": 66.004494,
+      "text": "[Rewards]"
+    },
+    {
+      "level": 5,
+      "x": 902,
+      "y": 2058,
+      "width": 159,
+      "height": 23,
+      "confidence": 0,
+      "text": "JAlliancellfabel"
+    }
+  ],
+  "power_text": "4271105\n\n462,044,477\n\n3\n\n447,772,709\n\n541\n\n442,850,144\n",
+  "power_words": [
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1011,
+      "width": 310,
+      "height": 54,
+      "confidence": 0,
+      "text": "4271105"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1129,
+      "width": 303,
+      "height": 42,
+      "confidence": 0,
+      "text": "462,044,477"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1332,
+      "width": 310,
+      "height": 47,
+      "confidence": 0,
+      "text": "3"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1445,
+      "width": 303,
+      "height": 44,
+      "confidence": 0,
+      "text": "447,772,709"
+    },
+    {
+      "level": 5,
+      "x": 328,
+      "y": 1648,
+      "width": 257,
+      "height": 53,
+      "confidence": 0,
+      "text": "541"
+    },
+    {
+      "level": 5,
+      "x": 335,
+      "y": 1764,
+      "width": 303,
+      "height": 43,
+      "confidence": 0,
+      "text": "442,850,144"
+    }
+  ]
+}

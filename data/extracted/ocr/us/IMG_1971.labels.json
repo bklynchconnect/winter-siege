@@ -1,0 +1,26 @@
+{
+  "team": "us",
+  "source": "data/screenshots/us/IMG_1971.PNG",
+  "stronghold_header": "Stronghold 1 (Empowered)",
+  "total_text": "24.,576,457,958",
+  "labels": [
+    {
+      "power_text": "1,621,067,217",
+      "power_y": 1054,
+      "text": "4 iWaxxy's Squad 1",
+      "confidence": 88
+    },
+    {
+      "power_text": "1,406,183,242",
+      "power_y": 1372,
+      "text": "5 iWaxxy's Squad 2",
+      "confidence": 92
+    },
+    {
+      "power_text": "1,400,230,813",
+      "power_y": 1690,
+      "text": "6 Doge McClane's Squad 2",
+      "confidence": 93
+    }
+  ]
+}

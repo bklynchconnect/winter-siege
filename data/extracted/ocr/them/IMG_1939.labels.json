@@ -1,0 +1,26 @@
+{
+  "team": "them",
+  "source": "data/screenshots/them/IMG_1939.PNG",
+  "stronghold_header": ", Stronghold 2 (Advanced)",
+  "total_text": "- 17,241,276,985",
+  "labels": [
+    {
+      "power_text": "537,366,989",
+      "power_y": 1058,
+      "text": "13 [SUN] miraic3's Squad 1",
+      "confidence": 85
+    },
+    {
+      "power_text": "535,541,692",
+      "power_y": 1375,
+      "text": "14 [SUN] 月 明か り 's Squad 1",
+      "confidence": 93
+    },
+    {
+      "power_text": "526,410,767",
+      "power_y": 1693,
+      "text": "15 [SUN] PINK2's Squad 1",
+      "confidence": 80
+    }
+  ]
+}
