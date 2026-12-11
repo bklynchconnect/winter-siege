@@ -1,0 +1,22 @@
+﻿id,label,policy,seed,price,stars,hearts,eliminated,attacks,failures,unused,fullClear,clearHour,finishHour,margin,route,recommended
+run-1,dov,dov,42,,210,606,120,606,0,594,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-2,strongest,strongest,43,,120,297,59,829,532,371,false,,14,0.05454827596441181,6 > 3 > 1 > 4 > 5 > 2,false
+run-3,weakening,weakening,44,,210,606,120,606,0,594,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-4,greedy,greedy,45,,210,606,120,617,11,583,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-5,value,value,46,,210,606,120,617,11,583,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-6,Random trial 1,random,47,,210,606,120,650,44,550,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-7,Random trial 2,random,48,,210,606,120,645,39,555,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-8,Random trial 3,random,49,,210,606,120,656,50,544,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-9,Random trial 4,random,50,,210,606,120,647,41,553,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-10,Random trial 5,random,51,,210,606,120,648,42,552,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-11,Random trial 6,random,52,,210,606,120,659,53,541,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-12,Random trial 7,random,53,,210,606,120,658,52,542,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-13,Random trial 8,random,54,,210,606,120,642,36,558,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-14,Random trial 9,random,55,,210,606,120,627,21,573,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-15,Random trial 10,random,56,,210,606,120,644,38,556,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-16,Random trial 11,random,57,,210,606,120,626,20,574,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-17,Random trial 12,random,58,,210,606,120,632,26,568,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-18,Finisher reserve 2,reserve,62,2,210,606,120,695,89,505,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-19,Finisher reserve 6,reserve,63,6,210,606,120,836,230,364,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-20,Finisher reserve 15,reserve,64,15,210,606,120,998,392,202,true,14,14,0.05002226494357531,6 > 3 > 1 > 4 > 5 > 2,false
+run-21,Integer pattern allocation,milp,42,,210,606,120,606,0,594,true,14,14,0.05032895449613317,6 > 3 > 1 > 4 > 5 > 2,true

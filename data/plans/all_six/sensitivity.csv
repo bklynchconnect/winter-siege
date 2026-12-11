@@ -3,7 +3,7 @@ linear,0,3,198,61,314,false,multi-start heuristic; no MILP in sensitivity sweep
 linear,0,10,600,206,1075,false,multi-start heuristic; no MILP in sensitivity sweep
 linear,5,3,197,61,345,false,multi-start heuristic; no MILP in sensitivity sweep
 linear,5,10,590,202,1130,false,multi-start heuristic; no MILP in sensitivity sweep
-linear,10,3,196,59,360,false,multi-start heuristic; no MILP in sensitivity sweep
+linear,10,3,196,59,308,false,multi-start heuristic; no MILP in sensitivity sweep
 linear,10,10,500,166,1138,false,multi-start heuristic; no MILP in sensitivity sweep
 none,0,3,98,19,98,false,multi-start heuristic; no MILP in sensitivity sweep
 none,0,10,195,57,195,false,multi-start heuristic; no MILP in sensitivity sweep

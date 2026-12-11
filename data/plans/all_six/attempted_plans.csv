@@ -1,0 +1,21 @@
+﻿id,label,policy,seed,price,stars,hearts,eliminated,attacks,failures,unused,fullClear,clearHour,finishHour,margin,route,recommended
+run-1,dov,dov,42,,18,90,18,134,44,1066,false,,6,0.05047174657625564,6 > 3 > 1 > 4 > 5 > 2,false
+run-2,strongest,strongest,43,,57,191,38,289,98,911,false,,14,0.056453315426375994,6 > 3 > 1 > 4 > 5 > 2,false
+run-3,weakening,weakening,44,,166,499,99,790,291,410,false,,14,0.05014974157289753,6 > 3 > 1 > 4 > 5 > 2,false
+run-4,greedy,greedy,45,,166,499,99,794,295,406,false,,14,0.05014974157289753,6 > 3 > 1 > 4 > 5 > 2,false
+run-5,value,value,46,,166,499,99,790,291,410,false,,14,0.05014974157289753,6 > 3 > 1 > 4 > 5 > 2,false
+run-6,Random trial 1,random,47,,166,499,99,818,319,382,false,,14,0.05014974157289753,6 > 3 > 1 > 4 > 5 > 2,false
+run-7,Random trial 2,random,48,,166,499,99,796,297,404,false,,14,0.05014974157289753,6 > 3 > 1 > 4 > 5 > 2,false
+run-8,Random trial 3,random,49,,166,499,99,792,293,408,false,,14,0.05014974157289753,6 > 3 > 1 > 4 > 5 > 2,false
+run-9,Random trial 4,random,50,,166,499,99,821,322,379,false,,14,0.05014974157289753,6 > 3 > 1 > 4 > 5 > 2,false
+run-10,Random trial 5,random,51,,166,499,99,806,307,394,false,,14,0.05014974157289753,6 > 3 > 1 > 4 > 5 > 2,false
+run-11,Random trial 6,random,52,,166,500,99,810,310,390,false,,14,0.05014974157289753,6 > 3 > 1 > 4 > 5 > 2,false
+run-12,Random trial 7,random,53,,166,499,99,813,314,387,false,,14,0.05014974157289753,6 > 3 > 1 > 4 > 5 > 2,false
+run-13,Random trial 8,random,54,,166,499,99,788,289,412,false,,14,0.05014974157289753,6 > 3 > 1 > 4 > 5 > 2,false
+run-14,Random trial 9,random,55,,166,500,99,814,314,386,false,,14,0.05014974157289753,6 > 3 > 1 > 4 > 5 > 2,false
+run-15,Random trial 10,random,56,,166,499,99,815,316,385,false,,14,0.05014974157289753,6 > 3 > 1 > 4 > 5 > 2,false
+run-16,Random trial 11,random,57,,166,499,99,830,331,370,false,,14,0.05014974157289753,6 > 3 > 1 > 4 > 5 > 2,false
+run-17,Random trial 12,random,58,,166,499,99,789,290,411,false,,14,0.05014974157289753,6 > 3 > 1 > 4 > 5 > 2,false
+run-18,Finisher reserve 2,reserve,62,2,202,590,117,1130,540,70,false,,14,0.05014690421438317,6 > 3 > 1 > 4 > 5 > 2,true
+run-19,Finisher reserve 6,reserve,63,6,190,565,111,1200,635,0,false,,14,0.0504297920461354,6 > 3 > 1 > 4 > 5 > 2,false
+run-20,Finisher reserve 15,reserve,64,15,172,519,102,1200,681,0,false,,14,0.05014974157289753,6 > 3 > 1 > 4 > 5 > 2,false

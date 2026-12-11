@@ -1,7 +1,7 @@
 import { attemptLimit } from './engine.mjs';
 
 export function counterattackRoster(rows) {
-  return rows.map((row) => ({ ...row, id: `counter-${row.id}`, team: row.team === 'us' ? 'them' : 'us', active: true }));
+  return rows.filter((row) => row.moraleOnly !== true).map((row) => ({ ...row, id: `counter-${row.id}`, team: row.team === 'us' ? 'them' : 'us', active: true }));
 }
 
 export function assessPlan(rows, result, options = {}) {
@@ -39,6 +39,8 @@ export function assessPlan(rows, result, options = {}) {
   const blocked = result.config.enforceStages ? phases.find((phase) => phase.authorized && phase.heartsRemaining > 0) : null;
   const fragileWins = result.history.filter((action) => action.won && action.margin - result.config.safetyMargin < 0.02).length;
   const exhausted = result.attackers.filter((attacker) => attemptLimit(attacker, result.config) > 0 && attacker.used === attemptLimit(attacker, result.config)).length;
+  const moraleOnlySquads = result.attackers.filter((attacker) => attacker.moraleOnly === true).length;
+  const moraleOnlyAttacks = result.history.filter((action) => action.moraleOnly === true).length;
   const notes = [];
   if (lost === null) notes.push('No defensive-loss scenario selected; match outcome is unknown.');
   else if (additionalStarsNeeded > 0) notes.push(starsRequired > start.them ? 'This scenario cannot be won on stars alone, even if every SUN defender is cleared.' : `Remove at least ${additionalStarsNeeded} more SUN star${additionalStarsNeeded === 1 ? '' : 's'}, or preserve that many more DOV stars, to avoid relying on an unfavorable or unknown tiebreak.`);
@@ -47,8 +49,9 @@ export function assessPlan(rows, result, options = {}) {
   else notes.push(`Selected sequence cleared. ${sunRemaining} SUN stars remain across the full battlefield.`);
   if (fragileWins) notes.push(`${fragileWins} predicted wins sit within 2 percentage points of the configured safety margin.`);
   notes.push(`${exhausted} DOV squads exhaust their individual budgets; ${result.unused} attempts remain, not necessarily on suitable finishers.`);
+  if (moraleOnlySquads) notes.push(`${moraleOnlySquads} hypothetical DOV morale-only squads supply ${moraleOnlyAttacks} planned weakening attacks. They cannot remove hearts or contribute defensive stars.`);
   return { start, powers, tiePolicy, tieWinner, lost, sunRemaining, dovRemaining, starLead, tied, outcome,
-    fullClear: sunRemaining === 0, starsRemoved: result.stars,
+    fullClear: sunRemaining === 0, starsRemoved: result.stars, moraleOnlySquads, moraleOnlyAttacks,
     maxLossForLead, maxLossToWin, starsRequired, additionalStarsNeeded, phases, fragileWins, exhausted, notes };
 }
 
@@ -64,4 +67,16 @@ export function plotData(result, assessment) {
   const histogram = Array.from({ length: result.config.attempts + 1 }, (_, used) => ({ used, squads: result.attackers.filter((attacker) => attacker.used === used).length }));
   const outlook = Array.from({ length: assessment.start.us + 1 }, (_, losses) => ({ losses, dov: assessment.start.us - losses, sun: assessment.sunRemaining }));
   return { progress, histogram, outlook, phases: assessment.phases };
+}
+
+export function assessRace(result, response = null) {
+  const dovClearHour = result.fullClear ? result.clearHour : null;
+  const sunClearHour = response?.fullClear ? response.clearHour : null;
+  const calibratedCadence = (result.config.dovAttackSeconds ?? 0) > 0 && (result.config.sunAttackSeconds ?? 0) > 0;
+  const status = !response ? 'unassessed' : dovClearHour === null && sunClearHour === null ? 'neither-clears'
+    : dovClearHour === null ? 'sun-only-clear' : sunClearHour === null ? 'dov-only-clear'
+      : Math.abs(dovClearHour - sunClearHour) < 1e-9 ? 'same-modeled-time' : dovClearHour < sunClearHour ? 'dov-earlier' : 'sun-earlier';
+  return { status, dovClearHour, sunClearHour, calibratedCadence,
+    explanation: calibratedCadence ? 'Fixed-order projection using the configured per-alliance attack cadence and squad attempt recovery. Actual availability, travel, routes, and battle outcomes remain assumptions.' : 'Recovery-only lower bounds: no actual first-clear winner is established without attack-cadence assumptions.',
+    gameRuleCaveat: 'Clearing first is the tactical objective. It is not treated as an automatic game victory; final-star and tiebreak rules remain separate.' };
 }

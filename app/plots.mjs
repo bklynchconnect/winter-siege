@@ -67,3 +67,20 @@ export function plotImage(id) {
   const chart = charts.get(id);
   return chart ? chart.toBase64Image() : null;
 }
+
+export function renderAttemptPlots(result) {
+  destroyPlots();
+  const runs = (result.attemptedPlans ?? []).filter((run) => !run.duplicateOf);
+  const frequencies = new Map();
+  for (const run of runs) frequencies.set(run.stars, (frequencies.get(run.stars) ?? 0) + 1);
+  const stars = [...frequencies.keys()].sort((left, right) => left - right);
+  const histogram = document.getElementById('plot-run-distribution');
+  if (histogram) charts.set('run-distribution', new Chart(histogram, { type: 'bar', data: {
+    labels: stars.map(String), datasets: [{ label: 'Distinct attempted orders', data: stars.map((value) => frequencies.get(value)), backgroundColor: colors.green, borderRadius: 2 }],
+  }, options: options('Stars removed', 'Distinct attempted orders') }));
+  const scatter = document.getElementById('plot-run-cost');
+  if (scatter) charts.set('run-cost', new Chart(scatter, { type: 'scatter', data: { datasets: [
+    { label: 'Other attempted orders', data: runs.filter((run) => run.id !== result.recommendedRunId).map((run) => ({ x: run.attacks, y: run.stars, label: `${run.id}: ${run.label}` })), backgroundColor: colors.gold, pointRadius: 4 },
+    { label: 'Recommended', data: runs.filter((run) => run.id === result.recommendedRunId).map((run) => ({ x: run.attacks, y: run.stars, label: run.label })), backgroundColor: colors.green, pointRadius: 7 },
+  ] }, options: { ...options('Attacks spent', 'Stars removed'), plugins: { ...options('', '').plugins, tooltip: { callbacks: { label: (context) => `${context.raw.label}: ${context.raw.y} stars / ${context.raw.x} attacks` } } } } }));
+}

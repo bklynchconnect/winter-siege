@@ -1,12 +1,14 @@
 import { attemptLimit } from './engine.mjs';
+import { assessRace } from './assessment.mjs';
 
 export function planRows(result, rows) {
-  const roster = new Map(rows.map((row) => [row.id, row]));
+  const roster = new Map([...rows, ...result.attackers, ...result.enemies].map((row) => [row.id, row]));
   return result.history.map((action) => {
     const attacker = roster.get(action.attackerId);
     const enemy = roster.get(action.enemyId);
     return { order: action.order, attacker_id: attacker.id, player: attacker.player, squad: attacker.squad,
-      attacker_power: attacker.power, target_id: enemy.id, target_player: enemy.player, stronghold: enemy.stronghold,
+      attacker_power: attacker.moraleOnly ? '' : attacker.power, squad_role: attacker.moraleOnly ? 'morale_only_assumed_loss' : 'combat',
+      target_id: enemy.id, target_player: enemy.player, stronghold: enemy.stronghold,
       slot: enemy.slot, target_power: enemy.power, outcome: action.won ? 'attacker_wins' : 'attacker_loses',
       morale_before: action.moraleBefore, morale_after: action.moraleAfter, hearts_before: action.heartsBefore,
       hearts_after: action.heartsAfter, stars_removed: action.starsRemoved, effective_power_before: action.effectivePowerBefore,
@@ -18,7 +20,8 @@ export function planRows(result, rows) {
 
 export function usageRows(result) {
   return result.attackers.map((attacker) => ({ squad_id: attacker.id, player: attacker.player, squad: attacker.squad,
-    power: attacker.power, attempt_limit: attemptLimit(attacker, result.config), attempts_used: attacker.used,
+    power: attacker.moraleOnly ? '' : attacker.power, squad_role: attacker.moraleOnly ? 'morale_only_assumed_loss' : 'combat',
+    attempt_limit: attemptLimit(attacker, result.config), attempts_used: attacker.used,
     unused_attempts: attemptLimit(attacker, result.config) - attacker.used, card_image: attacker.card_image ?? '' }));
 }
 
@@ -39,6 +42,7 @@ export function reportMarkdown(result) {
   const remaining = result.enemies.filter((enemy) => result.config.route.includes(enemy.stronghold)).reduce((sum, enemy) => sum + enemy.remaining, 0);
   const partial = result.enemies.filter((enemy) => enemy.remaining > 0 && enemy.remaining < enemy.hearts).length;
   const outlook = result.outlook;
+  const race = result.race ?? assessRace(result, result.counterattack);
   const assessment = outlook ? `
 ## Full-star-clear objective and match outlook
 
@@ -70,20 +74,44 @@ No statistical win probability is available. Clearing the offensive objective do
 - Attacks used: ${result.attemptsUsed}; unused: ${result.unused}
 - Attacker wins: ${result.hearts}; attacker losses: ${result.failures}
 - Minimum predicted winning margin: ${(result.minWinningMargin * 100).toFixed(3)}%
-- Earliest finish: +${result.earliestFinish} hours (attempt recovery only)
+- Fixed-order modeled finish: +${result.earliestFinish.toFixed(3)} hours (attempt recovery plus configured alliance cadence)
 - Runtime: ${(result.runtimeMs / 1000).toFixed(3)} seconds
 - Solver: ${result.solverStatus}
 - Candidate patterns selected from: ${result.patterns}
 - Relaxed primary bound gap: ${(result.boundGap * 100).toFixed(2)}%
 
-${result.primaryProven ? 'The selected primary objective reaches its theoretical upper bound under the configured assumptions.' : 'Best found feasible plan. Global optimality is not established.'}
+${result.config.objective === 'race' ? 'Race objective: full battlefield clear; stars removed; earlier full-clear time; hearts removed; fewer attacks; winning margin. A star-ceiling match is not a fastest-clear proof.' : result.primaryProven ? 'The selected score objective reaches its theoretical upper bound under the configured assumptions.' : 'Best found feasible plan. Global optimality is not established.'}
 Secondary objectives, minimum attempts, and alternative route policies are not proven optimal. The bound gap is against a relaxed theoretical bound, not a certified MILP solver gap.
 
 ${assessment}
 
+## First-clear race
+
+- Status: ${race.status}
+- DOV full-clear time: ${race.dovClearHour === null ? 'no full clear found' : '+' + race.dovClearHour.toFixed(3) + ' hours'}
+- SUN full-clear time: ${race.sunClearHour === null ? 'no full clear found' : '+' + race.sunClearHour.toFixed(3) + ' hours'}
+- DOV cadence: ${result.config.dovAttackSeconds ?? 0} seconds per alliance attack
+- SUN cadence: ${result.config.sunAttackSeconds ?? 0} seconds per alliance attack
+
+${race.explanation}
+
+${race.gameRuleCaveat}
+
+## Attempted plans and route search
+
+${result.attemptStatistics ? `${result.attemptStatistics.generated} generated runs; ${result.attemptStatistics.unique} distinct orders. Stars: min ${result.attemptStatistics.minStars}, median ${result.attemptStatistics.medianStars}, max ${result.attemptStatistics.maxStars}; mean ${result.attemptStatistics.meanStars.toFixed(2)}, standard deviation ${result.attemptStatistics.standardDeviation.toFixed(2)}. ${result.attemptStatistics.fullClears} distinct full clears.` : 'No attempted-plan archive is present.'}
+
+These are deterministic strategy trials, not sampled battle outcomes or probabilities of winning. Duplicate attack traces are excluded from distribution statistics. The recommended run is ${result.recommendedRunId ?? 'not recorded'}.
+
+${result.routeSearch ? `Screened ${result.routeSearch.examined} of ${result.routeSearch.totalLegal} legal orders. ${result.routeSearch.note}` : 'Stronghold sequence was fixed; optional route search was disabled.'}
+
+Confirmed OR-links: 4 or 5 before 2; 5 or 6 before 3; 2 or 3 before 1. Every displayed and accepted plan is replayed through its dependency and budget constraints.
+
 ## Rules and assumptions
 
 Current default: updated October 2026 handover. A defender win reduces morale by 5 points above 90%, then 2 points down to 60%. A heart drop resets morale to 100%, confirmed by the user. CSV hearts and stars override generic guide descriptions.
+
+Additional morale-only players: DOV ${result.config.extraDovPlayers ?? 0}; SUN ${result.config.extraSunPlayers ?? 0}. Each added player supplies ${result.config.helperSquadsPerPlayer ?? 2} separate squads, each capped at ${result.config.attempts} attacks. Their attacks are assumed losses that reduce morale, never remove hearts, and cannot be scheduled at the morale floor. They add no defensive squads, hearts, stars, or preparation-power contribution. These are hypothetical resources, not measured squad powers.
 
 ${result.warnings.map((warning) => '- ' + warning).join('\n')}
 

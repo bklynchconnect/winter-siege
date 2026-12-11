@@ -60,3 +60,43 @@
 @media(max-width:950px){.outlook-band{padding:17px}.outlook-heading{align-items:flex-start;gap:14px}.outlook-heading h2{font-size:20px}.scoreboard{gap:10px}.scoreboard strong{font-size:28px}.scoreboard>span{min-width:35px}.goal-row{flex-wrap:wrap;gap:12px}.goal-status{flex:1;min-width:140px}.loss-allowance{margin-left:0;max-width:none;flex-basis:100%}.loss-allowance>span{display:inline;margin-right:8px}.loss-allowance>strong{font-size:13px}.plot-grid{grid-template-columns:1fr}.plot-section:nth-child(odd){border-right:0}.plot-frame{height:230px}.response-summary{gap:16px;padding:20px}.response-summary>div+div{padding-left:16px}.response-summary strong{font-size:25px}}
 @media(max-width:700px){.outlook-band{padding:15px;margin-bottom:19px}.outlook-heading{flex-direction:column;gap:14px}.outlook-heading h2{font-size:21px}.outlook-heading p{font-size:10px}.outlook-heading .eyebrow{font-size:8px}.scoreboard{width:100%;justify-content:center;gap:35px;border-top:1px solid #edf0ef;padding-top:12px}.scoreboard strong{font-size:32px}.scoreboard>span{min-width:55px}.goal-row{margin-top:14px;padding:13px 0}.goal-row>div:first-child{min-width:95px}.goal-row>div:first-child>strong{font-size:23px}.goal-label{font-size:9px}.goal-status{font-size:10px}.outlook-controls{grid-template-columns:1fr;gap:12px;margin-top:14px}.outlook-controls .field{font-size:10px}.scenario-slider{grid-column:auto}.outlook-assumptions p{font-size:9px;line-height:1.7}.plan-verdict{padding:19px 16px}.plan-verdict h2{font-size:18px}.plan-verdict ul{font-size:10px}.response-summary{padding:17px 16px;gap:15px}.response-summary h3{font-size:10px}.response-summary strong{font-size:25px}.response-summary strong small{display:block;font-size:10px;margin-top:3px}.response-summary p{font-size:9px}.response-summary>div+div{padding-left:15px}.plot-section{padding:16px 13px}.plot-heading h3{font-size:11px}.plot-frame{height:235px}.plot-caption{font-size:9px}.battlefield-heading{padding:18px 15px 13px;display:block}.battlefield-heading>span{display:block;margin-top:6px;font-size:9px}}
 @media print{.outlook-controls,.outlook-assumptions,.plot-heading button{display:none!important}.plot-grid{display:grid;grid-template-columns:1fr 1fr}.plot-section{break-inside:avoid}.outlook-band{break-inside:avoid}}
+.help-field{position:relative;min-width:0}
+.morale-only-settings h3{font-size:12px;margin-bottom:16px}
+.extra-budget{font-size:10px;line-height:1.7;color:var(--muted);margin-top:12px}
+.morale-only-role{font-size:10px;color:var(--amber);font-weight:550}
+.race-assessment{margin-top:16px;padding-top:15px;border-top:1px solid var(--line)}
+.race-assessment h3{font-size:12px;line-height:1.6}
+.race-assessment p{font-size:10px;color:var(--muted);line-height:1.7;margin-top:7px}
+.race-times{display:flex;gap:25px;margin-top:10px;font-size:11px}
+.race-times strong{display:block;font:550 18px var(--display);margin-top:5px}
+.attempt-toolbar{display:flex;gap:22px;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.attempt-toolbar>.field{width:205px;margin:0}
+.attempt-toolbar>span{font-size:10px;color:var(--muted);margin-left:auto}
+.attempt-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding:20px 22px;border-bottom:1px solid var(--line)}
+.attempt-stats span{display:block;font-size:10px;color:var(--muted);line-height:1.6}
+.attempt-stats strong{display:block;font:550 21px var(--display);margin-top:8px;overflow-wrap:anywhere}
+.trial-notes{padding:10px 22px 18px;color:var(--muted);font-size:10px;line-height:1.8;border-bottom:1px solid var(--line)}
+.trial-notes p{margin-top:8px}
+.trial-banner{padding:16px 18px;display:flex;gap:14px;align-items:center;background:var(--green-light);border-bottom:1px solid #cfe0d5;flex-wrap:wrap}
+.trial-banner>div{flex:1;min-width:200px}
+.trial-banner strong{font-size:12px}
+.trial-banner p{font-size:10px;line-height:1.7;margin-top:6px;color:var(--muted)}
+#dependency-fields{margin-top:16px}
+@media(max-width:950px){.attempt-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.attempt-toolbar>span{margin-left:0}}
+@media(max-width:700px){.attempt-toolbar{padding:16px;gap:15px}.attempt-toolbar>.field{width:100%}.attempt-stats{padding:18px 16px}.attempt-stats strong{font-size:19px}.trial-notes{padding:8px 16px 15px}.race-times{gap:20px}.race-times strong{font-size:16px}.trial-banner{padding:15px}}
+.help-field>.field{margin-bottom:13px}
+.help-field:last-child>.field,.parameter-pair>.help-field>.field,.outlook-controls>.help-field>.field{margin-bottom:0}
+.parameter-pair{margin-bottom:13px}
+.parameter-pair:last-child{margin-bottom:0}
+.help-label{display:block;min-height:14px;padding-right:24px;line-height:1.5}
+.help-field>.check-field{padding-right:26px;min-height:22px}
+.help-trigger{position:absolute;top:-4px;right:-3px;display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;padding:0;border:0;border-radius:4px;background:transparent;color:#7a8788;cursor:help;flex-shrink:0}
+.help-trigger svg{width:13px;height:13px;pointer-events:none}
+.help-trigger:hover,.help-trigger:focus-visible,.help-trigger[aria-expanded=true]{color:var(--green);background:#e8f1ec}
+.help-trigger.inline-help{position:static;width:18px;height:18px;margin-left:auto;margin-top:-2px;margin-bottom:-2px}
+.help-field .scenario-slider output{right:25px}
+.control-help{position:fixed;z-index:100;width:max-content;max-width:min(310px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow-y:auto;padding:12px 14px;border:1px solid #d2dcd7;border-left:3px solid var(--green);border-radius:5px;background:#fff;color:var(--ink);box-shadow:0 6px 24px #172f2424;font-size:12px;line-height:1.7;overflow-wrap:anywhere;pointer-events:none;font-weight:400;text-align:left}
+.control-help.pinned{pointer-events:auto}
+@media(max-width:1250px){.outlook-controls>.help-slider{grid-column:1/-1}}
+@media(max-width:700px){.outlook-controls>.help-slider{grid-column:auto}.help-trigger{width:24px;height:24px;top:-5px}.control-help{font-size:12px}}
+@media print{.help-trigger,.control-help{display:none!important}}
