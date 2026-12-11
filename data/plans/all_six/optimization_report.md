@@ -9,7 +9,7 @@
 - Attacker wins: 590; attacker losses: 540
 - Minimum predicted winning margin: 5.015%
 - Fixed-order modeled finish: +14.000 hours (attempt recovery plus configured alliance cadence)
-- Runtime: 6.129 seconds
+- Runtime: 5.938 seconds
 - Solver: No feasible pattern incumbent
 - Candidate patterns selected from: 1231
 - Relaxed primary bound gap: 3.81%
@@ -28,7 +28,7 @@ Secondary objectives, minimum attempts, and alternative route policies are not p
 - DOV star-loss allowance to win: 201
 - Scenario: mirror
 
-The opposing roster is optimized under the same power and budget assumptions. This is a feasible modeled response, not known intent or a certified worst case.
+DOV uses the optimizer; SUN follows a single deterministic rules pass under the same power and budget assumptions. SUN does not use a solver, random trials, or route search.
 
 Preparation-power tiebreak uses the photographed roster totals as an unconfirmed proxy.
 
@@ -37,7 +37,7 @@ Preparation-power tiebreak uses the photographed roster totals as an unconfirmed
 - 355 predicted wins sit within 2 percentage points of the configured safety margin.
 - 111 DOV squads exhaust their individual budgets; 70 attempts remain, not necessarily on suitable finishers.
 
-SUN projection: 210 DOV stars and 606 DOV hearts removed in 606 attacks. Best found, not proven optimal.
+SUN projection: 210 DOV stars and 606 DOV hearts removed in 606 attacks. Strategy: Rules-based SUN (not optimized). One fixed rules-based pass, not an optimized plan or a claim of enemy mistakes.
 
 No statistical win probability is available. Clearing the offensive objective does not itself guarantee a match win.
 
@@ -65,6 +65,8 @@ Stronghold sequence was fixed; optional route search was disabled.
 Confirmed OR-links: 4 or 5 before 2; 5 or 6 before 3; 2 or 3 before 1. Every displayed and accepted plan is replayed through its dependency and budget constraints.
 
 ## Rules and assumptions
+
+SUN opponent model: Rules-based SUN (not optimized). Rules-based SUN follows a fixed legal route, attacks weak defenders first, uses the weakest suitable winner, and weakens only as needed for a feasible finishing cycle. It performs no best-of-plan selection. Timing remains the same simplified cadence/recovery model; opponent strategy selection does not make the race timing more realistic.
 
 Current default: updated October 2026 handover. A defender win reduces morale by 5 points above 90%, then 2 points down to 60%. A heart drop resets morale to 100%, confirmed by the user. CSV hearts and stars override generic guide descriptions.
 
@@ -137,6 +139,7 @@ Predicted outcomes are not guaranteed in-game results. Historical August rates, 
     "6": []
   },
   "dependencyMode": "any",
+  "opponentStrategy": "rules",
   "enforceDependencies": true
 }
 ```

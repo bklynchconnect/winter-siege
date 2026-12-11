@@ -13,6 +13,7 @@ export const DEFAULT_CONFIG = {
   extraDovPlayers: 0, extraSunPlayers: 0, helperSquadsPerPlayer: 2, attackingSide: 'DOV',
   randomTrials: 12, dovAttackSeconds: 0, sunAttackSeconds: 0,
   optimizeRoutes: false, routeLimit: 24, dependencies: DEFAULT_DEPENDENCIES, dependencyMode: 'any',
+  opponentStrategy: 'rules',
 };
 
 export function moraleAfterDefense(morale, config) {
@@ -34,6 +35,7 @@ export function validateConfig(config) {
   for (const key of ['extraDovPlayers', 'extraSunPlayers']) if (!Number.isInteger(config[key] ?? 0) || (config[key] ?? 0) < 0 || (config[key] ?? 0) > 200) throw new Error('Extra morale-only players must be whole numbers from 0 to 200 for each alliance.');
   if (![1, 2].includes(config.helperSquadsPerPlayer ?? 2)) throw new Error('Each added player must have one or two morale-only squads.');
   if (!['DOV', 'SUN'].includes(config.attackingSide ?? 'DOV')) throw new Error('Invalid attacking alliance.');
+  if (!['rules', 'optimized'].includes(config.opponentStrategy ?? 'rules')) throw new Error('SUN strategy must be rules-based or optimized.');
   if (!Number.isInteger(config.randomTrials ?? 12) || (config.randomTrials ?? 12) < 0 || (config.randomTrials ?? 12) > 100) throw new Error('Random trials must be a whole number from 0 to 100 per alliance.');
   if (!Number.isInteger(config.routeLimit ?? 24) || (config.routeLimit ?? 24) < 1 || (config.routeLimit ?? 24) > 720) throw new Error('Route screening limit must be a whole number from 1 to 720.');
   for (const key of ['dovAttackSeconds', 'sunAttackSeconds']) if (!Number.isFinite(config[key] ?? 0) || (config[key] ?? 0) < 0 || (config[key] ?? 0) > 3600) throw new Error('Attack cadence must be between 0 and 3600 seconds per alliance attack.');

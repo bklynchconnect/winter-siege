@@ -69,7 +69,14 @@ The race panel distinguishes full-clear times from plans that never clear everyt
 
 The opening overview includes five locally rendered Chart.js plots: full-star-clear progress by stronghold, win/loss star-loss boundary, cumulative hearts/stars by attack order, attack cost by stronghold, and DOV-versus-SUN star removal. Plots support hover inspection and PNG export; summaries remain available as text and tables.
 
-The enemy projection reverses the roster and optimizes SUN against DOV with the same mechanics and attempt cap. SUN is assumed to field all photographed squads; DOV squads excluded from attacking remain in the defensive roster. Choose the same target scope, an all-six response, or manual DOV star losses. With route search off, the fixed order is mirrored; with it on, SUN searches its own legal order within that scope. The model exposes SUN hearts/stars removed, attacks spent, source-linked projected attack order, and squad usage.
+The default comparison is **optimized DOV versus rules-based SUN**, not two optimized alliances. Select **SUN strategy** to change this assumption:
+
+- **Rules-based - no plan search (default):** one deterministic pass. SUN follows a fixed 6/3/1/4/5/2 priority, choosing only currently eligible strongholds within its target scope. Within each stronghold it attacks the weakest defenders first, sends the weakest available winning squad, and weakens only when no immediate win is available and a finishing cycle can be completed. Unfinishable standalone weakening cycles are not retained. SUN does not use a solver, random trials, route search, or best-of-plan selection, and does not inherit DOV's optimized order.
+- **Optimized - stress test:** SUN uses the same search machinery as DOV, including the selected trial and route-search settings. This is a stronger planning assumption, not a proven worst case.
+
+Both policies use the same battle/morale model, safety margin, squad budgets, and selected cadence. Rules-based means a competent simple heuristic, not random targeting or intentionally wasted attacks; a stronger SUN roster may still clear everything. Its Attempted plans view therefore contains one pass, while DOV retains its searched candidates. The chosen policy is recorded in JSON and Markdown exports.
+
+The enemy projection reverses the roster and assumes all photographed SUN squads participate; DOV squads excluded from attacking remain in the defensive roster. SUN's extra morale-only players remain independently configurable. Choose the same target-stronghold set, all six strongholds, or manual DOV star losses. For rules-based SUN, target scope does not copy DOV's route: SUN uses its own fixed legal priority. Optimized SUN searches routes only when enabled. The model exposes SUN hearts/stars removed, attacks spent, source-linked projected attack order, and squad usage. Neither policy is SUN's known intent.
 
 The headline compares **stars remaining** across the entire battlefield, while the race panel compares first-clear times under the selected cadence. It distinguishes full offensive clearance from a conditional match win. Equal-star scenarios use a configurable preparation-power tiebreak assumption; roster power is only an unconfirmed proxy. Equal power leaves the result unresolved because the subsequent score-timing tiebreak is unknown. A feasible SUN response is neither SUN's known intent nor a certified worst case. No statistical win probability is claimed.
 
@@ -88,12 +95,13 @@ node scripts/build-app.cjs
 node scripts/export-plan.mjs --sensitivity
 node scripts/export-plan.mjs --primary
 node scripts/export-plan.mjs --optimize-routes --route-limit 24 --extra-dov 3 --extra-sun 2 --trials 12 --dov-seconds 30 --sun-seconds 30
+node scripts/export-plan.mjs --sun-strategy optimized
 ```
 
 The sensitivity sweep compares 0%, 5%, and 10% margins; 3 versus 10 attempts; and linear versus no morale-power reduction. Sweep rows are heuristic comparisons, not global proofs. The app exposes a calibrated lookup mode for measured morale multipliers.
 
 Snapshot export defaults to the all-six campaign. `--primary` produces the original 6/3/1 scope. Both include SUN's same-scope projection, DOV defensive summary, and conditional outlook in the report and JSON.
 
-Snapshots also export `attempted_plans.csv` and `sun_attempted_plans.csv`. Options include `--helper-squads`, `--seed`, the extra-player counts, trial count, route budget, and per-side cadence shown above.
+Snapshots also export `attempted_plans.csv` and `sun_attempted_plans.csv`. Options include `--sun-strategy rules|optimized` (default `rules`), `--helper-squads`, `--seed`, the extra-player counts, trial count, route budget, and per-side cadence shown above. Running an export refreshes the selected snapshot folder with that scenario's assumptions.
 
 The build embeds JavaScript, the solver worker, styles, and roster data into the HTML. Rebuild after source or roster changes. Original extraction scripts and data provenance are mapped in [FEATURE_MAP.md](FEATURE_MAP.md).

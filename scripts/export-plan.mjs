@@ -7,6 +7,7 @@ import { optimize } from '../app/optimizer.mjs';
 import { planRows, enemyRows, usageRows, reportMarkdown } from '../app/reporting.mjs';
 import { assessPlan, assessRace, counterattackRoster } from '../app/assessment.mjs';
 import { attemptRows } from '../app/experiments.mjs';
+import { projectOpponent } from '../app/opponent.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const parsed = Papa.parse(fs.readFileSync(path.join(root, 'data/extracted/squads.csv'), 'utf8'), { header: true, dynamicTyping: true, skipEmptyLines: true });
@@ -17,10 +18,11 @@ const argument = (flag, fallback) => process.argv.includes(flag) ? Number(proces
 const config = { objective: 'race', route: all ? [6, 3, 1, 4, 5, 2] : [6, 3, 1], enforceDependencies: true,
   extraDovPlayers: argument('--extra-dov', 0), extraSunPlayers: argument('--extra-sun', 0), helperSquadsPerPlayer: argument('--helper-squads', 2),
   randomTrials: argument('--trials', 12), seed: argument('--seed', 42), dovAttackSeconds: argument('--dov-seconds', 0), sunAttackSeconds: argument('--sun-seconds', 0),
-  optimizeRoutes: process.argv.includes('--optimize-routes'), routeLimit: argument('--route-limit', 24) };
+  optimizeRoutes: process.argv.includes('--optimize-routes'), routeLimit: argument('--route-limit', 24),
+  opponentStrategy: process.argv.includes('--sun-strategy') ? process.argv[process.argv.indexOf('--sun-strategy') + 1] ?? '' : 'rules' };
 const result = optimize(rows, config, (model) => solver.Solve(model));
 const reverseRows = counterattackRoster(rows);
-result.counterattack = { ...optimize(reverseRows, { ...config, attackingSide: 'SUN' }, (model) => solver.Solve(model)), scope: 'mirror', route: config.route };
+result.counterattack = projectOpponent(rows, { ...result.config }, 'mirror', (model) => solver.Solve(model));
 result.outlook = { ...assessPlan(rows, result, { starsLost: result.counterattack.stars }), scenario: 'mirror' };
 result.race = assessRace(result, result.counterattack);
 const destination = path.join(root, 'data/plans', all ? 'all_six' : 'primary');

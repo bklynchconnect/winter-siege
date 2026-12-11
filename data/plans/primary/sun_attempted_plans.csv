@@ -1,22 +1,2 @@
-﻿id,label,policy,seed,price,stars,hearts,eliminated,attacks,failures,unused,fullClear,clearHour,finishHour,margin,route,recommended
-run-1,dov,dov,42,,126,303,60,303,0,897,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-2,strongest,strongest,43,,120,297,59,829,532,371,false,,14,0.05454827596441181,6 > 3 > 1,false
-run-3,weakening,weakening,44,,126,303,60,303,0,897,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-4,greedy,greedy,45,,126,303,60,314,11,886,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-5,value,value,46,,126,303,60,314,11,886,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-6,Random trial 1,random,47,,126,303,60,347,44,853,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-7,Random trial 2,random,48,,126,303,60,342,39,858,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-8,Random trial 3,random,49,,126,303,60,353,50,847,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-9,Random trial 4,random,50,,126,303,60,344,41,856,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-10,Random trial 5,random,51,,126,303,60,345,42,855,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-11,Random trial 6,random,52,,126,303,60,356,53,844,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-12,Random trial 7,random,53,,126,303,60,355,52,845,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-13,Random trial 8,random,54,,126,303,60,339,36,861,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-14,Random trial 9,random,55,,126,303,60,324,21,876,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-15,Random trial 10,random,56,,126,303,60,341,38,859,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-16,Random trial 11,random,57,,126,303,60,323,20,877,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-17,Random trial 12,random,58,,126,303,60,329,26,871,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-18,Finisher reserve 2,reserve,62,2,126,303,60,387,84,813,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-19,Finisher reserve 6,reserve,63,6,126,303,60,520,217,680,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-20,Finisher reserve 15,reserve,64,15,126,303,60,665,362,535,false,,14,0.05002226494357531,6 > 3 > 1,false
-run-21,Integer pattern allocation,milp,42,,126,303,60,303,0,897,false,,14,0.0505137364963264,6 > 3 > 1,true
+﻿id,label,policy,seed,stars,hearts,eliminated,attacks,failures,unused,fullClear,clearHour,finishHour,margin,route,recommended
+rules-1,Rules: weakest target / weakest suitable squad,rules,,126,303,60,303,0,897,false,,14,0.05002226494357531,6 > 3 > 1,true

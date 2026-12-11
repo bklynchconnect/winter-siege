@@ -10,6 +10,7 @@ import { assessPlan, assessRace, counterattackRoster, plotData } from '../app/as
 import { helpText } from '../app/help.mjs';
 import { DEFAULT_DEPENDENCIES, legalSequences, dependenciesSatisfied } from '../app/routes.mjs';
 import { replayAttempt, attemptStatistics } from '../app/experiments.mjs';
+import { projectOpponent, rulesBasedRoute } from '../app/opponent.mjs';
 
 const config = { ...DEFAULT_CONFIG, ...PRESETS.handover, safetyMargin: 0, route: [1] };
 const squad = (id, team, power, extra = {}) => ({ id, team, stronghold: 1, slot: 1, player: id, squad: 1, power, hearts: 5, stars: 3, ...extra });
@@ -388,4 +389,69 @@ test('trial replay retains the original participating-squad set', () => {
   assert.equal(replay.attackers.length, result.attackers.length);
   assert.equal(replay.unused, result.config.attempts - replay.attemptsUsed);
   assert.ok(replay.attackers.every((row) => row.id !== 'off'));
+});
+
+test('rules-based SUN uses one deterministic pass without solver or route optimization', () => {
+  const rows = [squad('SUN', 'them', 200), ...[1, 2, 3, 4, 5, 6].map((stronghold) => squad(`D${stronghold}`, 'us', 100, { hearts: 1, stronghold }))];
+  let solverCalls = 0;
+  const settings = { ...DEFAULT_CONFIG, optimizeRoutes: true, randomTrials: 100, opponentStrategy: 'rules' };
+  const first = projectOpponent(rows, settings, 'mirror', () => { solverCalls++; throw new Error('Rules must not call solver'); });
+  const second = projectOpponent(rows, { ...settings, seed: 999 }, 'mirror');
+  assert.equal(solverCalls, 0);
+  assert.equal(first.attemptedPlans.length, 1);
+  assert.deepEqual(first.history, second.history);
+  assert.deepEqual(first.route, [6, 3, 1, 4, 5, 2]);
+  assert.equal(first.config.optimizeRoutes, false);
+  assert.equal(first.opponentModel.usesSolver, false);
+  assert.equal(first.opponentModel.usesRandomTrials, false);
+  assert.equal(first.opponentModel.usesRouteSearch, false);
+  assert.doesNotThrow(() => simulate(counterattackRoster(rows), first.history, first.config));
+});
+
+test('rules-based route obeys OR-links without copying a DOV optimized order', () => {
+  assert.deepEqual(rulesBasedRoute([5, 2, 1]), [5, 2, 1]);
+  assert.deepEqual(rulesBasedRoute([4, 2, 1]), [4, 2, 1]);
+  assert.deepEqual(rulesBasedRoute([4, 5, 2, 1, 6, 3]), [6, 3, 1, 4, 5, 2]);
+  assert.throws(() => rulesBasedRoute([6, 2, 1]), /prerequisite/);
+});
+
+test('rules-based SUN targets weakest defender and uses weakest suitable attacker', () => {
+  const rows = [squad('strongSUN', 'them', 300), squad('weakSUN', 'them', 200),
+    squad('strongDOV', 'us', 150, { hearts: 1, stronghold: 6 }), squad('weakDOV', 'us', 100, { hearts: 1, stronghold: 6, slot: 2 })];
+  const response = projectOpponent(rows, { ...DEFAULT_CONFIG, route: [6], safetyMargin: 0, opponentStrategy: 'rules' });
+  assert.equal(response.history[0].enemyId, 'counter-weakDOV');
+  assert.equal(response.history[0].attackerId, 'counter-weakSUN');
+  assert.equal(response.stars, 6);
+});
+
+test('rules-based SUN supports SUN morale extras without adding DOV defenders', () => {
+  const rows = [squad('SUN', 'them', 95), squad('DOV', 'us', 100, { hearts: 1, stronghold: 6 })];
+  const response = projectOpponent(rows, { ...DEFAULT_CONFIG, route: [6], attempts: 1, safetyMargin: 0, extraDovPlayers: 3, extraSunPlayers: 1, helperSquadsPerPlayer: 1 });
+  assert.equal(response.enemies.length, 1);
+  assert.equal(response.attackers.filter((row) => row.moraleOnly).length, 1);
+  assert.equal(response.history[0].attackerId, 'morale-sun-1-1');
+  assert.equal(response.history[0].won, false);
+  assert.equal(response.history[1].won, true);
+});
+
+test('optimized SUN remains an explicit solver-enabled stress-test option', () => {
+  const rows = [squad('SUN', 'them', 200), squad('DOV', 'us', 100, { hearts: 1, stronghold: 6 })];
+  let solverCalls = 0;
+  const result = projectOpponent(rows, { ...DEFAULT_CONFIG, route: [6], opponentStrategy: 'optimized', randomTrials: 0 }, 'mirror', () => { solverCalls++; return { feasible: false }; });
+  assert.equal(result.strategy, 'optimized');
+  assert.equal(result.opponentModel.usesSolver, true);
+  assert.ok(solverCalls > 0);
+  assert.ok(result.attemptedPlans.length > 1);
+  assert.equal(result.stars, 3);
+});
+
+test('opponent model is recorded in help and exported reports', () => {
+  const rows = [squad('SUN', 'them', 200), squad('DOV', 'us', 100, { hearts: 1, stronghold: 6 })];
+  const response = projectOpponent(rows, { ...DEFAULT_CONFIG, route: [6] });
+  const dov = optimize(rows, { ...DEFAULT_CONFIG, route: [6], randomTrials: 0 });
+  dov.counterattack = response;
+  dov.outlook = { ...assessPlan(rows, dov, { starsLost: response.stars }), scenario: 'mirror' };
+  assert.match(reportMarkdown(dov), /Rules-based SUN \(not optimized\)/);
+  assert.match(helpText('opponent-strategy', 'rules'), /No solver, route search, random trials/);
+  assert.match(helpText('random-trials'), /Rules-based SUN ignores/);
 });

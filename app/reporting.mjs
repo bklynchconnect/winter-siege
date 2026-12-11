@@ -54,13 +54,13 @@ export function reportMarkdown(result) {
 - DOV star-loss allowance to win: ${outlook.maxLossToWin < 0 ? 'none' : outlook.maxLossToWin}
 - Scenario: ${outlook.scenario ?? 'configured opponent response'}
 
-${outlook.responseAssumption ?? 'The opposing roster is optimized under the same power and budget assumptions. This is a feasible modeled response, not known intent or a certified worst case.'}
+${outlook.responseAssumption ?? (result.counterattack?.strategy === 'rules' ? 'DOV uses the optimizer; SUN follows a single deterministic rules pass under the same power and budget assumptions. SUN does not use a solver, random trials, or route search.' : 'The opposing roster uses optimized stress-test planning under the same power and budget assumptions. This is not known enemy intent or a certified worst case.')}
 
 ${outlook.tieAssumption ?? 'Preparation-power tiebreak uses the photographed roster totals as an unconfirmed proxy.'}
 
 ${outlook.notes.map((note) => '- ' + note).join('\n')}
 
-${result.counterattack && outlook.scenario !== 'manual' ? `SUN projection: ${result.counterattack.stars} DOV stars and ${result.counterattack.hearts} DOV hearts removed in ${result.counterattack.attemptsUsed} attacks. ${result.counterattack.primaryProven ? 'Selected stars objective reaches its upper bound.' : 'Best found, not proven optimal.'}` : 'No attack-by-attack opponent projection is attached to this scenario.'}
+${result.counterattack && outlook.scenario !== 'manual' ? `SUN projection: ${result.counterattack.stars} DOV stars and ${result.counterattack.hearts} DOV hearts removed in ${result.counterattack.attemptsUsed} attacks. Strategy: ${result.counterattack.strategyLabel ?? 'optimized stress test'}. ${result.counterattack.strategy === 'rules' ? 'One fixed rules-based pass, not an optimized plan or a claim of enemy mistakes.' : 'Best found, not proven optimal.'}` : 'No attack-by-attack opponent projection is attached to this scenario.'}
 
 No statistical win probability is available. Clearing the offensive objective does not itself guarantee a match win.
 ` : '\n## Match outlook\n\nNot assessed. This report contains an offensive plan only; it does not establish a match win.\n';
@@ -108,6 +108,8 @@ ${result.routeSearch ? `Screened ${result.routeSearch.examined} of ${result.rout
 Confirmed OR-links: 4 or 5 before 2; 5 or 6 before 3; 2 or 3 before 1. Every displayed and accepted plan is replayed through its dependency and budget constraints.
 
 ## Rules and assumptions
+
+SUN opponent model: ${result.counterattack?.strategyLabel ?? (result.config.opponentStrategy === 'rules' ? 'Rules-based SUN (not optimized)' : 'Optimized SUN stress test')}. Rules-based SUN follows a fixed legal route, attacks weak defenders first, uses the weakest suitable winner, and weakens only as needed for a feasible finishing cycle. It performs no best-of-plan selection. Timing remains the same simplified cadence/recovery model; opponent strategy selection does not make the race timing more realistic.
 
 Current default: updated October 2026 handover. A defender win reduces morale by 5 points above 90%, then 2 points down to 60%. A heart drop resets morale to 100%, confirmed by the user. CSV hearts and stars override generic guide descriptions.
 

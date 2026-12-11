@@ -97,7 +97,7 @@ function construct(rows, config, policy, seed, collect, powerPrice = 0.65) {
     for (const enemy of targets) {
       const available = attackers.map((attacker, index) => stageCapacity(attacker, used[index], stronghold, config, policy === 'dov'));
       let candidate = null;
-      const stops = policy === 'strongest' || policy === 'dov' ? [100] : policy === 'weakening' ? [60, 100] : levels;
+      const stops = policy === 'strongest' || policy === 'dov' || policy === 'rules' ? [100] : policy === 'weakening' ? [60, 100] : levels;
       for (const stop of stops) {
         const pattern = targetPattern(attackers, enemy, available, stop, { ...config, strongestFirst: policy === 'strongest' });
         if (pattern.hearts) collect?.(pattern, attackers);
@@ -154,6 +154,30 @@ function selectPatterns(rows, config, patterns, solve) {
     return config.route.indexOf(leftTarget.stronghold) - config.route.indexOf(rightTarget.stronghold) || leftTarget.slot - rightTarget.slot;
   });
   return { result: simulate(rows, selected.flatMap((pattern) => pattern.actions), config), status: 'Pattern MILP complete; restricted candidate set, not a global proof' };
+}
+
+export function rulesBasedPlan(rows, inputConfig = {}) {
+  const started = performance.now();
+  const config = { ...DEFAULT_CONFIG, ...inputConfig, optimizeRoutes: false, randomTrials: 0 };
+  validateConfig(config);
+  rows = withMoraleOnlyPlayers(rows, config);
+  validateSquads(rows);
+  const result = construct(rows, config, 'rules', 0, null);
+  const attempt = captureAttempt(result, { id: 'rules-1', label: 'Rules: weakest target / weakest suitable squad', policy: 'rules', seed: null, route: [...config.route] });
+  const targets = rows.filter((row) => row.team === 'them' && config.route.includes(row.stronghold));
+  const upperStars = targets.reduce((sum, enemy) => sum + (enemy.hearts > 0 ? enemy.stars : 0), 0);
+  const upperHearts = Math.min(targets.reduce((sum, enemy) => sum + enemy.hearts, 0), rows.filter((row) => row.team === 'us' && !row.moraleOnly).reduce((sum, attacker) => sum + attemptLimit(attacker, config), 0));
+  const score = config.objective === 'hearts' ? result.hearts : result.stars;
+  const upper = config.objective === 'hearts' ? upperHearts : upperStars;
+  return { ...result, config, upperStars, upperHearts, patterns: 0,
+    primaryProven: false, raceTimeProven: false, scoreBoundReached: score === upper,
+    boundGap: upper ? (upper - score) / upper : 0, runtimeMs: performance.now() - started,
+    solverStatus: 'Single deterministic rules-based pass; no solver, random trials, route search, or best-of-plan selection',
+    attemptedPlans: [attempt], attemptStatistics: attemptStatistics([attempt]), recommendedRunId: attempt.id,
+    benchmarks: [{ strategy: 'rules', hearts: result.hearts, stars: result.stars, eliminated: result.eliminated, attempts: result.attemptsUsed, blockedAt: result.blockedAt }],
+    warnings: ['Rules-based opponent scenario, not a forecast of the enemy\'s actual decisions.',
+      'One fixed legal route; weakest defending squads first; weakest available winning attacker; weaken only when no immediate win is available and a finishing cycle can be completed.',
+      'No wasted standalone weakening cycles are retained. The same deterministic battle, morale, safety-margin, attempt-budget, and cadence assumptions apply.'] };
 }
 
 export function optimize(rows, inputConfig = {}, solve = null, progress = () => {}) {
